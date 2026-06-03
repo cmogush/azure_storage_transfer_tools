@@ -1,0 +1,121 @@
+
+
+
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Circuit Diagrams</title>
+        <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="wrapper"><!-- Put all page elements inside the wrapper div!-->
+        <header>
+            <h1 id="title">Circuit Diagrams</h1>
+        </header>
+        <nav><!-- Put major navigational links here! ../../../-->
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Circuit Diagrams</a></li>
+						  <li><a href="#heading1">Series Circuits</a></li>
+						  <li><a href="#heading2">Parallel Circuits</a></li>
+						<li><a href="#ConceptReinforcement">ConceptReinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+            <article><!-- Put the full text of the work inside the article element!-->
+						
+					<p>Circuits can be categorized as one of two types; series circuits, or parallel circuits. Most common electrical items, buildings, etc. are composed of a complex combination of the two. Circuits are drawn in various diagrams known as schematics.</p>
+			 
+			<h2><strong><em>Series Circuits</em></strong></h2>
+			 <img src="TB.EDHS.SC003.D.3.7/circuit.png" alt="The diagram shows a battery on the left of the circuit, with the positive pole on top and the negative pole on the bottom. Arrows show the current flowing out of the positive pole and into the negative pole. A wire connects the two poles. Two separate resistors are shown on the right side, resistor A (R<sub>A</sub>) and resistor B (R<sub>B</sub>)." width="256" height="181"/>
+			<p class="caption"><em>A simple series circuit with one voltage source and two resistors.</em></p>
+			 
+			<p>The current that goes through a series circuit has to go through all of the components, which means that all of the components carry the same amount of current. For direct current (DC) circuits, a series circuit is essentially a path tracing from the positive electrode of the DC power source (source of voltage) and the components, which can all be considered a form of a resistor, and ending at the negative electrode.</p>
+			 
+			<p>In a series circuit, the resistance of all the resistive components is additive, meaning that if there are two or more different resistors, the total is simply the sum of the resistance of each component. Mathematically, this is written as:</p>
+			 
+			<p><em>R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> + &hellip; + R<sub>n</sub></em></p>
+			 
+			<p>Since there is only one path for the current to follow, the current does not change throughout the circuit. The voltage, however, lowers with each resistor in the circuit. The voltage across each resistor is a portion of the source voltage; that is,</p>
+			 
+			<p><em>V<sub>T</sub> = V<sub>1</sub> + V<sub>2</sub> + V<sub>3</sub> + &hellip; + V<sub>n</sub></em></p>
+			 
+			<p>For instance, suppose a 25 V source supplies current to two resistors in series; one at 10 &Omega; and the other at 5 &Omega;. The current through the circuit and the voltage drop across each resistor should be determined.</p>
+			 
+			<p>To start, first the net resistance is calculated:</p>
+			 
+			<p><em>R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> </em>= 10 &Omega; + 5 &Omega; = 15 &Omega;</p>
+			 
+			<p>The current across the circuit can now be determined using Ohm's Law:</p>
+			 <img src="TB.EDHS.SC003.D.3.7/equation1.PNG" alt="current is equal to voltage divided by total series resistance which is equal to 25 volts divided by 15 ohms, which is equal to 1.67 amperes" width="256" height="181"/>
+			 
+			<p>This 1.67 A current does not change throughout the circuit, so it may be used to find the voltage drop across each resistor:</p>
+			 
+			<p><em>V<sub>A</sub> = IR<sub>A</sub> =</em> (1.67 A)(10 &Omega;) = 16.67 V</p>
+			 
+			<p><em>V<sub>B</sub> = IR<sub>B</sub> =</em> (1.67 A)(5 &Omega;) = 8.35 V</p>
+			 
+			<p>Since the current turned out to be an irrational number, these are not exact values, but rather close approximations. Even so, note that both voltage drops combine to approximately equal 25 V.</p>
+			 
+			<h2><strong><em>Parallel Circuits</em></strong></h2>
+			  <img src="TB.EDHS.SC003.D.3.7/circuit2.png" alt="The diagram shows a battery on the left of the circuit, with the positive pole on top and the negative pole on the bottom. Arrows show the current flowing out of the positive pole and into the negative pole. A wire connects the two poles. The wire follows two parallel branches with arrows showing the flow of current through each. Each parallel branch has a resistor, resistor A (R<sub>A</sub>) and resistor B (R<sub>B</sub>). width="256" height="181"/>
+			<p class="caption"><em>A simple parallel circuit with one voltage source and two resistors.</em></p>
+			 
+			<p>Parallel circuits have their components split across multiple pathways aligned parallel to one another, ergo the name. Unlike a series circuit, the voltage drop across each resistor in parallel is identical; in this schematic, the voltage along <em>R<sub>A</sub></em> is identical to that of <em>R<sub>B</sub></em>, which are both identical to the source voltage of the battery.</p>
+			 
+			<p>The current is split between the paths. At the top, there is only one path for the current to follow. Once the charges arrive at the first junction, the current will split between the two paths. Depending on the resistances in the paths, there may not be an even split of the current; current follows the path of least resistance. The current entering the junction will be the sum of the currents leaving the junction across the multiple paths:</p>
+			 
+			<p><em>I<sub>T</sub> = I<sub>1</sub> + I<sub>2</sub> + I<sub>3</sub> + &hellip; + I<sub>n</sub></em></p>
+			 
+			<p>The opposite is true as well. At the bottom, the currents reconvene at the bottommost junction and combine to form one current, which is the same current prior to the initial split.</p>
+			 
+			<p>Equivalent resistance is not a straightforward sum in parallel circuits. Rather, the inverse of each resistance must be considered and added, and that sum's inverse is in fact the equivalent resistance:</p>
+			  <img src="TB.EDHS.SC003.D.3.7/equation2.PNG" alt=" one divided by total resistance is equal to one divided by the first resistance plus one divided by the second resistance plus one divided by the third resistance plus one divided by the nth resistance" width="215" height="59"/>
+
+
+			<p>Consider for instance if the two resistors in the above schematic are still measured at 10 &Omega; and 5 &Omega;, respectively. The voltage source remains at 25 V.</p>
+			 
+			<p>The net resistance of the parallel circuit is therefore:</p>
+			 <img src="TB.EDHS.SC003.D.3.7/equation3.PNG" alt="one divided by total resistance is equal to one divided by the first resistance plus one divided by the second resistance, which is equal to 1 divided by 10 ohms plus 1 divided by 5 ohms, which is equal to 1 divided by 10 ohms plus 2 divided by 10 ohms, which is equal to 3 divided by 10 ohms." width="368" height="63"/>
+			 
+			<p>The inverse of 3/10 is the total resistance of this circuit, which is 10/3 &Omega; or 3.33 &Omega;. Notice that the total resistance is lower than either of the two original resistances. This can be used to determine the overall current.</p>
+			 <img src="TB.EDHS.SC003.D.3.7/equation4.PNG" alt="current is equal to voltage divided by total series resistance which is equal to 25 volts divided by 3.33 ohms, which is equal to 7.5 amperes" width="180" height="52"/>
+			 
+			<p>Since the voltage does not change, both resistors have 25 V. However, the current varies across each one.</p>
+			 <p><img src="TB.EDHS.SC003.D.3.7/equation5.PNG" alt="current is equal to voltage divided by total series resistance which is equal to 25 volts divided by 10 ohms, which is equal to 2.5 amperes" width="180" height="52"/></p>
+			<img src="TB.EDHS.SC003.D.3.7/equation6.PNG" alt="current is equal to voltage divided by total series resistance which is equal to 25 volts divided by 5 ohms, which is equal to 5.00 amperes" width="172" height="52"/>
+			 
+			<p>Note that both currents combine to become 7.5 A. Before the split, the current is 7.5 A; once it reaches the junction, 2.5 A move through <em>R<sub>A</sub> </em>and 5 A move through <em>R<sub>B</sub></em>. They meet at the bottom junction and combine to become 7.5 A once more before repeating the process.</p>
+						 
+											
+				<h2 id="summary">Summary</h2>
+				<p>Resistance, current, and voltage behave differently depending on the type of circuit involved. In series circuits, voltage drops with each successive resistor while current does not, whereas the opposite is true for parallel circuits. The manner in which total resistance is calculated is different as well; series resistances are a sum, parallel resistance are the inverse of the total resistance's inverses. It is vital to keep these rules in mind, especially when confronted with circuits that incorporate both series and parallel configurations.</p>
+						
+				<hr />
+				<div class="conceptReinforcement"><h2 id="ConceptReinforcement">Concept Reinforcement</h2>
+			
+					<ol>
+						<li>How does the total resistance of a series circuit compare to each individual resistor? 
+						<textarea id="response1" maxlength="3000"></textarea>
+						</li>
+						<li>How does the total resistance of a parallel circuit compare to each individual resistor?
+						<textarea id="response2" maxlength="3000"></textarea>
+						</li>
+						<li> 15 Ω and 40 Ω resistor are connected in series to a 20 V source. What is the current?
+						<textarea id="response3" maxlength="3000"></textarea>
+						</li>
+						<li>A 10 Ω and 3 Ω resistor are connected in parallel. If the net current is 0.7 A, what is the voltage?
+						<textarea id="response4" maxlength="3000"></textarea>
+						</li>
+					</ol>
+						
+			
+        </div>
+      </div>
+		</article>
+        <script src="/HS/JS/Textbooks/Textbook.js"></script>
+    </body>
+</html>

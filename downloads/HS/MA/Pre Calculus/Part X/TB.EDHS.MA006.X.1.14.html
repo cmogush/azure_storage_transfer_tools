@@ -1,0 +1,552 @@
+<!doctype html>
+<html>
+	
+	
+	
+	
+<head>
+<meta charset="utf-8">
+        <meta charset="utf-8">
+        <title>Advanced Scatter Plots</title>
+        <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="wrapper"><!-- Put all page elements inside the wrapper div!-->
+        <header>
+            <h1 id="title">Advanced Scatter Plots</h1>
+        </header>
+        <nav><!-- Put major navigational links here! ../../../-->
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Advanced Scatter Plots</a></li>
+						<li><a href="#heading1">Scatter Plots</a></li>
+						<li><a href="#heading2">Regression Analysis</a></li>
+						<li><a href="#summary">Summary</a></li>
+						<li><a href="#ConceptReinforcement">ConceptReinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+<article><!-- Put the full text of the work inside the article element!-->
+<h2 id="heading1">Scatter Plots</h2>
+<p><strong>Bivariate data</strong>, or data in two variables, can be collected, compared, and analyzed. In order to analyze the data, it can be graphed as a scatter plot. A <strong>scatter plot</strong> is a graphical display used to show the relationship, if any, between two quantitative variables. Technology such as graphing calculators and spreadsheet software makes creating scatter plots simple and efficient. These tools allow you to easily graph large data sets, manipulate the axes and steps (distance between unit markings on the axes), and perform regression to study relationships between the variables. This lesson uses <a href="https://www.desmos.com/calculator" target="_blank">Desmos</a> to create scatter plots and perform regression.</p>
+<p><a href="TB.EDHS.MA006.X.1.14/CalculatorPlot.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/CalculatorPlot.png" width="600" height="282" alt="a screenshot of the graphing calculator creating a scatter plot for a table of values."/></a></p>
+<p>A table of data is entered into the calculator, and a scatter plot is created.</p>
+<p>Follow these steps to create and customize a scatter plot using <a href="https://www.desmos.com/calculator" target="_blank">Desmos</a>.</p>
+<ol>
+<li>Copy the <em>numerical</em> values from a table of data.</li>
+<li>Open <a href="https://www.desmos.com/calculator" target="_blank">Desmos</a>.</li>
+<li>Place the cursor inside the blank space in the calculator input panel, next to the area labeled <strong>1</strong>. Paste the data values. Use the keyboard shortcut <strong>Ctrl + V</strong> to paste.</li>
+<li>The data appears as a table of values, with columns labeled <em>x</em><sub>1</sub> and <em>y</em><sub>1</sub>. A scatter plot of the data is also created.</li>
+<li>Adjust the axes, steps, and other settings by selecting <strong>Graph Settings</strong>, the wrench icon.</li>
+<li>Customize the scatter plot further by selecting <strong>Edit List</strong>, using the gear icon on the input panel. Select the circle next to <em>y</em><sub>1</sub> to open the available customizations, and select <strong>Done</strong> when all changes have been made.</li>
+<li>To capture an image of the scatter plot, select <strong>Share Graph</strong>. From here, you can <strong>Copy</strong> to share a link of the graph, <strong>Print</strong>, to print the graph, or <strong>Export Image</strong>, which saves the graph as an image to your computer.</li>
+</ol>
+<h2 id="heading2">Regression Analysis</h2>
+<p><strong>Regression analysis</strong> is the process of fitting a function to a set of data. The goal of regression is to find an equation you can use to predict the value of one variable based upon another variable in the data set. There are multiple ways to perform regression, from estimating a line of best fit to using calculators. This lesson focuses on finding regression equations with a calculator.</p>
+<h3>Visualizing Models</h3>
+<p>Before a calculator can be used to perform regression analysis, you need to have an idea of which type of function possibly models the data. This is done by a visual examination of the scatter plot to asses if the shape of the data resembles that of a particular function. Having a general idea of what different types of functions look like will help you decide what type of regression is needed for data sets.</p>
+<p>The following table shows some basic functions, the general form of their equations, and their graphs.</p>
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<td width="221">
+<p><strong>Linear Function</strong></p>
+</td>
+<td width="219">
+<p><strong>Quadratic Function</strong></p>
+</td>
+<td width="221">
+<p><strong>Exponential Function</strong></p>
+</td>
+</tr>
+<tr>
+<td width="221">
+<p><em>y</em> = <em>mx</em> + <em>b</em></p>
+</td>
+<td width="219">
+<p><em>y</em> = <em>ax</em><sup>2</sup> + <em>bx</em> + <em>c</em></p>
+</td>
+<td width="221">
+<p><em>y</em> = <em>ab<sup>x</sup></em></p>
+</td>
+</tr>
+<tr>
+<td width="221">
+<p><a href="TB.EDHS.MA006.X.1.14/Linear.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Linear.png" width="250" height="250" alt="the graph of the linear function is a straight line increasing from left to right."/></a></p>
+</td>
+<td width="219">
+<p><a href="TB.EDHS.MA006.X.1.14/Quad.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Quad.png" width="250" height="250" alt="the graph of the quadratic function is a parabola opening upwards"/></a></p>
+</td>
+<td width="221">
+<p><a href="TB.EDHS.MA006.X.1.14/Expo.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Expo.png" width="250" height="250" alt="the graph of the exponential function is a begins to rise slowly on the left and more rapidly as you move right."/></a></p>
+</td>
+</tr>
+<tr>
+<td width="221">
+<p>Data resembles a straight line. The line may increase or decrease.</p>
+</td>
+<td width="219">
+<p>Data resembles a parabola opening upwards or downwards. Quadratics are a form of power functions.</p>
+</td>
+<td width="221">
+<p>Exponential growth: data begins to increase slowly, then very rapidly.</p>
+<p>Exponential decay: data begins to decrease rapidly, then more slowly.</p>
+</td>
+</tr>
+<tr>
+<td width="221">
+<p><strong>Logarithmic Function</strong></p>
+</td>
+<td width="219">
+<p><strong>Sinusoidal Function</strong></p>
+</td>
+<td width="221">
+<p><strong>Power Function</strong></p>
+</td>
+</tr>
+<tr>
+<td width="221">
+<p><em>y</em> = <em>a </em>+ <em>b</em>ln(<em>x</em>)</p>
+</td>
+<td width="219">
+<p><em>y</em> = <em>a</em>sin(<em>bx</em> + <em>c</em>) + <em>d</em></p>
+</td>
+<td width="221">
+<p><em>y</em> = <em>ax</em><sup>b</sup></p>
+</td>
+</tr>
+<tr>
+<td width="221">
+<p><a href="TB.EDHS.MA006.X.1.14/Log.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Log.png" width="250" height="250" alt="the graph of the log function begins to grow rapidly and then levels off as you move right."/></a></p>
+</td>
+<td width="219">
+<p><a href="TB.EDHS.MA006.X.1.14/Sinu.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Sinu.png" width="250" height="250" alt="the graph of the sine function follows a wave pattern."/></a></p>
+</td>
+<td width="221">
+<p><a href="TB.EDHS.MA006.X.1.14/Power.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Power.png" width="250" height="250" alt="the graph of the power function gradually increases from left to right."/></a></p>
+</td>
+</tr>
+<tr>
+<td width="221">
+<p>Data begins to ascend or descend rapidly and then levels off.</p>
+</td>
+<td width="219">
+<p>Data resembles a sine curve, which has a periodic wave pattern.</p>
+</td>
+<td width="221">
+<p>Data does not fit a linear, logarithmic, or exponential model. Data does not form a straight line, but shows a more gradual change than exponential growth or decay.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong><u>Example 1</u></strong></p>
+<p><a href="TB.EDHS.MA006.X.1.14/Example1.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Example1.png" width="566" height="566" alt="a scatter plot with data points beginning around the y-axis at 4, decreasing rapidly, and then leveling off."/></a></p>
+<p>Based on visual examination of the scatter plot, which type of function could model the data?</p>
+<p><textarea id="Example1" maxlength="3000" style="width:600px; height:100px;"></textarea></p>
+<p>Reveal the solution to check your work.</p>
+<p><button onclick="document.getElementById('Example1Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Reveal Answer</button></p>
+<div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer"><div style="visibility:hidden;" id="Example1Answer">
+<p><a href="TB.EDHS.MA006.X.1.14/Example1Answer.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Example1Answer.png" width="497" height="497" alt="a scatter plot with data points beginning around the y-axis at 4, decreasing rapidly, and then leveling off. The scatter plot has a logarithmic curve fitted to the data."/></a></p>
+<p>The graph begins descending rapidly and then levels off. Therefore, a logarithmic function could model the data.</p>
+</div></div>
+<h3>Regression Equations</h3>
+<p>Once you decide which function best models the data, a regression equation is needed to represent the function. This equation is used to make predictions based on the data. In order to obtain a regression equation, the calculator performs regression analysis by fitting a function to the data and producing an equation with a set of statistics and parameters. This information tells you how well the model fits the data.</p>
+<p>The general form of a function's equation is used to perform regression. When performing regression on a calculator, the equation needs input using specific notation so the calculator knows it should perform regression. The following equations can be used to perform regression in Desmos&lt;&lt;LINK: https://www.desmos.com/calculator&gt;&gt;.</p>
+<table border="0" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<td width="170">
+<p><strong>Linear Regression:</strong></p>
+</td>
+<td width="302">
+<p><em>y</em><sub>1</sub> ~ <em>mx</em><sub>1</sub> + <em>b</em></p>
+</td>
+</tr>
+<tr>
+<td width="170">
+<p><strong>Quadratic Regression:</strong></p>
+</td>
+<td width="302">
+<p><em>y</em><sub>1</sub> ~ <em>ax</em><sub>1</sub><sup>2</sup> + <em>bx</em><sub>1</sub> + <em>c</em></p>
+</td>
+</tr>
+<tr>
+<td width="170">
+<p><strong>Exponential Regression:</strong></p>
+</td>
+<td width="302">
+<p><a href="TB.EDHS.MA006.X.1.14/ExpoRegre.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/ExpoRegre.png" width="114" height="47" alt="y sub 1 almost equals a b to the power x sub 1"/></a></p>
+</td>
+</tr>
+<tr>
+<td width="170">
+<p><strong>Power Regression:</strong></p>
+</td>
+<td width="302">
+<p><em>y</em><sub>1</sub> ~ <em>ax</em><sub>1</sub><sup>b</sup></p>
+</td>
+</tr>
+<tr>
+<td width="170">
+<p><strong>Logarithmic Regression:</strong></p>
+</td>
+<td width="302">
+<p><em>y</em><sub>1</sub> ~ <em>a </em>+ <em>b</em>ln(<em>x</em><sub>1</sub>)</p>
+</td>
+</tr>
+<tr>
+<td width="170">
+<p><strong>Sinusoidal Regression:</strong></p>
+</td>
+<td width="302">
+<p><em>y</em><sub>1</sub> ~ <em>a</em>sin(<em>bx</em><sub>1</sub> + <em>c</em>) + <em>d</em></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>To perform regression, follow the steps to create a table of values and a scatter plot of the data. Ensure the table of values have columns labeled <em>x</em><sub>1</sub> and <em>y</em><sub>1</sub>. Then, in a new input panel in the calculator, enter a regression equation, making sure to use the format shown above. Once the equation is entered, a panel of statistics and parameter information is shown. The parameters are used to create a regression equation that models the data. The statistics help assess how well the equation models the data.</p>
+<p><strong><u>Example 2</u></strong></p>
+<p>Perform a sinusoidal regression on the given data. Provide the regression equation. Round parameter values to the nearest tenth.</p>
+<table border="1" cellpadding="3" cellspacing="0" width="20%">
+<tbody>
+<tr>
+<td>
+<p><strong><em>x</em></strong><strong><sub>1</sub></strong></p>
+</td>
+<td>
+<p><strong><em>y</em></strong><strong><sub>1</sub></strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p>0</p>
+</td>
+<td>
+<p>2</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>0.5</p>
+</td>
+<td>
+<p>1.45</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>1</p>
+</td>
+<td>
+<p>1.2</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>1.5</p>
+</td>
+<td>
+<p>1.7</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>2</p>
+</td>
+<td>
+<p>2.5</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>2.5</p>
+</td>
+<td>
+<p>3</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><textarea id="Example2" maxlength="3000" style="width:600px; height:100px;"></textarea></p>
+<p>Reveal the solution to check your work.</p>
+<p><button onclick="document.getElementById('Example2Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Reveal Answer</button></p>
+<div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer"><div style="visibility:hidden;" id="Example2Answer">
+<ol>
+<li>Enter the table of values.</li>
+<li>Perform a sinusoidal regression by entering the equation <em>y</em><sub>1</sub> ~ <em>a</em>sin(<em>bx</em><sub>1</sub> + <em>c</em>) + <em>d</em>.</li>
+<li>Use the parameter values shown in the input box to create a regression equation:</li>
+</ol>
+<p><em>a</em> = 0.9</p>
+<p><em>b</em> = 1.7</p>
+<p><em>c</em> = -3.0</p>
+<p><em>d</em> = 2.1</p>
+<p><em>y</em> = 0.9sin(1.7<em>x</em> &minus; 3) + 2.1</p>
+</div></div>
+<p><em>Assessing Goodness of Fit </em></p>
+<p>After performing the regression, it is important to assess how well the regression equation models the data. This will ensure you have the best possible model from which predictions can be made. First, visually assess how well the regression line fits the actual data. A good regression equation passes through a greater number of actual data points and follows the shape of the data, including increasing and decreasing behavior.</p>
+<p>Next, check the values of the correlation coefficient and coefficient of determination, if applicable. These values appear underneath the regression equation entered in the calculator. Depending on the type of regression performed, the calculator may list the values <em>r</em> and/or <em>r</em><sup>2</sup>.</p>
+<p>Correlation measures the strength of the linear relationship between two variables. The <strong>correlation coefficient</strong>, <em>r</em>, indicates how well a regression equation represents a data set; it ranges from -1 to 1. The closer <em>r</em> is to 1 or -1, the better a model fits the data.</p>
+<p>It is important to note that a regression will not always produce a value for <em>r</em>. The correlation coefficient can only be used with data exhibiting a <em>linear</em> relationship. This includes linear regression, as well as other regressions that can be transformed into linear regressions, including exponential, power, and logarithmic. In these cases, the correlation coefficient refers to the <em>transformed</em> data, not the original non-linear data.</p>
+<p>The <strong>coefficient of determination</strong>, <em>r</em><sup>2</sup>, describes how differences in one variable can be explained by differences in the other variable. It represents the percent of data that lie closest to the line formed by the regression equation. <em>R</em><sup>2</sup> ranges from 0 to 1; the closer the value is to 1, the more reliable a model will be.</p>
+<p><strong><u>Example 3</u></strong></p>
+<p>Given the following set of data, perform a linear regression and a quadratic regression. Determine which model is a better fit for the data and provide its regression equation.</p>
+<table border="1" cellpadding="3" cellspacing="0" width="20%">
+<tbody>
+<tr>
+<td>
+<p><strong><em>x</em></strong><strong><sub>1</sub></strong></p>
+</td>
+<td>
+<p><strong><em>y</em></strong><strong><sub>1</sub></strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p>8</p>
+</td>
+<td>
+<p>9</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>21</p>
+</td>
+<td>
+<p>16</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>34</p>
+</td>
+<td>
+<p>25</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>48</p>
+</td>
+<td>
+<p>27</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>61</p>
+</td>
+<td>
+<p>25</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>68</p>
+</td>
+<td>
+<p>22</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><textarea id="Example3" maxlength="3000" style="width:600px; height:100px;"></textarea></p>
+<p>Reveal the solution to check your work.</p>
+<p><button onclick="document.getElementById('Example3Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Reveal Answer</button></p>
+<div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer"><div style="visibility:hidden;" id="Example3Answer">
+<ol>
+<li>Copy and paste the data into the calculator. A scatter plot is created.</li>
+<li>Enter <em>y</em><sub>1</sub> ~ <em>mx</em><sub>1</sub> + <em>b</em> to perform a linear regression.</li>
+<li>Enter <em>y</em><sub>1</sub> ~ <em>ax</em><sub>1</sub><sup>2</sup> + <em>bx</em><sub>1</sub> + <em>c</em> to perform a quadratic regression.</li>
+<li>Study the shape of each function compared to the data: the quadratic function seems to better fit the data. It goes through more actual data points and follows the increasing and decreasing behavior of the data.</li>
+<li>Analyze the values of <em>r</em> and <em>r</em><sup>2</sup>, where applicable. The linear regression gives an <em>r</em> value of 0.77 and an <em>r</em><sup>2</sup> value of 0.59. Neither of these values are close to 1, indicating a weak fit. The quadratic regression gives an <em>r</em><sup>2</sup> value of 0.98; this value is much closer to 1 than the linear regression results, indicating the quadratic model is a better fit. Notice the quadratic regression does not provide an <em>r </em>value because it is not linear and cannot be transformed into a linear regression.</li>
+<li>Read the parameter values of <em>a</em>, <em>b</em>, and <em>c</em> from the calculator; substitute these into the general form of a quadratic equation to state the regression equation. The results of <em>a</em>, <em>b</em>, and <em>c</em> have been rounded to the nearest hundredth.</li>
+</ol>
+<p><em>y</em> = -0.01<em>x</em><sup>2</sup> + 1.08<em>x</em> + 0.17</p>
+<p><a href="TB.EDHS.MA006.X.1.14/Example3GraphAnswer.png" target="_blank"><img src="TB.EDHS.MA006.X.1.14/Example3GraphAnswer.png" width="600" height="311" alt="a screenshot of the graphing calculator showing a table of values, its scatter plot, a linear regression, and a quadratic regression. The quadratic regression fits the data better than the linear regression."/></a></p>
+</div></div>
+<h3>Making Predictions</h3>
+<p>Regression equations are useful for making predictions in the data. You can substitute a value for the independent variable in the regression equation and solve for the dependent variable to find values not given in the actual data set. When making predictions, you are either interpolating or extrapolating. <strong>Interpolation</strong> refers to making predictions that lie <em>within</em> the lowest and highest values of the actual data points. <strong>Extrapolation</strong> refers to making predictions that lie outside the lowest and highest values of the actual data points. It is necessary to be cautious when extrapolating; predictions become less reliable as you predict with values further away from the given data range.</p>
+<p><strong><u>Example 4</u></strong></p>
+<p>Data is collected on the amount of money in a person's savings account over a period of eight months.</p>
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<td width="102">
+<p><strong>Month</strong></p>
+</td>
+<td width="132">
+<p><strong>Savings (Dollars)</strong></p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>1</p>
+</td>
+<td width="132">
+<p>650</p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>2</p>
+</td>
+<td width="132">
+<p>762.77</p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>3</p>
+</td>
+<td width="132">
+<p>899.90</p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>4</p>
+</td>
+<td width="132">
+<p>1039.95</p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>5</p>
+</td>
+<td width="132">
+<p>1275.32</p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>6</p>
+</td>
+<td width="132">
+<p>1599.12</p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>7</p>
+</td>
+<td width="132">
+<p>1851.25</p>
+</td>
+</tr>
+<tr>
+<td width="102">
+<p>8</p>
+</td>
+<td width="132">
+<p>2153.93</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>The data exhibits an exponential pattern and an exponential regression is performed. The equation that models the data is <em>y</em> = 535.74(1.19<sup>)x</sup>. Using this equation, predict the amount of money in a person's savings account after 11 months. Determine whether this is an interpolated or extrapolated prediction.</p>
+<p><textarea id="Example4" maxlength="3000" style="width:600px; height:100px;"></textarea></p>
+<p>Reveal the solution to check your work.</p>
+<p><button onclick="document.getElementById('Example4Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Reveal Answer</button></p>
+<div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer"><div style="visibility:hidden;" id="Example4Answer">
+<p>Substitute<em> x</em> = 11 into the equation and simplify.</p>
+<p><em>y</em> = 535.74(1.19<sup>11</sup>) = 3630.53517</p>
+<p>It can be predicted that a person will have $3630.54 in their savings account after 11 months. Since 11 is outside the data range of independent values, this is an extrapolated prediction.</p>
+</div></div>
+<h2 id="summary">Summary</h2>
+<p>Scatter plots are a graphical way to analyze patterns and represent relationships between two quantitative variables. Scatter plots may exhibit relationships that can be modeled by a variety of functions. Regression analysis is performed to fit a function to the data and find the equation that models the function. This regression equation is used to make predictions in the data. Continue to the Concept Reinforcement section for additional practice!</p>
+<hr>
+	<div class="conceptReinforcement"><h3 id="ConceptReinforcement">Concept Reinforcement</h3>
+	<p><strong>For questions 1&ndash;9, use the following data. While you may use a calculator or spreadsheet software of your choosing, this lesson uses <a href="https://www.desmos.com/calculator" target="_blank">Desmos</a> to graph and perform regression.</strong></p>
+<p>Field researchers are studying a fish population. They record data on months since their study started and the number of fish in the population.</p>
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<td width="120">
+<p><strong>Months Since Study Started</strong></p>
+</td>
+<td width="144">
+<p><strong>Number of Fish in the Population</strong></p>
+</td>
+</tr>
+<tr>
+<td width="120">
+<p>0</p>
+</td>
+<td width="144">
+<p>30</p>
+</td>
+</tr>
+<tr>
+<td width="120">
+<p>1</p>
+</td>
+<td width="144">
+<p>50</p>
+</td>
+</tr>
+<tr>
+<td width="120">
+<p>2</p>
+</td>
+<td width="144">
+<p>85</p>
+</td>
+</tr>
+<tr>
+<td width="120">
+<p>3</p>
+</td>
+<td width="144">
+<p>160</p>
+</td>
+</tr>
+<tr>
+<td width="120">
+<p>4</p>
+</td>
+<td width="144">
+<p>307</p>
+</td>
+</tr>
+<tr>
+<td width="120">
+<p>5</p>
+</td>
+<td width="144">
+<p>520</p>
+</td>
+</tr>
+</tbody>
+</table>
+	<ol>
+	<li>Create a scatter plot of the data. Include a title and labeled axes.</li>
+	<textarea id="response1" maxlength="3000"></textarea>
+	<li>Analyze the pattern of the data. Which type of function, if any, could model the data?</li>
+	<textarea id="response2" maxlength="3000"></textarea>
+	<li>Perform a linear regression on the data.</li>
+	<textarea id="response3" maxlength="3000"></textarea>
+	<li>Perform an exponential regression on the data.</li>
+	<textarea id="response4" maxlength="3000"></textarea>
+	<li>Perform a power regression on the data.</li>
+	<textarea id="response5" maxlength="3000"></textarea>
+	<li>Analyze the results of each regression; which regression best models the data? Explain your reasoning.</li>
+	<textarea id="response6" maxlength="3000"></textarea>
+	<li>Provide the regression equation. Round parameter values to the nearest hundredth.</li>
+	<textarea id="response7" maxlength="3000"></textarea>
+	<li>Predict the number of fish in the population after 3.5 months. Determine whether this is an interpolated or extrapolated prediction.</li>
+	<textarea id="response8" maxlength="3000"></textarea>
+	<li>Predict the number of fish in the population after 7 months. Determine whether this is an interpolated or extrapolated prediction.</li>
+	<textarea id="response9" maxlength="3000"></textarea>
+	</ol>
+	</div>
+	</div>
+	</article>
+		
+        <script src="/HS/JS/Textbooks/Textbook.js"></script>
+    </body>
+</html>
+	

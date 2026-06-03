@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <script id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <meta charset="utf-8" />
+    <!-- Insert Lesson Title for html window-->
+    <title>Induced Electric Fields</title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Insert all page elements inside the wrapper div!-->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Induced Electric Fields</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Induced Electric Fields</a></li>
+						<li><a href="#heading1">Magnetic Fields</a></li>
+						<li><a href="#heading2">Induced Electric Fields</a></li>
+						<li><a href="#Summary">Calculating Power Cost </a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+		
+		
+		
+		<h2 id="heading1">Magnetic Fields</h2>
+<p>Magnetic fields all have north and south poles. There is no known magnetic monopole. The strength of the magnetic field that is created by an electric current is given by:</p>
+<p>Magnetic Flux (<em>&Phi;<sub>m</sub></em>) = <em>BA</em></p>
+<p>Where:</p>
+<p><em>&Phi;<sub>m</sub></em> = the magnetic flux in webers (Wb) or maxwell (Mx)</p>
+<p><em>B</em> = the magnetic flux density in tesla (T) or gauss (G)</p>
+<p><em>A </em>= area in square meters (m<sup>2</sup>) perpendicular to B</p>
+
+<p>The formula for determining the magnetic flux density of a solenoid is:</p>
+<p><math alt="Magnetic fluz density equals permeability of free space times the current times the number of turns in the coil divided by the length of the coil.">
+ <mrow>
+  <mi>B</mi><mo>=</mo><msub>
+   <mi>&#x03BC;</mi>
+   <mn>0</mn>
+  </msub>
+  <mi>I</mi><mfrac>
+   <mi>N</mi>
+   <mi>L</mi>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+
+<p>Where:</p>
+<p><em>B</em> = the magnetic flux density in tesla (T)</p>
+<p><em>&mu;<sub>0</sub></em> = the permeability of free space of 4&pi; &times; 10<sup>-7</sup> T∙m/A</p>
+<p><em>I</em> = the current in amperes (A)</p>
+<p><em>N</em> = the number of current loops</p>
+<p><em>L</em> = the length of the solenoid in meters (m)</p>
+
+<p><img src="TB.EDHS.SC006.C.3.4/current1.png" alt="The image shows a solenoid with a current flowing in on the right side of the coil and flowing out on the left. The length of the coil is labeled with L. Arrows leaving the coil to the right are labeled as the lines of magnetic flux."</p>
+<p class="caption">A solenoid is a current-carrying coil that generates a magnetic field.</p>
+<p>The magnetic field is concentrated in the center of the solenoid and the structure of the magnetic field is a set of field lines that exit the solenoid as defined by the Right-Hand Rule.</p>
+<p><strong>Right-Hand Rule</strong></p>
+<p>With an open hand curl the fingers in the direction of the conventional current in the coils of the solenoid. The conventional current flows from the positive (+) terminal of the power supply through the solenoid coils and back to the negative (-) terminal of the power supply. When the thumb is extended perpendicular to the tubular structure of the solenoid which is depicted by the curled fingers the magnetic field is in the direction of the extended thumb which is also perpendicular to the direction of the current.</p>
+<p>This is the magnetic field that is produced by the electric current. The magnetic field lines exit the solenoid as in the figure, in the direction of the thumb using the Right-Hand Rule. At the center of the solenoid the lines are dense and straight. At further distance from the center, and inside the solenoid the magnetic field lines are less dense. As they exit the solenoid they extend forward and then curl around the outside of the solenoid aiming toward the other end of the solenoid similar to the pattern of the lines of magnetic flux in a permanent magnet.</p>
+<p>As with the magnetic field produced inside the curls of the solenoid there is also a magnetic field produced outside the solenoid flowing in the opposite direction. As the magnetic field lines exit the inside of the solenoid they turn out and back towards the other end. This outer magnetic field is also stronger closer to the solenoid and weaker at a distance further away. Therefore, when inducing an electromotive force (emf) or electric field in a conductor is discussed all these magnetic field lines can participate in the process though denser magnetic field lines (indicating a stronger magnetic field) exist closer to the solenoid.</p>
+<h2 id="heading2">Induced Electric Fields</h2>
+<p>An electric field or electromotive force (a synonymous term for electric field) is induced in a current carrying loop by a moving magnetic field. A permanent magnet is one way to induce this electric field. To induce an electric field only requires a magnetic field and therefore the magnetic field produced by the solenoid can also induce an electric field. This electric field induced by a magnetic field is in a direction that opposes the direction of the movement of the magnetic field lines.</p>
+<p>Faraday's Law: <math alt="Electromotive force equals negative start frac change in magnetic flux over change in time end frac, which equals negative start frac change in the product of magnetic flux density times exposed area over the change in time end frac, which equals negative number of loops in the coil times start frac change in the product of magnetic flux density times exposed area over the change in time end frac">
+ <mrow>
+  <mi>E</mi><mo>=</mo><mo>&#x2212;</mo><mfrac>
+   <mrow>
+    <mi>&#x0394;</mi><msub>
+     <mi>&#x03A6;</mi>
+     <mi>m</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <mi>&#x0394;</mi><mi>t</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mo>&#x2212;</mo><mfrac>
+   <mrow>
+    <mi>&#x0394;</mi><mo stretchy='false'>(</mo><mi>B</mi><mi>A</mi><mo stretchy='false'>)</mo></mrow>
+   <mrow>
+    <mi>&#x0394;</mi><mi>t</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mo>&#x2212;</mo><mi>N</mi><mfrac>
+   <mrow>
+    <mi>&#x0394;</mi><mo stretchy='false'>(</mo><mi>B</mi><mi>A</mi><mo stretchy='false'>)</mo></mrow>
+   <mrow>
+    <mi>&#x0394;</mi><mi>t</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+
+<p>Where:<br /> <em>E</em> = the induced emf (a negative emf) in volts (V)<br /> ∆Ф<sub>m</sub> = the change in magnetic flux in webers (Wb) or maxwell (Mx)<br /> <em>B</em> = the magnetic flux density in tesla (T) or gauss (G)<br /> <em>A</em> = the area exposed to the magnetic flux density in square meters (m<sup>2</sup>)<br /> <em>N</em> = the number of turns of the coil<br /> ∆<em>t</em> = the change in time in seconds (s)</p>
+<p>An induced EMF is larger</p>
+<p>- for a larger number of turns (N) in the coil</p>
+<p>- for a larger change in the magnetic flux density (∆B)</p>
+<p>- for a larger coil area (∆A) exposed to the magnetic field</p>
+<p>- for a smaller time interval (∆t)</p>
+
+<p>Therefore, the induced emf can be created with the magnetic field of a permanent magnet or the magnetic field produced using a solenoid and an electric current.</p>
+
+<p><strong>Example 1</strong></p>
+<p>A solenoid is being built to produce enough magnetic flux density (B) to induce an emf (electric field) of 1,000V in another coil.</p>
+<p>The solenoid is described by <math alt="Magnetic fluz density equals permeability of free space times the current times the number of turns in the coil divided by the length of the coil">
+ <mrow>
+  <mi>B</mi><mo>=</mo><msub>
+   <mi>&#x03BC;</mi>
+   <mn>0</mn>
+  </msub>
+  <mi>I</mi><mfrac>
+   <mi>N</mi>
+   <mi>L</mi>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+
+<p>The emf is described by <math alt="Electromotive force equals negative number of loops in the coil times start frac change in the product of magnetic flux density times exposed area over the change in time end frac">
+ <mrow>
+  <mi>E</mi><mo>=</mo><mo>&#x2212;</mo><mi>N</mi><mfrac>
+   <mrow>
+    <mi>&#x0394;</mi><mo stretchy='false'>(</mo><mi>B</mi><mi>A</mi><mo stretchy='false'>)</mo></mrow>
+   <mrow>
+    <mi>&#x0394;</mi><mi>t</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p>You need to determine how to develop the 1,000 Volts of electric field (emf). The secondary coil has 20 turns (N) and the area (A) is 1 m<sup>2</sup>.</p>
+<p>What you need to first focus on is the rate of change in B.</p>
+<p>You can solve the emf equation for <math alt="Change in magnetic flux density over change in time">
+ <mrow>
+  <mfrac>
+   <mrow>
+    <mi>&#x0394;</mi><mi>B</mi></mrow>
+   <mrow>
+    <mi>&#x0394;</mi><mi>t</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p><math alt="Change in magnetic flux density over change in time">
+ <mrow>
+  <mfrac>
+   <mrow>
+    <mi>&#x0394;</mi><mi>B</mi></mrow>
+   <mrow>
+    <mi>&#x0394;</mi><mi>t</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mi>E</mi>
+   <mrow>
+    <mo>&#x2212;</mo><mi>N</mi><mi>A</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>1000</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mo stretchy='false'>(</mo><mo>&#x2212;</mo><mn>20</mn><mo stretchy='false'>)</mo><mo stretchy='false'>(</mo><mn>1</mn><msup>
+     <mrow>
+      <mtext>&#x00A0;m</mtext></mrow>
+     <mn>2</mn>
+    </msup>
+    <mo stretchy='false'>)</mo></mrow>
+  </mfrac>
+  <mo>=</mo><mo>&#x2212;</mo><mn>50</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'>
+   <mtext>T</mtext>
+   <mtext>s</mtext>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p>To get an emf of 1,000 V, you now need to find the current. You have a primary solenoid with 400 turns (N) and a length (L) of 10 cm and you cannot have more than a current (I) of 1000 Amps.</p>
+<p>Using the formula <math alt="Magnetic fluz density equals permeability of free space times the current times the number of turns in the coil divided by the length of the coil">
+ <mrow>
+  <mi>B</mi><mo>=</mo><msub>
+   <mi>&#x03BC;</mi>
+   <mn>0</mn>
+  </msub>
+  <mi>I</mi><mfrac>
+   <mi>N</mi>
+   <mi>L</mi>
+  </mfrac>
+  </mrow>
+</math>
+ and making a few trials, you can determine how to induce 1,000 V in the coils.</p>
+<p>Try first with the maximum current <math alt=" Magnetic fluz density equals permeability of free space times the current times the number of turns in the coil divided by the length of the coil, which equals 4 pi times 10 to the negative seventh times 1000 amps times start frac 400 over 0.1 meters end frac, which equals 5.02 teslas">
+ <mrow>
+  <mi>B</mi><mo>=</mo><msub>
+   <mi>&#x03BC;</mi>
+   <mn>0</mn>
+  </msub>
+  <mi>I</mi><mfrac>
+   <mi>N</mi>
+   <mi>L</mi>
+  </mfrac>
+  <mo>=</mo><mfenced>
+   <mrow>
+    <mn>4</mn><mi>&#x03C0;</mi><mtext>&#x00A0;</mtext><mo>&#x00D7;</mo><msup>
+     <mrow>
+      <mtext>&#x00A0;10</mtext></mrow>
+     <mrow>
+      <mo>&#x2212;</mo><mn>7</mn></mrow>
+    </msup>
+    <mtext>&#x00A0;</mtext><mfrac bevelled='true'>
+     <mrow>
+      <mtext>Tm</mtext></mrow>
+     <mtext>A</mtext>
+    </mfrac>
+    </mrow>
+  </mfenced><mo stretchy='false'>(</mo><mn>1000</mn><mtext>&#x00A0;A)</mtext><mfenced>
+   <mrow>
+    <mfrac>
+     <mrow>
+      <mn>400</mn></mrow>
+     <mrow>
+      <mn>0.1</mn><mtext>&#x00A0;m</mtext></mrow>
+    </mfrac>
+    </mrow>
+  </mfenced><mo>=</mo><mn>5.03</mn><mtext>&#x00A0;T</mtext></mrow>
+</math>
+</p>
+
+<p>This appears to be not even close. You need a change in magnetic flux density of 50 T/s but you have a B of only 5 T.</p>
+<p>One option remains. That of forcing the magnetic flux density to change faster by changing the time interval. To get 50 T/s, you would need a time interval of approximately 0.1 seconds.</p>
+<p>This is a solution that works,<math alt="5 teslas over 0.1 seconds equals 50 teslas per second">
+ <mrow>
+  <mfrac>
+   <mrow>
+    <mn>5</mn><mtext>&#x00A0;T</mtext></mrow>
+   <mrow>
+    <mn>0.1</mn><mtext>&#x00A0;s</mtext></mrow>
+  </mfrac>
+  <mo>=</mo><mn>50</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'>
+   <mtext>T</mtext>
+   <mtext>s</mtext>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p>Therefore, in order to induce an emf of 1,000 V using the formula of <math alt="Electromotive force equals negative number of loops in the coil times start frac change in the product of magnetic flux density times exposed area over the change in time end frac">
+ <mrow>
+  <mi>E</mi><mo>=</mo><mo>&#x2212;</mo><mi>N</mi><mfrac>
+   <mrow>
+    <mi>&#x0394;</mi><mo stretchy='false'>(</mo><mi>B</mi><mi>A</mi><mo stretchy='false'>)</mo></mrow>
+   <mrow>
+    <mi>&#x0394;</mi><mi>t</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+ as a guide, you could utilize the full 1,000 A of current, but force the rate of change to be 0.1 seconds.</p>
+		
+		
+	
+	
+		
+            <h2 id="ConceptReinforcement"><em>Concept Reinforcement</em></h2>
+            <ol>
+                <li>
+                    <p>Define two sources of a magnetic field. 
+</p>
+                    <p><textarea id="response1" maxlength="3000"></textarea></p>
+                </li>
+				
+				<li>
+                   <p>Define two ways to induce an electric field in a current carrying loop. 
+</p>
+                    <p><textarea id="response2" maxlength="3000"></textarea></p>
+                </li>
+				
+				<li>
+                    
+					Solve the following problems:<br />
+					
+					A.	Calculate the magnetic flux density (B) with a current (I) of 500 A, number of turns (N) of 1000, and length (L) of 20 cm.<br />
+					B.	Using the magnetic flux density (B) from exercise A determine the induced EMF if the coil has 20 turns (N), and area (A) of 1 m<sup>2</sup>, and the magnetic flux density (B) is exposed to the coil within a time (∆t) 0.1 seconds.<br />
+					C.	From exercise A and exercise B define three ways to double the EMF created, and to increase the EMF created by ten times.
+
+						
+</p>
+                    <p><textarea id="response3" maxlength="3000"></textarea></p>
+                </li>
+				
+			
+               
+			   
+			   
+		
+            </ol>
+
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

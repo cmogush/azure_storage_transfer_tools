@@ -1,0 +1,665 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Evaluating Algebraic Expressions</title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- Put all page elements inside the wrapper div!-->
+        <header>
+            <h1 id="title">Evaluating Algebraic Expressions</h1>
+            <div class="objectiveTitle">Objectives:</div>
+            <div class="objective">
+                <ul>
+                    <li>Evaluate an expression with two variables.</li>
+                    <li>Evaluate an expression that contains fractions and decimals.</li>
+                    <li>Evaluate an expression that contains exponents.</li>
+                </ul>
+            </div>
+        </header>
+        <nav>
+            <!-- Put major navigational links here!-->
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Evaluating Algebraic Expressions</a></li>
+                        <li><a href="#heading1">The Basics of Expressions</a></li>
+                        <li><a href="#heading2">Evaluating Algebraic Expressions</a></li>
+                        <li><a href="#summary">Summary</a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+            <!-- Put the full text of the work inside the article element!-->
+            <h2 id="heading1">The Basics of Expressions</h2>
+
+
+            <h3>Comparing Numerical and Algebraic Expressions</h3>
+
+            <p>In mathematics, an expression may consist of numbers, operators, and symbols grouped together that show the value of something. Expressions do not contain an equal sign (=). There are numerical expressions as well as algebraic expressions.
+                Study the examples of each type of expression in the table that follows.</p>
+
+            <table border="1" cellspacing="0" cellpadding="3">
+                <tr>
+                    <th width="300" valign="middle">Numerical Expressions</td>
+                        <th width="300" valign="middle">Algebraic Expressions</td>
+                </tr>
+                <tr>
+                    <td width="300" style="text-align: center">
+                        <p>4 &middot; 9 &middot; 25</p>
+                        <p>3 + 8 &minus; 2</p>
+                        <p>5(7 + 1)</p>
+                    </td>
+                    <td width="300" style="text-align: center">
+                        <p>5<em>p</em></p>
+                        <p>3<em>a</em> + 6</p>
+                        <p>2<em>x</em> &minus; <em>y</em><sup>2</sup></p>
+                    </td>
+                </tr>
+            </table>
+            <p>Can you spot any differences between the numerical and algebraic expression examples? Note any differences you found in the text box provided.</p>
+
+            <textarea maxlength="3000" id="expression_examples"></textarea>
+
+
+            <p>How did you do? The main difference between numerical and algebraic expressions is the use of variables. Algebraic expressions contain variables which represent unknown values.</p>
+
+
+            <h3>Parts of an Algebraic Expression</h3>
+
+            <p>Algebraic expressions are combinations of numbers, variables, and at least one arithmetic operation. An algebraic expression may consist of terms, variables, coefficients, and constants.</p>
+            <p><img src="TB.EDHS.2018.MA.X.2/clip_image028.png" width="474" height="372" alt="the expression 3 times a minus 7 times b plus 5 with terms 3 times a comma negative 7 times b comma 5 coefficients of 3 and negative 7 and constant of 5">&nbsp;</p>
+            <p>Can you describe the meaning of each part of an algebraic expression? In your notebook or digital notes, write the definition of terms, variables, coefficients, and constants. When you are done, check your answers using the information that
+                follows.</p>
+
+            <table border="1" cellspacing="0" cellpadding="3">
+                <tr>
+                    <th width="200" style="vertical-align: middle">Parts of Algebraic Expressions</td>
+                        <th width="%" style="vertical-align: middle">Definition</td>
+                </tr>
+                <tr>
+                    <td width="200" style="text-align: center"><button onclick="document.getElementById('Question1Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Term</button></td>
+                    <td width="%" valign="middle">
+                        <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                            <div style="visibility:hidden;" id="Question1Answer">
+                                A signed number, variable, or a constant multiplied by a variable or variables.
+                            </div>
+                        </div>
+                    </td>
+
+                </tr>
+                <tr>
+                    <td width="200" style="text-align: center"><button onclick="document.getElementById('Question2Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Variable</button></td>
+                    <td width="%" valign="middle">
+                        <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                            <div style="visibility:hidden;" id="Question2Answer">
+                                An unknown value usually represented by a letter.
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="200" style="text-align: center"><button onclick="document.getElementById('Question3Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Coefficient</button></td>
+                    <td width="%" valign="middle">
+                        <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                            <div style="visibility:hidden;" id="Question3Answer">
+                                The numerical factor of a multiplication expression that contains a variable. For example, in the term 2<em>x</em>, the coefficient is 2.
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="200" style="text-align: center"><button onclick="document.getElementById('Question4Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Constant</button></td>
+                    <td width="%" valign="middle">
+                        <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                            <div style="visibility:hidden;" id="Question4Answer">
+                                A number that cannot change its value. For example, in the expression 2<em>x</em> + 3, the term 3 is a constant.
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <h2 id="heading2">Evaluating Algebraic Expressions</h2>
+
+
+            <h3>Defining Evaluation and Substitution</h3>
+
+            <p><strong>Evaluating</strong> an expression means finding its value. When working with numerical expressions, you simplify the expression using number properties until you are left with a single numerical value.</p>
+
+            <p>For example, the Commutative and Associative Properties can be used to simplify the numerical expression 25 + 48 + 75.</p>
+
+            <blockquote>
+                <table border="0" cellspacing="0" cellpadding="3">
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>
+                                25 + 48 + 75 </td>
+                        <td width="%" class="no-border">
+                            <p>&nbsp;</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>= 25 + 75 + 48</p>
+                        </td>
+                        <td width="%" class="no-border">
+                            <p>Use the Commutative Property of Addition.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>= (25 + 75) + 48</p>
+                        </td>
+                        <td width="%" class="no-border">
+                            <p>Use the Associative Property of Addition to make groups of compatible numbers.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>= 100 + 48</p>
+                        </td>
+                        <td width="%" class="no-border">
+                            <p>&nbsp;</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>= 148</p>
+                        </td>
+                        <td width="%" class="no-border">
+                            <p>&nbsp;</p>
+                        </td>
+                    </tr>
+                </table>
+            </blockquote>
+
+            <p>When working with algebraic expressions, the variable(s) are replaced with given values before simplifying. This process is called <strong>substitution</strong>.</p>
+            <p>For example, to evaluate the expression 2<em>a</em> + 3<em>b</em> &minus; 16 when <em>a</em> = 2 and <em>b</em> = 4, first substitute the value 2 for <em>a</em> and 4 for <em>b</em>.</p>
+            <p>2(2) + 3(4) &minus; 16</p>
+            <p>Now that you have substituted values for the variables, you can continue to simplify as you would a numerical expressions.</p>
+
+            <blockquote>
+                <table border="0" cellspacing="0" cellpadding="3">
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>
+                                2(2) + 3(4) &minus; 16 </td>
+                        <td width="%" class="no-border">
+                            <p>&nbsp;</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>= 4 + 12 &minus; 16</p>
+                        </td>
+                        <td width="%" class="no-border">
+                            <p>Multiplication is performed fist, by the order of operations.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>= 16 &minus; 16 </p>
+                        </td>
+                        <td width="%" class="no-border">
+                            <p>Addition and subtraction are performed, working from left to right, by the order of operations.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="150" class="no-border">
+                            <p>= 0</p>
+                        </td>
+                        <td width="%" class="no-border">
+                            <p>&nbsp;</p>
+                        </td>
+                    </tr>
+                </table>
+            </blockquote>
+
+            <p>While evaluating some algebraic expressions may seem straightforward, others may require you to pay careful attention to the order of operations, especially when expressions contain exponents. You should also be aware of simplifying and performing
+                operations with negative signs, as this is a common area for mistakes. The following section will guide you through a variety of examples, including exponents, fractions, and decimals.</p>
+
+            <h3>Practice</h3>
+
+            <p>
+                <strong><u>Example 1</u></strong></p>
+            <p>
+                Evaluate 6<em>t</em> &minus; 20 &minus; 32<em>u</em> when <em>t</em> = 6 and <em>u</em> = <img class="valign-middle" src="			TB.EDHS.2018.MA.X.2/clip_image030.png" width="9" height="38" align="absmiddle" alt="one fourth">&nbsp;</p>
+
+            <textarea maxlength="3000" id="example_1"></textarea>
+
+
+            <p>
+                <strong><em>Solution</em></strong></p>
+            <p>How did you do?</p>
+            <p><button onclick="document.getElementById('Question5Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Example 1 Solution</button></p>
+
+            <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                <div style="visibility:hidden;" id="Question5Answer">
+                    <table border="0" cellspacing="0" cellpadding="3">
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>
+                                    6<em>t</em> &minus; 20 &minus; 32<em>u</em></td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 6(6) &minus; 20 &minus; 32(<img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image030.png" width="9" height="38" align="absmiddle" alt="one fourth">)</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Replace <em>t</em> with 6 and <em>u</em> with <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image030.png" width="9" height="38" align="absmiddle" alt="one fourth"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 36 &minus; 20 &minus; 8 </p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Follow the order of operations and perform multiplication first.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 16 &minus; 8 </p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Perform subtraction, working from left to right.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 8</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+
+
+            <p><strong><u>Example 2</u></strong></p>
+            <p>
+                Evaluate 8<em>j</em> &minus; <em>k</em> + 14 when <em>j</em> = 0.25 and <em>k</em> = 1</p>
+
+            <textarea maxlength="3000" id="example_2"></textarea>
+
+
+            <p>
+                <strong><em>Solution</em></strong></p>
+            <p>
+                How did you do?</p>
+            <p><button onclick="document.getElementById('Question6Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Example 2 Solution</button></p>
+
+            <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                <div style="visibility:hidden;" id="Question6Answer">
+                    <table border="0" cellspacing="0" cellpadding="3">
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>
+                                    8<em>j</em> &minus; <em>k</em> + 14</td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 8(0.25) &minus; (1) + 14</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Replace <em>j</em> with 0.25 and <em>k</em> with 1.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 2 &minus; 1 + 14</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Follow the order of operations and perform multiplication first.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 1 + 14</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Perform subtraction and addition, working from left to right.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 15</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+
+            <p><strong><u>Example 3</u></strong></p>
+            <p>
+                Evaluate 8<em>a</em> &minus; 1 + 0.5<em>b</em> when <em>a</em> = <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image030.png" width="9" height="38" align="absmiddle" alt="one fourth"> and <em>b</em> = 10</p>
+
+            <textarea maxlength="3000" id="example_3"></textarea>
+
+            <p>
+                <strong><em>Solution</em></strong></p>
+            <p>
+                How did you do?</p>
+            <p><button onclick="document.getElementById('Question7Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Example 3 Solution</button></p>
+
+            <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                <div style="visibility:hidden;" id="Question7Answer">
+                    <table border="0" cellspacing="0" cellpadding="3">
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>8<em>a</em> &minus; 1 + 0.5<em>b</em></p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 8(<img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image030.png" width="9" height="38" align="absmiddle" alt="one fourth">) &minus; 1 + 0.5(10)</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Replace <em>a</em> with <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image030.png" width="9" height="38" align="absmiddle" alt="one fourth"> and <em>b</em> with 10.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 2 &minus; 1 + 5</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Follow the order of operations and perform multiplication first.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 1 + 5</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Perform subtraction and addition, working from left to right.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 6</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+
+            <p><strong><u>Example 4</u></strong></p>
+            <p>
+                Evaluate <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-<em>x</em><sup>2</sup> + 3<em>y</em> &minus; 6 when <em>x</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-1
+                and <em>y</em> = 2</p>
+
+            <textarea maxlength="3000" id="example_4"></textarea>
+
+            <p>
+                <strong><em>Solution</em></strong></p>
+            <p>
+                How did you do?</p>
+            <p><button onclick="document.getElementById('Question8Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Example 4 Solution</button></p>
+
+            <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                <div style="visibility:hidden;" id="Question8Answer">
+                    <table border="0" cellspacing="0" cellpadding="3">
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>
+                                    <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-<em>x</em><sup>2</sup> + 3<em>y</em> &minus; 6 </td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-(<img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-1)<sup>2</sup> + 3(2) &minus; 6</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Replace <em>x</em> with <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-1 and <em>y</em> with 2. Be careful with the negative signs. The negative sign in front of <em>x</em> remains, and
+                                    the negative sign from the given value of <em>x</em> is placed inside parentheses.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-(1) + 3(2) &minus; 6 </p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Follow the order of operations and simplify the exponent first.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-1 + 6 &minus; 6 </p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Next, continue to follow the operations and perform multiplication. Do not forget about the negative sign in front of the 1.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 5 &minus; 6 </p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Perform addition and subtraction, working from left to right. Keep the negative sign in front of the 1 in mind as you perform addition.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-1</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Notice the final answer is negative. It is important to be careful with signs, otherwise your final answer may be incorrect.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+
+            <p><strong><u>Example 5</u></strong></p>
+            <p>
+                Evaluate <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image032.png" width="18" height="38" align="absmiddle" alt="8 over a squared"> &minus; 0.5<em>b</em><sup>2</sup> + 3 when <em>a</em> = 2 and <em>b</em> = <img width="3"
+                    height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-2</p>
+
+            <textarea maxlength="3000" id="example_5"></textarea>
+
+            <p>
+                <strong><em>Solution</em></strong></p>
+            <p>
+                How did you do?</p>
+            <p><button onclick="document.getElementById('Question9Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Example 5 Solution</button></p>
+
+            <div style="background-color:#EEE; border-radius:5px; padding:5px;" class="sampleAnswer">
+                <div style="visibility:hidden;" id="Question9Answer">
+                    <table border="0" cellspacing="0" cellpadding="3">
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>
+                                    <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image032.png" width="18" height="38" align="absmiddle" alt="8 over a squared"> &minus; 0.5<em>b</em><sup>2</sup> + 3</td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image032.png" width="18" height="38" align="absmiddle" alt="8 over a squared"> &minus; 0.5(<img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative"
+                                    />-2)<sup>2</sup> + 3</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Replace <em>a</em> with 2 and <em>b</em> with <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-2. </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image036.png" width="9" height="38" align="absmiddle" alt="8 over 4"> &minus; 0.5(4) + 3</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Follow the order of operations and simplify the exponent first.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 2 &minus; 2 + 3</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Next, continue to follow the operations and perform division and multiplication.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 0 + 3</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>Perform addition and subtraction, working from left to right.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="150" class="no-border">
+                                <p>= 3</p>
+                            </td>
+                            <td width="%" class="no-border">
+                                <p>&nbsp;</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+
+
+            <h2 id="summary">Summary</h2>
+
+            <p>
+                By the end of this lesson, you should be able to evaluate a variety of expressions, including algebraic expressions with two variables. You should also be able to evaluate algebraic expressions that contain terms with exponents, as well as coefficients,
+                constants, and given values in fraction and decimal form. Unlike numerical expressions, algebraic expressions contain variables that represent unknown values. Evaluating an algebraic expression means using given values in place of variables
+                and simplifying to obtain a single numerical value. This process is called substitution. Be sure to complete all exercises in the Concept Reinforcement section that follows. Remember, the key to being a successful math student is practice!
+            </p>
+            <hr/>
+            <div class="conceptReinforcement">
+                <h2 id="ConceptReinforcement">Concept Reinforcement</h2>
+
+                <ol>
+                    <li>
+                        Evaluate 6 + 3<em>f</em> when <em>f</em> = 4.5
+
+                        <textarea id="response1" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-2<em>x</em> &minus; 1 when <em>x</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-2
+
+                        <textarea id="response2" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate 4<em>a</em> + <em>b</em> &minus; 12 when <em>a</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-1 and <em>b</em> = 2.5
+
+                        <textarea id="response3" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate 11 &minus; 0.5<em>p</em> &minus; 2<em>r</em> when <em>p</em> = 4 and <em>r</em> = 5
+
+                        <textarea id="response4" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image010.png" width="9" height="38" align="absmiddle" alt="one third"><em>q</em> + 1 &minus; <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image012.png"
+                            width="9" height="38" align="absmiddle" alt="one half"><em>r</em> when <em>q</em> = 6 and <em>r</em> = 12
+
+                        <textarea id="response5" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate 0.5<em>m</em> &minus; 3 + <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image010.png" width="9" height="38" align="absmiddle" alt="one third"><em>n</em> when <em>m</em> = 10 and <em>n</em> = 9
+
+                        <textarea id="response6" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-2<em>x</em> &minus; 6 + 3<em>y</em> when <em>x</em> = <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image012.png" width="9" height="38"
+                            align="absmiddle" alt="one half"> and <em>y</em> = 0.25
+
+                        <textarea id="response7" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png" alt="negative" />-3<em>a</em><sup>2</sup> + <em>b</em><sup>3</sup> when <em>a</em> = 1 and <em>b</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png"
+                            alt="negative" />-1
+
+                        <textarea id="response8" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image038.png" width="18" height="41" align="absmiddle" alt="27 over j cubed"> + <em>k</em><sup>3</sup> &minus; 1 when <em>j</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.2/null.png"
+                            alt="negative" />-3 and <em>k</em> = 2
+
+                        <textarea id="response9" maxlength="3000"></textarea>
+
+
+                    </li>
+
+
+                    <li>
+                        Evaluate <img class="valign-middle" src="TB.EDHS.2018.MA.X.2/clip_image030.png" width="9" height="38" align="absmiddle" alt="one fourth"><em>m</em><sup>2</sup> + 3 &minus; 0.25<em>n</em> when <em>m</em> = 4 and <em>n</em> = 6
+
+                        <textarea id="response10" maxlength="3000"></textarea>
+
+
+                    </li>
+                </ol>
+            </div>
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

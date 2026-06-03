@@ -1,0 +1,624 @@
+<!doctype html>
+<html>
+	<script src="https://fred-wang.github.io/mathjax.js/mpadded-min.js"></script>
+<head>
+<meta charset="utf-8">
+<title>Residual Plots and Least Squares Regression</title>
+<link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet"/>
+</head>
+<body>
+<div id="wrapper">
+	<!-- Put all page elements inside the wrapper div!-->
+	<header>
+	<h1 id="title">Residual Plots and Least Squares Regression</h1>
+	<div class="objectiveTitle">
+		Objectives:
+	</div>
+	<div class="objective">
+		<ul>
+			<li>Create and analyze residual plots by hand and with technology.</li>
+ 			<li>Analyze the impact of removing outliers on regression lines.</li>
+		</ul>
+	</div>
+	</header>
+	<nav>
+	<!-- Put major navigational links here!-->
+	<ul>
+		<li><a href="#">Jump To...</a>
+		<ul>
+			<li><a href="#title">Residual Plots and Least Squares Regression</a></li>
+			<li><a href="#heading1">Introduction</a></li>
+			<li><a href="#heading2">Review</a></li>
+			<li><a href="#heading3">Residual Plots</a></li>
+			<li><a href="#heading4">Outliers with Linear Regression</a></li>
+			<li><a href="#summary">Summary</a></li>
+			<li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+		</ul>
+		</li>
+	</ul>
+	</nav>
+	<article>
+	<!-- Put the full text of the work inside the article element!-->
+		
+		
+	<h2 id="heading1">Introduction</h2>
+		
+<p>When working with a set of bivariate data, a great deal of tools exist that allow you to study the relationship between two variables in a data set. Specifically, you can use a scatter plot, line of best fit, least squares regression line, residuals, and residual plots to learn about the relationship between two variables. This lesson focuses on residual plots and how outliers affect regression lines. Do you sometimes get these terms confused? Keep the following information in your notes as you work through this lesson:</p>
+<ul>
+ <li>A scatter plot displays a data set with two variables. The independent variable lies on the horizontal axis while the dependent variable lies on the vertical axis.</li>
+ <li>A line of best fit can be estimated and drawn on a scatter plot. It represents predicted values not given in the data set.</li>
+ <li>A least squares regression line is a more accurate line of best fit. It is sometimes called a linear regression line or equation.</li>
+ <li>A residual is the vertical distance between a scatter plot point and the line of best fit.</li>
+ <li>A residual plot is a graph that shows residuals. The independent values lie on the horizontal axis while the residual values lie on the vertical axis.</li>
+</ul>
+		
+		
+	<h2 id="heading2">Review</h2>
+	
+		
+<p>Examine the following data which shows the relationship between time spent on a phone and battery life remaining (in hours).</p>
+<p><strong>Data:</strong></p>
+<table border="1" cellspacing="0" cellpadding="3">
+ <tr>
+ <td width="175" style="text-align: center; background-color: #ffeead"><strong>Time Spent on Phone<br>
+(in hours)</strong></td>
+ <td width="175" style="text-align: center; background-color: #ffeead"><strong>Battery Life Remaining<br>
+(in hours)</strong></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>1</p></td>
+ <td width="175" style="text-align: center"><p>9</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>2</p></td>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>4</p></td>
+ <td width="175" style="text-align: center"><p>6.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>6</p></td>
+ <td width="175" style="text-align: center"><p>6</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>7.5</p></td>
+ <td width="175" style="text-align: center"><p>4.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>9</p></td>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ </tr>
+</table>
+
+<p>This data is bivariate, meaning it consists of two variables. The independent variable is the time spent on phone and the dependent variable is battery life remaining. This data can further be studied by creating a scatter plot and estimating a line of best fit. In this example, the line of best fit is modeled by the equation <em>y</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.75<em>x</em> + 10. The line of best fit is used to make predictions. For example, if you wanted to predict the battery life remaining after a phone has been used for five hours, you can find the value of <em>y</em> on the line of best fit when the value of <em>x</em> is 5.</p>
+<p><img src="TB.EDHS.2018.MA.X.14/scatter_plot_battery_life_vs_time_on_phone_trend_line.png" width="624" height="483" alt="a scatter plot with a trend line drawn" >&nbsp;</p>
+<p>A <strong>residual</strong> is the difference between the actual value of <em>y</em> and the predicted value of <em>y</em> in a data set. It is the vertical distance from the actual data point to the point on the line of best fit or regression line. Examine the following graph to see the vertical distance from a point to the line of best fit, which represents the residual.</p>
+<p><img width="451" height="261" src="TB.EDHS.2018.MA.X.14/scatter_plot_residual_negative_0point5.png" alt="a scatter plot showing a residual" >&nbsp;</p>
+<p>Whether you are working with a graph or an equation, a residual is calculated by subtracting the predicted value of <em>y</em> from the actual value of <em>y</em>.</p>
+		
+		
+	<h2 id="heading3">Residual Plots</h2>
+		
+	
+		<p>Another tool for examining bivariate data is a residual plot. A residual plot is a graph that shows the independent values on the horizontal axis and the residuals on the vertical axis. These plots are a useful tool for identifying patterns in data and determining if a linear model is an appropriate fit for a set of data. Residual plots can be created both by hand and with technology, including graphing calculators and software.</p>
+<h3>Create Residual Plots by Hand</h3>
+<p><strong>Follow these steps to create a residual plot by hand:</strong></p>
+<ol>
+  <li>Create a scatter plot. The horizontal axis should contain a range that fits all <em>x</em>-values from the data set. The vertical axis should contain a range that fits all residuals from the data set.</li>
+  <li>Plot each residual point as (<em>x</em>, residual). The <em>x</em>-values are the actual, observed <em>x</em>-values. The residuals are the values you calculated by subtracting the predicted <em>y</em>-values from the actual <em>y</em>-values.</li>
+</ol>
+<p><strong><u>Example 1</u></strong></p>
+<p>Revisit the phone battery life data.</p>
+<table border="1" cellspacing="0" cellpadding="3">
+ <tr>
+ <td width="175" style="text-align: center; background-color: #ffeead"><strong>Time Spent on Phone<br>
+(in hours)</strong></td>
+ <td width="175" style="text-align: center; background-color: #ffeead"><strong>Battery Life Remaining<br>
+(in hours)</strong></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>1</p></td>
+ <td width="175" style="text-align: center"><p>9</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>2</p></td>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>4</p></td>
+ <td width="175" style="text-align: center"><p>6.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>6</p></td>
+ <td width="175" style="text-align: center"><p>6</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>7.5</p></td>
+ <td width="175" style="text-align: center"><p>4.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>9</p></td>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ </tr>
+</table>
+<p>Calculate the residuals and then create a residual plot.</p>
+<p><strong><em>Solution</em></strong></p>
+<table border="1" cellspacing="0" cellpadding="3">
+ <tr>
+ <td width="100" style="text-align: center; background-color: #E7E7E7"><strong><em>x</em></strong></td>
+ <td width="100" style="text-align: center; background-color: #E7E7E7"><strong><em>y</em></strong></td><br>
+ <td width="150" style="text-align: center; background-color: #E7E7E7"><strong>Predicted <em>y</em>-value</strong></td>
+ <td width="150" style="text-align: center; background-color: #E7E7E7"><strong>Residual</strong></td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>1</p></td>
+ <td width="100" style="text-align: center"><p>9</p></td>
+ <td width="100" style="text-align: center">9.25</td>
+ <td width="100" style="text-align: center"><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.25</td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>2</p></td>
+ <td width="100" style="text-align: center"><p>8</p></td>
+ <td width="100" style="text-align: center">8.5</td>
+ <td width="100" style="text-align: center"><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.5</td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>3.5</p></td>
+ <td width="100" style="text-align: center"><p>8</p></td>
+ <td width="100" style="text-align: center">7.38</td>
+ <td width="100" style="text-align: center">0.62</td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>4</p></td>
+ <td width="100" style="text-align: center"><p>6.5</p></td>
+ <td width="100" style="text-align: center">7</td>
+ <td width="100" style="text-align: center"><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.5</td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>6</p></td>
+ <td width="100" style="text-align: center"><p>6</p></td>
+ <td width="100" style="text-align: center">5.5</td>
+ <td width="100" style="text-align: center">0.5</td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>7.5</p></td>
+ <td width="100" style="text-align: center"><p>4.5</p></td>
+ <td width="100" style="text-align: center">4.38</td>
+ <td width="100" style="text-align: center">0.12</td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>8</p></td>
+ <td width="100" style="text-align: center"><p>3.5</p></td>
+ <td width="100" style="text-align: center">4</td>
+ <td width="100" style="text-align: center"><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.5</td>
+ </tr>
+ <tr>
+ <td width="100" style="text-align: center"><p>9</p></td>
+ <td width="100" style="text-align: center"><p>3.5</p></td>
+ <td width="100" style="text-align: center">3.25</td>
+ <td width="100" style="text-align: center">0.25</td>
+ </tr>
+</table>
+
+<p>The residual plot is created by graphing points (<em>x</em>, residual). For example, the first point on the residual plot is (1, <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.25).</p>
+<p><img src="TB.EDHS.2018.MA.X.14/residual_plot_ex1.png" width="624" height="205" alt="a residual plot" >&nbsp;</p>
+<h3>Using Technology to Create Residual Plots</h3>
+<p>Calculating residuals and residual plots by hand can be tedious and error-prone when working with larger sets of data. This is why it is important to be able to work with technology, including graphing calculators and software, to perform residual calculations. Technology can graph scatter plots, determine least squares regression equations, calculate residuals, and graph residual plots.</p>
+<p>A common graphing calculator is the TI-83. Learn how to <a href="http://media.edisonlearning.com/HS/MA/2018.MA.X/Docs/Linear_Regression_Calc.pdf" target="_blank">create a scatter plot, find a regression line, and graph the regression line using a TI-83</a>. If you have a different model or type of graphing calculator, there are many internet tutorials that show how to perform these calculations. Perform an internet search such as &quot;how to create a residual plot using &lt;&lt;enter calculator make and model&gt;&gt;&quot; to get directions for your specific calculator.</p>
+<p>Another common tool is spreadsheet software, such as Microsoft Excel. The following steps describe how to create a linear (or least squares) regression equation and graph a residual plot using Excel.</p>
+<p>First, access the <a href="http://media.edisonlearning.com/HS/MA/2018.MA.X/Docs/Regression_Line.xlsx" target="_blank">Regression Line Excel file</a>. Make sure to select the Linear Regression Line tab at the bottom of the screen. Next, enter the <em>x</em>-values in the <em>x</em>-column and the <em>y</em>-values in the <em>y</em>-column.</p>
+<p>After you enter the set of data, the remaining calculations are performed. This sheet will provide the slope <em>m</em> and <em>y</em>-intercept, <em>b</em>, for the regression equation.</p>
+<p><img width="491" height="293" src="TB.EDHS.2018.MA.X.14/excel_doc_m_b_equation.png" alt="Screenshot of excel file highlighting the m, b and equation" >&nbsp;</p>
+<p>The scatter plot showing the linear (or least squares) regression line is shown to the right of the equation.</p>
+<p><img src="TB.EDHS.2018.MA.X.14/excel_doc_linear_regression_plot.png" width="616" height="330" alt="Screenshot of excel document highlighting the linear regression plot" >&nbsp;</p>
+<p>Next, select the Residual Plot tab at the bottom of the screen. The <em>x</em>, <em>y</em>, <em>Predicted y</em> and <em>Residual</em> cells are automatically filled in and the residual plot is created.</p>
+<p><img src="TB.EDHS.2018.MA.X.14/excel_doc_residual_plot.png" width="607" height="250" alt="Residual plot highlighted on the excel document" >&nbsp;</p>
+<p>You may need to edit the graph based on the number of points in your data set. Select the residual plot; the <em>x</em>-column and <em>Residual</em> column will be highlighted.</p>
+<p><img src="TB.EDHS.2018.MA.X.14/excel_doc_x_residual_columns_highlighted.png" width="624" height="252" alt="x and residual highlighted with boxes not covering all values" >&nbsp;</p>
+<p>Select the box in the corner and move it to fit the amount of points that you have. Your new residual plot is shown.</p>
+<table border="0" cellspacing="0" cellpadding="3">
+    <tbody>
+        <tr>
+          <td width="50" class="no-border" style="text-align: center; vertical-align: middle; border-top: none; border-left: none; border-bottom: none; border-right: 1px solid">
+            <p><span style="color: red; font-size: 50px">!</span></p>
+            </td>
+          <td width="550" style="text-align: left; vertical-align: middle; border-top: 2px solid; border-left: 1px solid; border-bottom: 2px solid; border-right: 2px solid">
+			<p><strong>You can take a screen shot of this graph and upload to assessment questions that require a residual plot.</strong></p>
+          </td>
+        </tr>
+    </tbody>
+</table>
+<h3>Using Technology to Create Residual Plots</h3>
+<p>Residual plots are useful tools because they help you decide whether a linear model is appropriate for a set of data. Keep the following in mind when analyzing residual plots:</p>
+<ul>
+ <li>A <strong>linear model</strong> is appropriate when points on a residual plot are randomly placed, above and below the <em>x</em>-axis.</li>
+ <li>A <strong>non-linear model</strong> is appropriate when points on a residual plot follow a pattern and resemble a curve.</li>
+</ul>
+<p><strong><u>Example 2</u></strong></p>
+<p>Revisit the phone and battery life data once more. Study the residual plot created in Example 1.</p>
+<p><img src="TB.EDHS.2018.MA.X.14/residual_plot_ex1.png" width="624" height="205" alt="a residual plot" >&nbsp;</p>
+<p>Is a linear model appropriate for the set of data? Why or why not?</p>
+<p><strong><em>Solution</em></strong></p>
+<p>A linear model is appropriate for the residual plot because the data points are randomly distributed evenly above and below the <em>x</em>-axis. The data does not follow a pattern and does not resemble a curve.</p>
+		
+		
+	
+	<h2 id="heading4">Outliers with Linear Regression</h2>
+		
+		<p>You have seen how residual plots are created and are used to study the relationship in a set of data. Now you will explore another tool used in regression analysis, known as linear (or least squares) regression equations.</p><p>
+ Revisit the phone and battery life data once again. At the beginning of this textbook, the data set, along with a scatter plot and line of best fit equation were given. While the line of best fit is helpful for making predictions, the linear regression equation is an even more accurate prediction line. In other words, the linear regression equation is a more precise line of best fit. Examine the following table and compare the line of best fit equation and graph to the linear regression equation and graph.</p>
+<table border="1" cellspacing="0" cellpadding="3">
+ <tr>
+ <td width="325" class="no-border" style="text-align: center"><p><strong>Line of best fit</strong></p></td>
+ <td width="325" class="no-border" style="text-align: center"><p><strong>Linear regression line</strong></p></td>
+ </tr>
+ <tr>
+ <td width="325" class="no-border" style="text-align: center"><p><strong><em>y</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.75<em>x</em> + 10</strong></p></td>
+ <td width="325" class="no-border" style="text-align: center"><p><strong><em>y</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.71<em>x</em> + 9.76</strong></p></td>
+ </tr>
+ <tr>
+  <td width="325" style="text-align: center; vertical-align: middle"><p><img src="TB.EDHS.2018.MA.X.14/scatter_plot_line_best_fit.png" width="301" height="228" alt="scatter plot with line of best fit" ></p></td>
+  <td width="325" style="text-align: center; vertical-align: middle"><p><img src="TB.EDHS.2018.MA.X.14/scatter_plot_linear_regression_line.png" width="310" height="228" alt="scatter plot with linear regression line" ></p></td>
+ </tr>
+</table>
+
+<p>While the linear regression equation is a helpful tool for making very accurate predictions, its precision can be thrown off by certain data values. Specifically, if a data set contains outliers, these values can greatly affect the accuracy of the linear regression equation.</p>
+<p><strong>Outliers</strong> are points that lie outside most of the other values in a set of data. They are much smaller or much larger in value than other points in a set of data. An outlier may change the value of the slope and <em>y</em>-intercept of a regression line, making the equation much different than if the outlier was not part of the data set. In order to determine if an outlier greatly impacts a regression equation, first find the regression equation for the entire set of data. Then identify any outliers. Remove the outlier(s) from the data set. Calculate the regression equation again. Compare the slopes of each regression equation; if the slope has drastically changed, then the outlier is influential to the data.</p>
+<p><strong><u>Example 3</u></strong></p>
+<p>Revisit the phone and battery life data once again. This time, an outlier has been added to the data set.</p>
+<table border="1" cellspacing="0" cellpadding="3">
+<tr>
+ <td width="175" style="text-align: center; background-color: #ffeead"><strong>Time Spent on Phone<br>
+(in hours)</strong></td>
+ <td width="175" style="text-align: center; background-color: #ffeead"><strong>Battery Life Remaining<br>
+(in hours)</strong></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>1</p></td>
+ <td width="175" style="text-align: center"><p>9</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>2</p></td>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>4</p></td>
+ <td width="175" style="text-align: center"><p>6.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>6</p></td>
+ <td width="175" style="text-align: center"><p>6</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>7.5</p></td>
+ <td width="175" style="text-align: center"><p>4.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>8</p></td>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>9</p></td>
+ <td width="175" style="text-align: center"><p>3.5</p></td>
+ </tr>
+ <tr>
+ <td width="175" style="text-align: center"><p>18</p></td>
+ <td width="175" style="text-align: center"><p>1.5</p></td>
+ </tr>
+</table>
+<p>Use linear regression to describe how the outlier impacts the data. Is the outlier an influential point?</p>
+<p><strong><em>Solution</em></strong></p>
+<p>First, calculate the regression equation for the entire set of data. For this example, the Excel program was used for calculations.</p>
+<p><img width="612" height="375" src="TB.EDHS.2018.MA.X.14/excel_doc_linear_regression_calculations_ex3.png" alt="calculations for a linear regression equation" >&nbsp;</p>
+<p><img width="440" height="235" src="TB.EDHS.2018.MA.X.14/scatter_plot_linear_regression_line_ex3.png" alt="a linear regression line on a scatter plot" >&nbsp;</p>
+<p>Next, remove the outlier (18, 1.5). Calculate the regression equation again.</p>
+<p><img width="605" height="362" src="TB.EDHS.2018.MA.X.14/excel_doc_linear_regression_recalculations_ex3.png" alt="calculations for a linear regression equation" >&nbsp;</p>
+<p><img width="441" height="240" src="TB.EDHS.2018.MA.X.14/scatter_plot_linear_regression_line_recalculations_ex3.png" alt="a linear regression line on a scatter plot" >&nbsp;</p>
+<p>The regression equation for the entire set of data is <em>y</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.46<em>x</em> + 8.63. The regression equation when the outlier is removed is <em>y</em> = <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.71<em>x</em> + 9.76. By removing the outlier, the slope decreases from <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.46 to <img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.71 and the <em>y</em>-intercept increases from 8.63 to 9.76. Therefore, the outlier is an influential point.</p>
+		
+		
+	
+	<h2 id="summary">Summary</h2>
+		
+
+		<p>By the end of this lesson, you should be able to create residual plots by hand and with technology. You should also be able to analyze residual plots and determine if a linear model is a good fit for a set of data. Finally, you should be able to determine if outliers are influential points in a data set by using linear regression. Still feel like you need additional information? Make sure to take your time as you read and complete the practice problems in the textbook. Good luck in your adventures as a successful math student!</p>
+		
+	<hr/>
+	<div class="conceptReinforcement">
+		<h2 id="ConceptReinforcement">Concept Reinforcement</h2>
+		
+		<p><strong>Residual Plots by Hand</strong></p>
+
+		<ol>
+			<li>
+			Given the following data set, find the residuals and create a residual plot by hand.</li>
+				<table border="1" cellspacing="0" cellpadding="3">
+			 <tr>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><em><strong>x</strong></em></td>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><em><strong>y</strong></em></td><br>
+			 <td width="150" style="text-align: center; background-color: #a9c3d8"><strong>Predicted <em>y</em></strong></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-1</p></td>
+			 <td width="50" style="text-align: center"><p>6</p></td>
+			 <td width="100" style="text-align: center">3.5</td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 <td width="50" style="text-align: center"><p>5</p></td>
+			 <td width="100" style="text-align: center">2.5</td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 <td width="100" style="text-align: center">6.5</td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>5</p></td>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 <td width="100" style="text-align: center"><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-0.5</td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>6</p></td>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 <td width="100" style="text-align: center"><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-2.5</td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>8</p></td>
+			 <td width="50" style="text-align: center"><p><img width="3" height="3" src="TB.EDHS.2018.MA.X.14/null.png" alt="negative" />-1</p></td>
+			 <td width="100" style="text-align: center">0.5</td>
+			 </tr>
+
+			</table>
+			<textarea id="response1" maxlength="3000"></textarea>
+			<br>
+			</li>
+		
+			<li>
+			Given the following data set and least squares regression equation, find the residuals and create a residual plot by hand.</li>
+ 			<p><em>y</em> = 0.6<em>x</em> + 1</p>
+			<table border="1" cellspacing="0" cellpadding="3">
+			 <tr>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><strong><em>x</em></strong></td>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><strong><em>y</em></strong></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>0</p></td>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 <td width="50" style="text-align: center"><p>4</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>4</p></td>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>5</p></td>
+			 <td width="50" style="text-align: center"><p>4</p></td>
+			 </tr>
+			</table>
+			<textarea id="response2" maxlength="3000"></textarea>
+			<br>
+			</li>
+	</ol>
+	
+	
+	<p><strong>Residual Plots with Technology</strong></p>
+
+	
+	<ol start="3">
+	
+			<li>
+			Given the following data set, create a residual plot using any technology of your choice.</li>
+			<table border="1" cellspacing="0" cellpadding="3">
+			 <tr>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><strong><em>x</em></strong></td>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><strong><em>y</em></strong></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 <td width="50" style="text-align: center"><p>13</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>17</p></td>
+			 <td width="50" style="text-align: center"><p>4</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>15</p></td>
+			 <td width="50" style="text-align: center"><p>19</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>7</p></td>
+			 <td width="50" style="text-align: center"><p>5</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>8</p></td>
+			 <td width="50" style="text-align: center"><p>6</p></td>
+			 </tr>
+			 <td width="50" style="text-align: center"><p>16</p></td>
+			 <td width="50" style="text-align: center"><p>15</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>9</p></td>
+			 <td width="50" style="text-align: center"><p>17</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>10</p></td>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>6</p></td>
+			 <td width="50" style="text-align: center"><p>14</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>13</p></td>
+			 <td width="50" style="text-align: center"><p>14</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>18</p></td>
+			 <td width="50" style="text-align: center"><p>6</p></td>
+			 </tr>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 <td width="50" style="text-align: center"><p>12</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>18</p></td>
+			 <td width="50" style="text-align: center"><p>18</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>9</p></td>
+			 <td width="50" style="text-align: center"><p>6</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>20</p></td>
+			 <td width="50" style="text-align: center"><p>11</p></td>
+			 </tr>
+			</table>
+			<textarea id="response3" maxlength="3000"></textarea>
+			<br>
+			</li>
+	
+	</ol>
+	
+	
+	<p><strong>Analyzing Residual Plots</strong></p>
+
+
+	<ol start="4">
+	
+
+			<li>
+			Study the residual plot and then determine if a linear model or a non-linear model is appropriate for the plot. Explain your reasoning.</li>
+ 			<p><img width="560" height="387" src="TB.EDHS.2018.MA.X.14/CR_question_4_scatter_plot.png"></p>
+			<textarea id="response4" maxlength="3000"></textarea>
+			<br>
+			</li>
+	
+	
+			<li>
+			Study the residual plot and then determine if a linear model or a non-linear model is appropriate for the plot. Explain your reasoning.</li>
+			 <p><img width="500" height="407" src="TB.EDHS.2018.MA.X.14/CR_question_5_scatter_plot.png"></p>
+			<textarea id="response5" maxlength="3000"></textarea>
+			<br>
+			</li>
+	
+	
+	
+		</ol>
+
+
+	<p><strong>Outliers with Linear Regression</strong></p>
+
+
+		<ol start="6">
+
+
+			<li>
+			Given the following data set, identify the outlier. Use linear regression to describe how the outlier impacts the data. Is the outlier an influential point?</li>
+			<table border="1" cellspacing="0" cellpadding="3">
+			 <tr>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><strong><em>x</em></strong></td>
+			 <td width="50" style="text-align: center; background-color: #a9c3d8"><strong><em>y</em></strong></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>30</p></td>
+			 <td width="50" style="text-align: center"><p>19</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>4</p></td>
+			 <td width="50" style="text-align: center"><p>15</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>14</p></td>
+			 <td width="50" style="text-align: center"><p>14</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>8</p></td>
+			 <td width="50" style="text-align: center"><p>18</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>7</p></td>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>14</p></td>
+			 <td width="50" style="text-align: center"><p>15</p></td>
+			 </tr>
+			 <td width="50" style="text-align: center"><p>8</p></td>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 <td width="50" style="text-align: center"><p>9</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>3</p></td>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>1</p></td>
+			 <td width="50" style="text-align: center"><p>2</p></td>
+			 </tr>
+			 <tr>
+			 <td width="50" style="text-align: center"><p>9</p></td>
+			 <td width="50" style="text-align: center"><p>14</p></td>
+			 </tr>
+
+			</table>
+			<textarea id="response6" maxlength="3000"></textarea>
+			<br>
+			</li>
+
+
+			
+	</ol>
+
+
+	
+
+
+	</div>
+	</article>
+</div>
+<script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+</html>

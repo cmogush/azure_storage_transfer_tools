@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+
+
+
+
+<head>
+	<meta charset="utf-8">
+	<title>Geometric Sequences Practice</title>
+
+	<script src="https://use.typekit.net/eaw4uex.js"></script>
+	<script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+
+	<link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+
+
+	<!--[if lt IE 9]>
+  <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+
+
+</head>
+
+<body>
+	<div id="wrapper">
+
+		<header>
+			<img id="courseImage" height="128" width="128" src="/HS/CriticalConcepts/Icons%20Emojis/writing_in_a_book.png" alt="pencil writing in a book" />
+			<div id="courseName">
+				<p id="title" class="boxTitle">Geometric Sequences Practice</p>
+			</div>
+		</header>
+
+
+		<article id="content">
+			<p>
+				This lesson consists of four objectives:
+			</p>
+
+			<div class="objectivesBoxGreenBorderWhiteFill">
+				<div class="objectivesTextBlack">
+
+					<ol>
+						<li>
+							Determine if a sequence is geometric, and find the common ratio of a geometric sequence.
+						</li>
+						<li>
+							Construct both explicit and recursive formulas to model a geometric sequence.
+
+						</li>
+						<li>
+							Find a term of a geometric sequence using an explicit formula.
+
+						</li>
+						<li>
+							Apply geometric sequences to solve real-world applications.
+
+						</li>
+					</ol>
+				</div>
+			</div>
+
+			<p>The following exercises provide additional practice for each objective. Select which practice exercise
+				you need based on the objectives, or work through all of them for a comprehensive review.</p>
+			<p>Workspace is provided with each exercise to record your work. However, you may want to work through each
+				exercise in your notebook, correcting any steps as necessary based upon the solutions shown. This will
+				allow you to reference these items as you study for future assessments.</p>
+
+
+
+
+			<!--Objective 1 Button-->
+
+			<button class="accordion">Objective 1 &ndash; Determine if a sequence is geometric, and find the common
+				ratio of a geometric sequence.</button>
+
+			<!--Objective 1 panel div -->
+
+			<div class="panel">
+
+				<p style="text-align: center;"><img src="TB.Alg1CRC.6.24/sequence.png" width="460" height="264" alt="the geometric sequence start curly bracket 2, 6, 18, 54, ellipsis, end curly bracket has a first term a sub 1 of 2 and a common ratio r of 3" />
+				</p>
+				<p class="caption">This geometric sequence has a first term of two and a common ratio of three.
+					Multiplying
+					a term by the common ratio, <em>r</em>, produces the next term in the sequence.</p>
+				<p>A sequence is a list of numbers that are in a particular order. In a <strong>geometric
+						sequence</strong>,
+					the terms increase or decrease exponentially by a <strong>common ratio</strong>, <em>r</em>. The
+					first
+					term of a geometric sequence is denoted by <em>a</em><sub>1</sub>.</p>
+				<p>To identify a geometric sequence, determine if there is a common ratio between successive terms by
+					dividing each term value by the one before it in the sequence. If each quotient is the same, a
+					common
+					ratio exists and the sequence is geometric.</p>
+
+				<div id="practiceTitle">Practice 1</div>
+
+				<div id="practiceProblem">
+
+
+					<p>Determine if each sequence is geometric, and if so, identify its common ratio.</p>
+					<p>Sequence 1: {3, 4.5, 6.75, 10.125, &hellip; }</p>
+					<p><textarea style="height: 10em" maxlength="3000" id="practice_1_text1" class="textarea"></textarea>
+					</p>
+					<p><button onclick="document.getElementById('Question1Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+					<div class="sampleAnswerBox">
+						<div style="visibility:hidden;" id="Question1Answer" class="sampleAnswerText">
+							<p>
+								Divide each term value by the one before it in the sequence.
+							</p>
+							<blockquote>
+								<p>10.125 &divide; 6.75 = 1.5</p>
+								<p>6.75 &divide; 4.5 = 1.5</p>
+								<p>4.5 &divide; 3 = 1.5</p>
+							</blockquote>
+
+							<p>The quotients are the same, so the sequence is geometric. The
+								common ratio is 1.5.</p>
+
+						</div>
+
+					</div>
+					<p>Sequence 2: {4, 8, 12, 16, &hellip; }</p>
+					<p><textarea style="height: 10em" maxlength="3000" id="practice_1_text2" class="textarea"></textarea>
+					</p>
+					<p><button onclick="document.getElementById('Question2Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+					<div class="sampleAnswerBox">
+						<div style="visibility:hidden;" id="Question2Answer" class="sampleAnswerText">
+							<p>Divide each term value by the one before it in the sequence.</p>
+							<blockquote>
+								<p>16 &divide; 12 = 1.33</p>
+								<p>12 &divide; 8 = 1.5</p>
+								<p>8 &divide; 4 = 2</p>
+							</blockquote>
+							<p>The quotients are not the same, so the sequence is <em>not</em> geometric.</p>
+						</div>
+					</div>
+				</div>
+
+				<br />
+
+			</div>
+			<!--END Objective 1 panel div-->
+
+
+			<!--Objective 2 Button-->
+
+			<button class="accordion">Objective 2 &ndash; Construct both explicit and recursive formulas to model a
+				geometric sequence.</button>
+
+			<!--Objective 2 panel div -->
+
+			<div class="panel">
+
+				<p><strong>Recursive Formula</strong></p>
+				<p>A recursive formula is used to find the value of a term when you already know the value of the
+					previous
+					term. This formula gives the first term of a sequence and the pattern to get any term in a sequence
+					from
+					the previous term.</p>
+				<p>The recursive formula for a geometric sequence is</p>
+				<blockquote>
+					<p><em>a</em><sub>1</sub> = first term</p>
+					<p><em>a<sub>n</sub></em> = <em>r</em> &middot; <em>a</em><sub>(<em>n</em> </sub><sub>&ndash;
+							1)</sub>
+					</p>
+				</blockquote>
+				<p>To construct a recursive formula for a geometric sequence, find the common ratio, state the first
+					term,
+					and then state the formula as the common ratio times the previous term.</p>
+				<p><strong>Explicit Formula</strong></p>
+				<p>An explicit formula is used to find any term of a geometric sequence. The first term and common ratio
+					of
+					a geometric sequence are needed to write this formula.</p>
+				<p>The explicit formula for a geometric sequence is</p>
+				<blockquote>
+					<p><em>a<sub>n</sub> </em>= <em>a</em><sub>1</sub> &middot; <em>r </em><sup>(<em>n</em>
+						</sup><sup>&minus;
+							1)</sup></p>
+				</blockquote>
+				<p>
+					To construct an explicit formula for a geometric sequence, find the first term and the common ratio,
+					and then state the formula as the first term times the common ratio raised to the power of
+					<em>n</em> minus one.
+				</p>
+
+				<div id="practiceTitle">Practice 2</div>
+				<div id="practiceProblem">
+
+
+					<p>Construct a recursive formula and an explicit formula for each geometric sequence.</p>
+					<p>Sequence 1: {0.5, 1, 2, 4, &hellip; }</p>
+					<p><textarea style="height: 10em" maxlength="3000" id="practice_2_text1" class="textarea"></textarea>
+					</p>
+					<p><button onclick="document.getElementById('Question3Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+					<div class="sampleAnswerBox">
+						<div style="visibility:hidden;" id="Question3Answer" class="sampleAnswerText">
+							<p>Find the first term and the common ratio of the sequence.</p>
+							<blockquote>
+								<p><em>a</em><sub>1</sub> = 0.5</p>
+								<p><em>r</em> = 2</p>
+							</blockquote>
+							<p>Recursive formula:</p>
+							<blockquote>
+								<p><em>a</em><sub>1</sub> = 0.5</p>
+								<p><em>a<sub>n</sub></em> = 2 &middot; <em>a</em><sub>(<em>n</em> </sub><sub>&minus;
+										1)</sub></p>
+								<p>Explicit formula:</p>
+								<p><em>a<sub>n</sub> </em>= 0.5 &middot; 2<sup>(<em>n</em> </sup><sup> &minus; 1)</sup>
+								</p>
+							</blockquote>
+						</div>
+					</div>
+
+					<p>Sequence 2: {8, 28, 98, 343, &hellip; }</p>
+					<p><textarea style="height: 10em" maxlength="3000" id="practice_2_text2" class="textarea"></textarea>
+					</p>
+					<p><button onclick="document.getElementById('Question4Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+					<div class="sampleAnswerBox">
+						<div style="visibility:hidden;" id="Question4Answer" class="sampleAnswerText">
+							<p>Find the first term and the common ratio of the sequence.</p>
+							<blockquote>
+								<p><em>a</em><sub>1</sub> = 8</p>
+								<p><em>r</em> = 3.5</p>
+							</blockquote>
+							<p>Recursive formula:</p>
+							<blockquote>
+								<p><em>a</em><sub>1</sub> = 8</p>
+								<p><em>a<sub>n</sub></em> = 3.5 &middot; <em>a</em><sub>(<em>n</em> </sub><sub>&minus;
+										1)</sub></p>
+							</blockquote>
+							<p>Explicit formula:</p>
+							<blockquote>
+								<p><em>a<sub>n</sub> </em>= 8 &middot; 3.5<sup>(<em>n</em> </sup><sup>&minus; 1)</sup>
+								</p>
+							</blockquote>
+						</div>
+					</div>
+
+				</div>
+				<br />
+
+
+			</div>
+			<!--END Objective 2 panel div-->
+
+			<!--Objective 3 Button-->
+
+			<button class="accordion">Objective 3 &ndash; Find a term of a geometric sequence using an explicit
+				formula.</button>
+
+			<!--Objective 3 panel div -->
+
+			<div class="panel">
+
+				<p>The explicit formula can be used to find any term of a geometric sequence. This is known as finding
+					the
+					<em>n</em><sup>th</sup> term, where <em>n</em> is the position of the term being found.
+				</p>
+				<p>To find any term of a geometric sequence using the explicit formula:</p>
+				<ol>
+					<li>Find the first term and the common ratio of the sequence.</li>
+					<li>Construct an explicit formula that models the sequence.</li>
+					<li>Substitute the position of the term being found for <em>n</em> in the formula: simplify to find
+						the
+						<em>n</em>th
+					</li>
+				</ol>
+
+
+
+				<div id="practiceTitle">Practice 3</div>
+
+				<div id="practiceProblem">
+
+					<p>Find the seventh term of the geometric sequence represented by the table.</p>
+
+					<div style="text-align: center;">
+						<table class="tChartTable">
+							<tbody>
+								<tr>
+									<td class="tChartTitleLeft" style="width: 125px;">
+										<p><strong><em>n</em></strong></p>
+									</td>
+									<td class="tChartTitleRight" style="width: 125px;">
+										<p><strong><em>a<sub>n</sub></em></strong></p>
+									</td>
+								</tr>
+								<tr>
+									<td class="tChartDataLeft">
+										<p>1</p>
+									</td>
+									<td class="tChartDataRight">
+										<p>5</p>
+									</td>
+								</tr>
+								<tr>
+									<td class="tChartDataLeft">
+										<p>2</p>
+									</td>
+									<td class="tChartDataRight">
+										<p>2</p>
+									</td>
+								</tr>
+								<tr>
+									<td class="tChartDataLeft">
+										<p>3</p>
+									</td>
+									<td class="tChartDataRight">
+										<p>0.8</p>
+									</td>
+								</tr>
+								<tr>
+									<td class="tChartDataLeft">
+										<p>4</p>
+									</td>
+									<td class="tChartDataRight">
+										<p>0.32</p>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+
+					<p><button onclick="document.getElementById('Question5Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+					<div class="sampleAnswerBox">
+						<div style="visibility:hidden;" id="Question5Answer" class="sampleAnswerText">
+
+							<p>Write the explicit formula.</p>
+							<blockquote>
+								<p>
+									<em>a</em><sub>1</sub> = 5
+								</p>
+								<p>
+									<em>r</em> = 2 &divide; 5 = 0.4
+								</p>
+								<p>
+									<em>a<sub>n</sub></em> = <em>a</em><sub>1</sub> &middot; <em>r </em><sup>(<em>n
+										</em></sup><sup>&minus; 1)</sup>
+								</p>
+								<p>
+									<em>a<sub>n</sub></em> = 5 &middot;
+									0.4<sup>(<em>n</em> </sup><sup>&minus; 1)</sup>
+								</p>
+							</blockquote>
+
+							<p>Use the formula to find the seventh term.</p>
+
+							<blockquote>
+								<p>
+									<em>a</em><sub>7</sub> = 5 &middot; 0.4<sup>(7 </sup><sup>&minus; 1)</sup>
+								</p>
+								<p>
+									<em>a</em><sub>7</sub> = 5 &middot; 0.4<sup>(6)</sup>
+								</p>
+								<p>
+									<em>a</em><sub>7</sub> = 0.02048
+								</p>
+							</blockquote>
+						</div>
+					</div>
+				</div>
+
+				<br />
+
+			</div>
+			<!--END Objective 3 panel div-->
+
+			<!--Objective 4 Button-->
+
+			<button class="accordion">Objective 4 &ndash; Apply geometric sequences to solve real-world applications.</button>
+
+			<!--Objective 4 panel div -->
+
+			<div class="panel">
+
+
+				<p>Geometric sequences can be applied to real-world applications. To complete application problems, keep
+					the following steps in mind.</p>
+				<ol>
+					<li>
+						Read the question carefully, taking note of what information is given to you and what you need
+						to find.
+					</li>
+					<li>
+						Determine which information is needed to construct a geometric formula.
+					</li>
+					<li>
+						Use the formula you constructed to solve the problem.
+					</li>
+					<li>
+						Answer the application problem in the context of the problem, using appropriate units when
+						necessary.
+					</li>
+				</ol>
+
+
+
+				<div id="practiceTitle">Practice 4</div>
+
+				<div id="practiceProblem">
+
+					<p>A portion of water with 1500 grams of contaminants is purified. Each hour, a fifth of the
+						contaminants is filtered out. How many grams of contaminants will the water contain after four
+						hours?</p>
+					<p><textarea style="height: 10em" maxlength="3000" id="practice_4_text1" class="textarea"></textarea>
+					</p>
+					<p><button onclick="document.getElementById('Question6Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+					<div class="sampleAnswerBox">
+						<div style="visibility:hidden;" id="Question6Answer" class="sampleAnswerText">
+							<p>Find the first term:</p>
+							<blockquote>
+								<p>The first term of the sequence is the amount of contaminants initially in the water,
+									1500
+									grams.</p>
+							</blockquote>
+							<p>Find the common ratio:</p>
+							<blockquote>
+								<p>Each hour, a fifth of the contaminants is filtered out. This means that by the
+									beginning
+									of the second hour, a fifth of the contaminants is filtered out, and four-fifths
+									remains. In other words, four-fifths of 1500 grams remains and represents the second
+									term. The common ratio is four-fifths, or 0.8.</p>
+							</blockquote>
+
+
+							<p style="text-align: center;"><img src="TB.Alg1CRC.6.24/practicetable.png" width="673" height="211" alt="a table with the first row representing hours, n has entries 1, 2, 3, ellipsis, n. The second row represents contaminants a sub n and has entries 1500, 1200, a sub 3, ellipsis, a sub n. The entry for a sub 2 is 1200 because 1500 times four-fifths equals 1200" />
+							</p>
+
+
+							<p>Construct an explicit formula for the scenario:</p>
+							<blockquote>
+								<p>
+									<em>a<sub>n</sub></em> = 1500 &middot; 0.8<sup>(<em>n </em></sup><sup>&minus;
+										1)</sup>
+								</p>
+							</blockquote>
+							<p>Find the fourth term:</p>
+							<blockquote>
+								<p>
+									<em>a</em><sub>4</sub> = 1500 &middot; 0.8<sup>(4 </sup><sup>&minus; 1)</sup>
+								</p>
+								<p>
+									<em>a</em><sub>4</sub> = 1500 &middot; 0.8<sup>(3)</sup> = 768
+								</p>
+							</blockquote>
+
+							<p>It can be expected that the water will contain 768 grams of contaminants after four
+								hours.
+							</p>
+						</div>
+					</div>
+				</div>
+				<br />
+
+			</div>
+			<!--END Objective 4 panel div-->
+		</article>
+		<!--end of content div-->
+
+		<div id="copyright">
+			<p>&copy; 2021 EdisonLearning, Inc. All Rights Reserved. </p>
+		</div>
+
+	</div>
+	<!--end of wrapper div-->
+
+	<script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+
+</body>
+
+</html>

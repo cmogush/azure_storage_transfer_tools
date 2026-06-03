@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <script id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <meta charset="utf-8" />
+    <!-- Insert Lesson Title for html window-->
+    <title>Series and Parallel Circuits</title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Insert all page elements inside the wrapper div!-->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Series and Parallel Circuits</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Series and Parallel Circuits</a></li>
+						<li><a href="#heading1">Ohm's Law</a></li>
+						<li><a href="#heading2">Simple Circuits</a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+		
+		
+		<h2 id="heading1">Ohm's Law</h2>
+<p>Ohm's Law relates the voltage in a circuit with the current and the resistance.</p>
+<p>Ohm's Law: <em>V = IR</em></p>
+<p>Where:</p>
+<p><em>V</em> = voltage (or electrical potential difference) in volts (V)</p>
+<p><em>I</em> = current in amperes (A)</p>
+<p><em>R</em> = resistance in ohms (Ω)</p>
+
+<p>Voltage is the difference in electrical potential energy. Voltage has units of volts where 1 volt = 1 joule/coulomb (1 V = 1 J/C).</p>
+
+<p>Current is the rate of charge flow and has units of amperes where 1 ampere = 1 coulomb/second (1 A = 1 C/s).</p>
+
+<p>Resistance is a measure of the extent to which the material reduces the flow of charge and has units of ohms (&Omega;) where 1 ohm = 1 volt/1 ampere (1 &Omega;= 1 V/A).</p>
+
+<p>In solids, such as metals, the current flow is primarily the result of electrons which carry a negative charge. Because like charges repel and opposite charges attract, the electrons (negative charges) move away from the negative terminal of the battery around the loop to the positive terminal. This is called the electron current (I<sub>e</sub>).</p>
+
+<p>In the early days of electricity, the current was listed as flowing from the positive terminal to the negative terminal. This is now called conventional current (I<sub>c</sub>) and is a more accurate description of charge carriers for materials such as electrolytes (for example, this is the way batteries produce electrical potential differences) where positive ions contribute significantly to the current.</p>
+
+<p><img src="TB.EDHS.SC006.C.2.9/circuit1.png" alt="The image shows a simple circuit with a battery on the left and a source of resistance on the right. Arrows show the direction of the conventional current."/></p>
+<p class="caption">A simple circuit will have a power source and a device that is a source of resistance. They are connected by a wire that makes a complete loop out of the battery and back in the other side.</p>
+<h2 id="heading2">Simple Circuits</h2>
+<h3>Series Circuits</h3>
+<p>A series circuit is a simple circuit with a single wire that connects a set of devices in a row. The current has only one pathway to flow, so it flows from one device to the next in the series, until it can flow back to the battery. If one device is turned off, the current cannot flow through the circuit, so any other devices wired in series to it will shut off as well.</p>
+<p><img src="TB.EDHS.SC006.C.2.9/circuit2.png" alt="The image shows a simple circuit with a battery on the left and two resistors on the right. The two resistors are on the same wire. An arrow shows the conventional current out of the positive terminal of the battery and back into the negative terminal."/></p>
+<p class="caption">The current has only one pathway through the simple circuit.</p>
+<p>The total resistance in a series circuit is a sum of all resistances.</p>
+<p>&Sigma; <em>R<sub>n</sub></em> = <em>R<sub>T </sub>= R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> + . . . + R<sub>n</sub></em></p>
+<p>Because the current can only flow through one path, the current is constant across each resistor and is proportional to the total resistance. Each resistor will have a unique voltage drop proportional to the resistance. The total voltage drop for the circuit will be equal to the sum of the voltage drop for each resistor and will be equal to the voltage of the power source.</p>
+<p><strong>Example 1</strong></p>
+<p>Given a circuit with a current of 25 A (amperes) and two resistive objects in series, each with resistance of 5 Ω (ohms), define the total voltage. Find the voltage drop across each resistor.</p>
+<p>First, you need to find the total resistance.</p>
+<p><em>R<sub>T </sub>= R<sub>1</sub> + R<sub>2</sub></em> = 5 &Omega; + 5 &Omega; = 10 &Omega;</p>
+<p><em>V<sub>T </sub>= IR<sub>T</sub></em> = (25 A)(10 &Omega;) = 250 V</p>
+<p>Using the same equation, you can find the individual voltage drops.</p>
+<p><em>V<sub>1 </sub>= IR<sub>1</sub></em> = (25 A)(5 &Omega;) = 125 V</p>
+<p><em>V<sub>2 </sub>= IR<sub>2</sub></em> = (25 A)(5 &Omega;) = 125 V</p>
+<p>If you add the two together, you get the total voltage of 250 V.</p>
+<h3>Parallel Circuits</h3>
+<p>A parallel circuit has a power source and several resistors, but instead of them being on the same wire, they are on separate wires. Each wire and resistor can be viewed as a unique circuit with the power source. That means the voltage going through each branch of the circuit will be the same. It also means that if one of the components is switched off, the current still has a pathway through the other components and they are still on.</p>
+<p><img src="TB.EDHS.SC006.C.2.9/circuit3.png" alt="The image shows a simple circuit with a battery on the left and two resistors on the right. Each resistor is on a separate wire. Arrows show the conventional current out of the positive terminal of the battery and back into the negative terminal. The arrows show separate pathways through each resistor."/></p>
+<p class="caption">Each resistor will have its own pathway with the battery.</p>
+<p>The total resistance of the circuit are found by using the reciprocal of the total resistance, which is equal the sum of the reciprocals of the individual resistors. The total resistance will be less than or equal to any individual resistor. The equation looks like this:</p>
+<p><math>
+ <mrow>
+   <mo>&#x2211;</mo> <mrow>
+    <mfrac>
+     <mn>1</mn>
+     <mrow>
+      <msub>
+       <mi>R</mi>
+       <mi>n</mi>
+      </msub>
+      </mrow>
+    </mfrac>
+    </mrow>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mn>1</mn>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mn>2</mn>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mn>3</mn>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>+</mo><mtext>&#x00A0;</mtext><mo>&#x00B7;</mo><mtext>&#x00A0;</mtext><mo>&#x00B7;</mo><mtext>&#x00A0;</mtext><mo>&#x00B7;</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>n</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+
+<p>The current passing through each branch will be proportional to the resistance in each branch. The total current will be proportional to the total resistance and will also be equal to the sum of the currents through each branch.</p>
+
+<p><strong>Example 2</strong></p>
+
+<p>Given a circuit with a current of 25 A (amperes) and two objects in parallel each with resistance of 5 Ω (ohms), define the voltage for the circuit. Find the current through each of the two branches.</p>
+
+<p><math>
+ <mrow>
+  <mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mn>1</mn>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mn>2</mn>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <mn>5</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <mn>5</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>2</mn>
+   <mrow>
+    <mn>5</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p><math>
+ <mrow>
+  <msub>
+   <mi>R</mi>
+   <mi>T</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>5</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow>
+   <mn>2</mn>
+  </mfrac>
+  <mo>=</mo><mn>2.5</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow>
+</math>
+</p>
+<p><em>V<sub>T</sub> = I<sub>T</sub>R<sub>T</sub></em> = (25 A)(2.5 &Omega;) = 62.5 V</p>
+
+<p><math>
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mn>1</mn>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mn>1</mn>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>62.5</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>5</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>12.5</mn><mtext>&#x00A0;A</mtext></mrow>
+</math>
+</p>
+<p><math>
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mn>2</mn>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mn>2</mn>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>62.5</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>5</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>12.5</mn><mtext>&#x00A0;A</mtext></mrow>
+</math>
+</p>
+
+<p>Adding the two currents together, you get the total current.</p>
+
+<h2 id="heading1">Summary</h2>
+<p>Simple circuits can be divided into series circuits and parallel circuits. Series circuits have a set of resistors along the same wire, while parallel circuits have resistors on separate branches. These configurations affect the current, resistance, and voltage in the circuit. Below is a table that compares the two types of resistors.</p>
+
+<table>
+<tbody>
+<tr>
+<th width="190">
+<p>Characteristic</p>
+</th>
+<th width="188">
+<p>Series circuits</p>
+</th>
+<th width="188">
+<p>Parallel circuits</p>
+</th>
+</tr>
+<tr>
+<td width="190">
+<p>Resistance</p>
+</td>
+<td width="188">
+<p>Sum of all resistances</p>
+</td>
+<td width="188">
+<p>Reciprocal of total resistance is equal to the sum of the reciprocal of each individual resistors.</p>
+</td>
+</tr>
+<tr>
+<td width="190">
+<p>Current</p>
+</td>
+<td width="188">
+<p>Constant through each component; proportional to total resistance.</p>
+</td>
+<td width="188">
+<p>Proportional to the total resistance; Equal to the sum of the current through each branch.</p>
+</td>
+</tr>
+<tr>
+<td width="190">
+<p>Voltage</p>
+</td>
+<td width="188">
+<p>Voltage drop is proportional to each resistor; Total voltage drop is equal to the voltage supplied by the power supply.</p>
+</td>
+<td width="188">
+<p>Voltage is constant through each branch of the circuit.</p>
+</td>
+</tr>
+<tr>
+<td width="190">
+<p>Other characteristics</p>
+</td>
+<td width="188">
+<p>If one component is off, all components will be off.</p>
+</td>
+<td width="188">
+<p>Other components will continue working if one component is turned off.</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+		
+		
+		
+            <h2 id="ConceptReinforcement"><em>Concept Reinforcement</em></h2>
+            <ol>
+                <li>
+                    <p>A circuit has a 10 V power source and two resistors, 4 Ω and 3 Ω, that are wired in series? What is the total resistance and current in the circuit? What is the voltage drop through each resistor? What is the total voltage drop?
+</p>
+                    <p><textarea id="response1" maxlength="3000"></textarea></p>
+                </li>
+				
+				<li>
+                   <p>A 6 volt battery is attached to a circuit with a 2 Ω and a 3 Ω resistor wired in parallel. What is the total resistance? What is the current through each resistor? What is the total current?
+</p>
+                    <p><textarea id="response2" maxlength="3000"></textarea></p>
+                </li>
+				
+				<li>
+                    <p>A circuit has a 12 V power source and two resistors, 6 Ω and 4 Ω, that are wired in series? What is the total resistance and current in the circuit? What is the voltage drop through each resistor? What is the total voltage drop?
+</p>
+                    <p><textarea id="response3" maxlength="3000"></textarea></p>
+                </li>
+			<li>
+                    <p>A 9 volt battery is attached to a circuit with a 3 Ω and a 5 Ω resistor wired in parallel. What is the total resistance? What is the current through each resistor? What is the total current?
+</p>
+                    <p><textarea id="response4" maxlength="3000"></textarea></p>
+                </li>
+				
+		
+               
+			   
+			   
+		
+            </ol>
+
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

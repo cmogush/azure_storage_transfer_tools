@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Area of Circles Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+    <!-- live  -->
+
+    <link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+    <!-- production -->
+
+    <!--<link href="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css"
+        rel="stylesheet" />-->
+    <!--[if lt IE 9]> <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script> <![endif]-->
+
+</head>
+
+<body>
+    <div id="wrapper">
+        <header> <img id="courseImage" height="128" width="128"
+                src="https://mediacdn.harrisdigitallearning.com/MS/CourseSyllabi/imgs/ContentIcons/OpenBook.png"
+                style="padding: 4px; background-color: #ffffff;" />
+            <div id="courseName">
+                <p id="title" class="boxTitle">Area of Circles Practice</p>
+            </div>
+        </header>
+        <article id="content">
+            <p>This lesson consists of three objectives:</p>
+            <div class="objectivesBoxGreenBorderWhiteFill">
+                <div class="objectivesTextBlack">
+                    <ol>
+                        <li>
+                            <p>State the formula for the area of a circle.</p>
+                        </li>
+                        <li>
+                            <p>Provide an informal argument to verify the area formula for circles.</p>
+                        </li>
+                        <li>
+                            <p>Solve problems involving circle area.</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+            <p> The following review activities provide additional practice for each objective. Select the objective you
+                need to practice, or work through all of the activities for a comprehensive review. </p>
+            <p>Workspace is provided with each exercise to record your work. However, you may want to work through each
+                exercise in your notebook, correcting any steps as necessary based on the solutions shown. This will
+                allow you to reference these items as you study for future assessments.</p>
+            <!--Objective 1 Button-->
+            <button class="accordion">Objective 1 &ndash; State the formula for the area of a circle.</button>
+            <!--Object 1 Panel div-->
+            <div class="panel">
+                <p> The area of a circle is a function of its radius. This means that the area of a circle is defined by
+                    the length of the radius. </p>
+                <p><u><b>Practice 1</b></u></p>
+                <p>What is the formula for the area of a circle?</p>
+                <p><textarea maxlength="3000" id="studentAnswer001" class="textarea"></textarea></p>
+                <p style="text-align: center;"> <button
+                        onclick="document.getElementById('Question001Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                    <div style="visibility: hidden" id="Question001Answer">
+                        <p> The area of a circle is equal to pi times the radius squared. </p>
+                        <p><math>
+                                <mrow>
+                                    <mi>A</mi>
+                                    <mo>=</mo>
+                                    <mtext>&#x03C0;</mtext>
+                                    <msup>
+                                        <mi>r</mi>
+                                        <mn>2</mn>
+                                    </msup>
+                                </mrow>
+                            </math>
+                        </p>
+                    </div>
+                </div>
+                <br>
+            </div>
+            <!--Objective 2 Button-->
+            <button class="accordion">Objective 2 &ndash; Provide an informal argument to verify the area formula for
+                circles.</button>
+            <!--Object 2 Panel div-->
+            <div class="panel">
+                <p> The formula for the area of a circle can be verified using an informal dissection argument. This
+                    involves dividing a given figure into smaller figures and rearranging them. The sum of the areas of
+                    the smaller figures is equal to the area of the original figure. </p>
+                <p><u><b>Practice 2</b></u></p>
+                <p>The beginning of a dissection argument to verify the area formula for circles is given. </p>
+                <p>Begin with a circle of radius <i>r</i>, divide it into wedges by constructing equally spaced
+                    diameters, and rearrange the wedges to form a figure that closely resembles a parallelogram. The
+                    radius of the circle is the height of the parallelogram, and half of the circumference is the base
+                    of the parallelogram. </p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;"
+                            src="TB.EDHS.GEO.MA.X.18.135/Image1.TB.EDHS.GEO.MA.X.18.135.png"
+                            alt="On the left of a diagram, a circle is divided into 16 congruent wedges. On the right, the 16 wedges are rearranged into a parallelogram with height h equals r and base b equals one half C" /><br />
+                    </p>
+                </div>
+                <p>Explain how the dissection argument can be completed.</p>
+                <p><textarea maxlength="3000" id="studentAnswer002" class="textarea"></textarea></p>
+                <p style="text-align: center;"> <button
+                        onclick="document.getElementById('Question002Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                    <div style="visibility: hidden" id="Question002Answer">
+                        <p> The height of the parallelogram is equal to the radius of the circle. The base is equal to
+                            one-half the circumference of the circle. Substitute radius for the height and one-half
+                            circumference for the base in the area formula for a parallelogram. Then substitute the
+                            circumference formula for the circumference. Finish the argument by simplifying to reveal
+                            the area formula for a circle. </p>
+                        <p><math>
+                                <mtable columnalign='left'>
+                                    <mtr>
+                                        <mtd>
+                                            <mi>A</mi>
+                                            <mo>=</mo>
+                                            <mi>b</mi>
+                                            <mi>h</mi>
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mi>A</mi>
+                                            <mo>=</mo>
+                                            <mfrac>
+                                                <mn>1</mn>
+                                                <mn>2</mn>
+                                            </mfrac>
+                                            <mi>C</mi>
+                                            <mi>r</mi>
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mi>A</mi>
+                                            <mo>=</mo>
+                                            <mfrac>
+                                                <mn>1</mn>
+                                                <mn>2</mn>
+                                            </mfrac>
+                                            <mo>&#x22C5;</mo>
+                                            <mn>2</mn>
+                                            <mtext>&#x03C0;</mtext>
+                                            <mi>r</mi>
+                                            <mo>&#x22C5;</mo>
+                                            <mi>r</mi>
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mi>A</mi>
+                                            <mo>=</mo>
+                                            <mtext>&#x03C0;</mtext>
+                                            <msup>
+                                                <mi>r</mi>
+                                                <mn>2</mn>
+                                            </msup>
+
+                                        </mtd>
+                                    </mtr>
+                                </mtable>
+
+                            </math>
+                        </p>
+                    </div>
+                </div>
+                <br>
+            </div>
+            <!--Objective 3 Button-->
+            <button class="accordion">Objective 3 &ndash; Solve problems involving circle area.</button>
+            <!--Object 3 Panel div-->
+            <div class="panel">
+                <p> The area formula for circles can be used to solve mathematical and real-world problems involving
+                    circles. When solving these problems, think of the information that is given to you and how the
+                    formula can be used to help solve the problem. </p>
+                <p><u><b>Practice 3</b></u></p>
+                <!-- ADJUST TABLE WIDTH, COLUMN WIDTHS, TEXT-ALIGN, VERTICAL-ALIGN AS NECESSARY TO SUIT CONTENT -->
+                <p>
+                <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                    <tbody>
+                        <tr>
+                            <th style="width: 35%; padding: 10px 20px 0px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;"
+                                scope="col"> Question </th>
+                            <th style="width: 65%; padding: 10px 20px 5px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: left; font-size: 16pt;"
+                                scope="col"> Answer </th>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p>
+                                    A circle has a diameter of 11 centimeters. What is the circle's area? Use 3.14 to
+                                    approximate pi in your calculations and round your answer to the nearest whole
+                                    centimeter.
+                                </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 9em;" maxlength="3000"
+                                    id="Question003Atextarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style="padding:0;">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p>
+                                    A circle has an area of 135 square inches. What is the circle's radius? Use 3.14 to
+                                    approximate pi in your calculations and round your answer to the nearest tenth of an
+                                    inch.
+                                </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 9em;" maxlength="3000"
+                                    id="Question003Btextarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style="padding:0;">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p>
+                                    Louie is making a round tablecloth. The diameter of the table is 48 inches, and
+                                    Louie wants the tablecloth to hang 9 inches below the edge of the table. How much
+                                    fabric, in square feet, will Louie need? Use 3.14 to approximate pi in your
+                                    calculations and round your answer to the nearest tenth of a square foot.
+                                </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 9em;" maxlength="3000"
+                                    id="Question003Ctextarea"></textarea>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                </p>
+                <p style="text-align: center;"> <button
+                        onclick="document.getElementById('Question003Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                    <div style="visibility: hidden" id="Question003Answer">
+                        <p>
+                        <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                            <tbody>
+                                <tr>
+                                    <th style="width: 35%; padding: 10px 20px 3px 20px; border-radius: 5px 5px 0px 0px; background-color: #444; border-bottom: 10px solid #444; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;"
+                                        scope="col"> Question </th>
+                                    <th style="width: 65%; padding: 10px 20px 3px 20px; border-bottom: 10px solid #444; vertical-align: middle; text-align: left; font-size: 16pt;"
+                                        scope="col"> Answer </th>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                        <p>
+                                            A circle has a diameter of 11 centimeters. What is the circle's area? Use 3.14 to approximate pi in your calculations and round your answer to the nearest whole centimeter.
+                                        </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                        <p>
+                                            Find the radius of the circle by dividing the diameter in half. Substitute this value into the area formula for circles and simplify.
+                                        </p>
+                                        <p><math>
+                                            <mtable columnalign='left'>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>r</mi><mo>=</mo><mn>11</mn><mo>&#x00F7;</mo><mn>2</mn><mo>=</mo><mn>5.5</mn><mtext>&#x00A0;cm</mtext>
+                                              </mtd>
+                                             </mtr>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>A</mi><mo>=</mo><mtext>&#x03C0;</mtext><msup>
+                                                <mi>r</mi>
+                                                <mn>2</mn>
+                                               </msup>
+
+                                              </mtd>
+                                             </mtr>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>A</mi><mo>=</mo><mfenced>
+                                                <mrow>
+                                                 <mn>3.14</mn></mrow>
+                                               </mfenced><msup>
+                                                <mfenced>
+                                                 <mrow>
+                                                  <mn>5.5</mn></mrow>
+                                                </mfenced>
+                                                <mn>2</mn>
+                                               </msup>
+                                               <mo>=</mo><mn>95</mn><msup>
+                                                <mtext>&#x00A0;cm</mtext>
+                                                <mtext>2</mtext>
+                                               </msup>
+
+                                              </mtd>
+                                             </mtr>
+                                            </mtable>
+
+                                           </math>
+                                           </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" style="padding: 0;">&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                        <p>
+                                            A circle has an area of 135 square inches. What is the circle's radius? Use 3.14 to approximate pi in your calculations and round your answer to the nearest tenth of an inch.
+                                        </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                        <p>
+                                            Rearrange the area formula to highlight the radius, substitute the known value, and simplify.
+                                        </p>
+                                        <p><math>
+                                            <mtable>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>A</mi><mo>=</mo><mtext>&#x03C0;</mtext><msup>
+                                                <mi>r</mi>
+                                                <mn>2</mn>
+                                               </msup>
+                                               <mo>&#x2192;</mo><mi>r</mi><mo>=</mo><msqrt>
+                                                <mrow>
+                                                 <mfrac>
+                                                  <mi>A</mi>
+                                                  <mi>&#x03C0;</mi>
+                                                 </mfrac>
+                                                 </mrow>
+                                               </msqrt>
+
+                                              </mtd>
+                                             </mtr>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>r</mi><mo>=</mo><msqrt>
+                                                <mrow>
+                                                 <mfrac>
+                                                  <mrow>
+                                                   <mn>135</mn></mrow>
+                                                  <mrow>
+                                                   <mn>3.14</mn></mrow>
+                                                 </mfrac>
+                                                 </mrow>
+                                               </msqrt>
+
+                                              </mtd>
+                                             </mtr>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>r</mi><mo>=</mo><mn>6.6</mn><mtext>&#x00A0;in</mtext>
+                                              </mtd>
+                                             </mtr>
+                                            </mtable>
+
+                                           </math>
+                                           </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" style="padding: 0;">&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                        <p>
+                                            Louie is making a round tablecloth. The diameter of the table is 48 inches, and Louie wants the tablecloth to hang 9 inches below the edge of the table. How much fabric, in square feet, will Louie need? Use 3.14 to approximate pi in your calculations and round your answer to the nearest tenth of a square foot.
+                                        </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                        <p>
+                                            First, convert the given measures to feet.
+                                        </p>
+                                        <ul>
+                                            <li>
+                                                <p>48 inches = 4 feet</p>
+                                            </li>
+                                            <li>
+                                                <p>9 inches = 0.75 feet</p>
+                                            </li>
+                                        </ul>
+                                        <p>The radius of the table is 2 feet with 0.75 feet added for the overhang, making the radius of the tablecloth 2.75 feet. Use the area formula for circles to find the amount of fabric needed.</p>
+                                        <p><math>
+                                            <mtable columnalign='left'>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>A</mi><mo>=</mo><mtext>&#x03C0;</mtext><msup>
+                                                <mi>r</mi>
+                                                <mn>2</mn>
+                                               </msup>
+
+                                              </mtd>
+                                             </mtr>
+                                             <mtr>
+                                              <mtd>
+                                               <mi>A</mi><mo>=</mo><mfenced>
+                                                <mrow>
+                                                 <mn>3.14</mn></mrow>
+                                               </mfenced><msup>
+                                                <mfenced>
+                                                 <mrow>
+                                                  <mn>2.75</mn></mrow>
+                                                </mfenced>
+                                                <mn>2</mn>
+                                               </msup>
+                                               <mo>=</mo><mn>23.7</mn><msup>
+                                                <mtext>&#x00A0;ft</mtext>
+                                                <mn>2</mn>
+                                               </msup>
+
+                                              </mtd>
+                                             </mtr>
+                                            </mtable>
+
+                                           </math>
+                                           </p>
+                                        <p>Louie needs 23.7 square feet of fabric.</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        </p>
+                    </div>
+                </div>
+                <br>
+            </div>
+        </article>
+        <!-- live -->
+
+        <script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+        <!-- production -->
+
+        <!--<script src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/JS/Textbook.js"></script>-->
+</body>
+
+</html>

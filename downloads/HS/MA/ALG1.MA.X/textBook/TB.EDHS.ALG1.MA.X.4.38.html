@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Solving Systems of Linear Equations by Elimination Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>
+        try {
+            Typekit.load({
+                async: true
+            });
+        } catch (e) { }
+    </script>
+    <!--<link rel="../../../stylesheet" href="style.css">-->
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="mainOuter">
+        <div class="mainInner">
+            <div class="titleDiv">
+                <table class="titleAndIcon">
+                    <tr>
+                        <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                        <td class="lessonTitleText"> Solving Systems of Linear Equations by Elimination Practice </td>
+                    </tr>
+                </table>
+                <p id="lessonIntro">
+                    The following review activities provide additional practice for the objective.
+                </p>
+            </div>
+            <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed">
+                <span class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 1
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Solve systems of linear equations using the elimination method.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span>
+            </button>
+            <div class="objectivePanelDiv" id="panel1">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p>
+                        A system of linear equations can be solved algebraically using the elimination method. The goal
+                        of this method is to reduce the system down to a single one-variable equation by adding the
+                        equations together. This action <i>eliminates</i> one of the variables in the system, and the
+                        remaining variable can be solved for and used to find the value of the second variable.
+                    </p>
+                    <p>
+                        A system of linear equations is given.
+                    </p>
+                    <blockquote>
+                        <p><math class="mathtypeEquations">
+                                <mtable columnalign='left'>
+                                    <mtr>
+                                        <mtd>
+                                            <mn>3</mn>
+                                            <mi>x</mi>
+                                            <mo>&#x2212;</mo>
+                                            <mn>4</mn>
+                                            <mi>y</mi>
+                                            <mo>=</mo>
+                                            <mo>&#x2212;</mo>
+                                            <mn>5</mn>
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>&#x2212;</mo>
+                                            <mn>10</mn>
+                                            <mi>x</mi>
+                                            <mo>+</mo>
+                                            <mn>4</mn>
+                                            <mi>y</mi>
+                                            <mo>=</mo>
+                                            <mn>12</mn>
+                                        </mtd>
+                                    </mtr>
+                                </mtable>
+
+                            </math>
+                        </p>
+                    </blockquote>
+                    <p>Solve the system using the elimination method. Verify that your solution is correct.</p>
+                    <p><textarea style="border-radius: 5px; width: 60%; height: 10em;" maxlength="3000"
+                            id="student_answer001"></textarea></p>
+                    <p><button
+                            onclick="document.getElementById('Question001Answer').style.visibility='visible' ; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                        <div style="visibility: hidden" id="Question001Answer">
+                            <p> Add the equations together to eliminate the variable <i>y</i>, then solve the resulting equation for <i>x</i>.</p>
+                            <p>
+                            <table border="0" cellspacing="0" cellpadding="5" style="width: 400px; max-width: 100%;">
+                                <tr>
+                                    <td style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &nbsp;
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        <img width="3" height="3"
+                                            src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                            alt="negative" />-3<em>x</em>
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &plus;
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative" />-4<em>y</em>
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &equals;
+                                    </td>
+                                    <td
+                                        style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt; text-align: center;">
+                                        <img width="3" height="3"
+                                            src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                            alt="negative" />-5
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="width: 16%; text-align: center; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &plus;
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: right; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        <img width="3" height="3"
+                                            src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                            alt="negative" />-10<em>x</em>
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: center; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &plus;
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: right; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        4<em>y</em>
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: center; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &equals;
+                                    </td>
+                                    <td
+                                        style="width: 16%; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt; text-align: center;">
+                                        12
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &nbsp;
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        <img width="3" height="3"
+                                            src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                            alt="negative" />-7<i>x</i>
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &nbsp;
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &nbsp;
+                                    </td>
+                                    <td
+                                        style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                        &equals;
+                                    </td>
+                                    <td
+                                        style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt; text-align: center;">
+                                        7
+                                    </td>
+                                </tr>
+                            </table>
+                            </p>
+                            <p><math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                        <mtr>
+                                            <mtd>
+                                                <mo>&#x2212;</mo>
+                                                <mn>7</mn>
+                                                <mi>x</mi>
+                                                <mo>=</mo>
+                                                <mn>7</mn>
+                                            </mtd>
+                                        </mtr>
+                                        <mtr>
+                                            <mtd>
+                                                <mi>x</mi>
+                                                <mo>=</mo>
+                                                <mo>&#x2212;</mo>
+                                                <mn>1</mn>
+                                            </mtd>
+                                        </mtr>
+                                    </mtable>
+                                </math>
+                            </p>
+                            <p>Substitute <img width="3" height="3"
+                                    src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                    alt="negative" />-1 for <i>x</i> into one of the system's original equations and
+                                solve for <i>y</i>.</p>
+                            <p><math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                        <mtr>
+                                            <mtd>
+                                                <mn>3</mn>
+                                                <mfenced>
+                                                    <mrow>
+                                                        <mo>&#x2212;</mo>
+                                                        <mn>1</mn>
+                                                    </mrow>
+                                                </mfenced>
+                                                <mo>&#x2212;</mo>
+                                                <mn>4</mn>
+                                                <mi>y</mi>
+                                                <mo>=</mo>
+                                                <mo>&#x2212;</mo>
+                                                <mn>5</mn>
+                                            </mtd>
+                                        </mtr>
+                                        <mtr>
+                                            <mtd>
+                                                <mo>&#x2212;</mo>
+                                                <mn>4</mn>
+                                                <mi>y</mi>
+                                                <mo>=</mo>
+                                                <mo>&#x2212;</mo>
+                                                <mn>2</mn>
+                                            </mtd>
+                                        </mtr>
+                                        <mtr>
+                                            <mtd>
+                                                <mi>y</mi>
+                                                <mo>=</mo>
+                                                <mn>0.5</mn>
+                                            </mtd>
+                                        </mtr>
+                                    </mtable>
+                                </math></p>
+                            <p>The solution to the system is (<img width="3" height="3"
+                                    src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                    alt="negative" />-1, 0.5). Substitute the solution into both of the system's
+                                equations to verify it.</p>
+                            <p>
+                            <table cellspacing="0" cellpadding="5"
+                                style="width: 200px; max-width: 100%; border: 5px solid #4c4c4c; border-radius: 15px; margin-top: 10px; margin-bottom: 20px; padding: 5px;">
+                                <tbody>
+                                    <tr>
+                                        <th
+                                            style="width: 50%; padding: 10px 10px 3px 10px; font-size: 18pt; border-bottom: 10px solid #4c4c4c; text-align: left; font-size: 16pt;">
+                                            <math class="mathtypeEquations">
+                                                <mrow>
+                                                    <mn>3</mn>
+                                                    <mi>x</mi>
+                                                    <mo>&#x2212;</mo>
+                                                    <mn>4</mn>
+                                                    <mi>y</mi>
+                                                    <mo>=</mo>
+                                                    <mo>&#x2212;</mo>
+                                                    <mn>5</mn>
+                                                </mrow>
+                                            </math>
+                                        </th>
+                                        <th
+                                            style="padding: 10px 10px 3px 10px; font-size: 18pt; border-bottom: 10px solid #4c4c4c; text-align: left; font-size: 16pt;">
+                                            <math class="mathtypeEquations">
+                                                <mrow>
+                                                    <mo>&#x2212;</mo>
+                                                    <mn>10</mn>
+                                                    <mi>x</mi>
+                                                    <mo>+</mo>
+                                                    <mn>4</mn>
+                                                    <mi>y</mi>
+                                                    <mo>=</mo>
+                                                    <mn>12</mn>
+                                                </mrow>
+                                            </math>
+                                        </th>
+                                    </tr>
+                                    <tr>
+                                        <td style="font-size: 12pt; padding: 20px; vertical-align: top;">
+                                            <math class="mathtypeEquations">
+                                                <mtable columnalign='left'>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mn>3</mn>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mo>&#x2212;</mo>
+                                                                    <mn>1</mn>
+                                                                </mrow>
+                                                            </mfenced>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>4</mn>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mn>0.5</mn>
+                                                                </mrow>
+                                                            </mfenced>
+                                                            <mo>=</mo>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>5</mn>
+                                                        </mtd>
+                                                    </mtr>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>5</mn>
+                                                            <mo>=</mo>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>5</mn>
+                                                        </mtd>
+                                                    </mtr>
+                                                </mtable>
+
+                                            </math>
+                                        </td>
+                                        <td style="font-size: 12pt; padding: 20px; vertical-align: top;">
+                                            <math class="mathtypeEquations">
+                                                <mtable columnalign='left'>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>10</mn>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mo>&#x2212;</mo>
+                                                                    <mn>1</mn>
+                                                                </mrow>
+                                                            </mfenced>
+                                                            <mo>+</mo>
+                                                            <mn>4</mn>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mn>0.5</mn>
+                                                                </mrow>
+                                                            </mfenced>
+                                                            <mo>=</mo>
+                                                            <mn>12</mn>
+                                                        </mtd>
+                                                    </mtr>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mn>12</mn>
+                                                            <mo>=</mo>
+                                                            <mn>12</mn>
+                                                        </mtd>
+                                                    </mtr>
+                                                </mtable>
+
+                                            </math>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            </p>
+                        </div>
+                    </div>
+                    <p>A system of linear equations is given. </p>
+                    <blockquote>
+                        <p><math class="mathtypeEquations">
+                                <mtable columnalign='left'>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>&#x2212;</mo>
+                                            <mi>x</mi>
+                                            <mo>+</mo>
+                                            <mn>5</mn>
+                                            <mi>y</mi>
+                                            <mo>=</mo>
+                                            <mn>8</mn>
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mn>3</mn>
+                                            <mi>x</mi>
+                                            <mo>+</mo>
+                                            <mn>7</mn>
+                                            <mi>y</mi>
+                                            <mo>=</mo>
+                                            <mo>&#x2212;</mo>
+                                            <mn>2</mn>
+                                        </mtd>
+                                    </mtr>
+                                </mtable>
+                            </math>
+                        </p>
+                    </blockquote>
+                    <p>Solve the system using the elimination method. Verify that your solution is correct.</p>
+                    <p><textarea style="border-radius: 5px; width: 60%; height: 10em;" maxlength="3000"
+                            id="student_answer002"></textarea></p>
+                    <p><button
+                            onclick="document.getElementById('Question002Answer').style.visibility='visible' ; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                        <div style="visibility: hidden" id="Question002Answer">
+                            <p> Multiply one of the equations by a value that will make one pair of variables have opposite coefficients. The easiest way to do this is to multiply the first equation by 3 to eliminate <i>x</i>. </p>
+                            <p><math class="mathtypeEquations">
+                                <mtable columnalign='left'>
+                                 <mtr>
+                                  <mtd>
+                                   <mn>3</mn><mfenced>
+                                    <mrow>
+                                     <mo>&#x2212;</mo><mi>x</mi><mo>+</mo><mn>5</mn><mi>y</mi><mo>=</mo><mn>8</mn></mrow>
+                                   </mfenced>
+                                  </mtd>
+                                 </mtr>
+                                 <mtr>
+                                  <mtd>
+                                   <mo>&#x2212;</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>15</mn><mi>y</mi><mo>=</mo><mn>16</mn>
+                                  </mtd>
+                                 </mtr>
+                                </mtable>
+                               </math>
+                               </p>
+                            <p>Add the equations together to eliminate the variable <i>x</i>, then solve the resulting equation for <i>y</i>.</p>
+                            <p>
+                                <table border="0" cellspacing="0" cellpadding="5" style="width: 400px; max-width: 100%;">
+                                <tr>
+                                <td style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &nbsp;
+                                </td>
+                                <td style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative" />-3<em>x</em>
+                                </td>
+                                <td style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &plus;
+                                </td>
+                                <td style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                15<em>y</em>
+                                </td>
+                                <td style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &equals;
+                                </td>
+                                <td style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt; text-align: center;">
+                                24
+                                </td>
+                                </tr>
+                                <tr>
+                                <td style="width: 16%; text-align: center; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &plus;
+                                </td>
+                                <td style="width: 16%; text-align: right; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                3<em>x</em>
+                                </td>
+                                <td style="width: 16%; text-align: center; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &plus;
+                                </td>
+                                <td style="width: 16%; text-align: right; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                7<em>y</em>
+                                </td>
+                                <td style="width: 16%; text-align: center; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &equals;
+                                </td>
+                                <td style="width: 16%; border-bottom: solid 2px #000000; font-family: 'Times New Roman'; font-size: 20pt; text-align: center;">
+                                <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative" />-2
+                                </td>
+                                </tr>
+                                <tr>
+                                <td style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &nbsp;
+                                </td>
+                                <td style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &nbsp;
+                                </td>
+                                <td style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &nbsp;
+                                </td>
+                                <td style="width: 16%; text-align: right; font-family: 'Times New Roman'; font-size: 20pt;">
+                                22<em>y</em>
+                                </td>
+                                <td style="width: 16%; text-align: center; font-family: 'Times New Roman'; font-size: 20pt;">
+                                &equals;
+                                </td>
+                                <td style="width: 16%; font-family: 'Times New Roman'; font-size: 20pt; text-align: center;">
+                                22
+                                </td>
+                                </tr>
+                                </table>
+                                </p>
+                                <math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                     <mtr>
+                                      <mtd>
+                                       <mn>22</mn><mi>y</mi><mo>=</mo><mn>22</mn>
+                                      </mtd>
+                                     </mtr>
+                                     <mtr>
+                                      <mtd>
+                                       <mi>y</mi><mo>=</mo><mn>1</mn>
+                                      </mtd>
+                                     </mtr>
+                                    </mtable>
+                                   </math>
+                                <p>Substitute 1 for <i>y</i> into one of the system's original equations and solve for <i>x</i>.</p>
+                                <p><math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                     <mtr>
+                                      <mtd>
+                                       <mo>&#x2212;</mo><mi>x</mi><mo>+</mo><mn>5</mn><mfenced>
+                                        <mn>1</mn>
+                                       </mfenced><mo>=</mo><mn>8</mn>
+                                      </mtd>
+                                     </mtr>
+                                     <mtr>
+                                      <mtd>
+                                       <mo>&#x2212;</mo><mi>x</mi><mo>=</mo><mn>3</mn>
+                                      </mtd>
+                                     </mtr>
+                                     <mtr>
+                                      <mtd>
+                                       <mi>x</mi><mo>=</mo><mo>&#x2212;</mo><mn>3</mn>
+                                      </mtd>
+                                     </mtr>
+                                    </mtable>
+                                   </math>
+                                   </p>
+                                   <p>The solution to the system is (<img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative" />-3, 1). Substitute the solution into both of the system's equations to verify it.</p>
+                                   <p>
+                                   <table cellspacing="0" cellpadding="5" style="width: 300px; max-width: 100%; border: 5px solid #4c4c4c; border-radius: 15px; margin-top: 10px; margin-bottom: 20px; padding: 5px;">
+                                   <tbody>
+                                   <tr>
+                                   <th style="width: 50%; padding: 10px 10px 3px 10px; font-size: 18pt; border-bottom: 10px solid #4c4c4c; text-align: left; font-size: 16pt;"> <math class="mathtypeEquations">
+                                    <mrow>
+                                     <mo>&#x2212;</mo><mi>x</mi><mo>+</mo><mn>5</mn><mi>y</mi><mo>=</mo><mn>8</mn></mrow>
+                                   </math></th>
+                                   <th style="padding: 10px 10px 3px 10px; font-size: 18pt; border-bottom: 10px solid #4c4c4c; text-align: left; font-size: 16pt;"> <math class="mathtypeEquations">
+                                    <mrow>
+                                     <mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn><mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>2</mn></mrow>
+                                   </math>
+                                    </th>
+                                   </tr>
+                                   <tr>
+                                   <td style="font-size: 12pt; padding: 20px; vertical-align: top;"> <math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                     <mtr>
+                                      <mtd>
+                                       <mo>&#x2212;</mo><mfenced>
+                                        <mrow>
+                                         <mo>&#x2212;</mo><mn>3</mn></mrow>
+                                       </mfenced><mo>+</mo><mn>5</mn><mfenced>
+                                        <mn>1</mn>
+                                       </mfenced><mo>=</mo><mn>8</mn>
+                                      </mtd>
+                                     </mtr>
+                                     <mtr>
+                                      <mtd>
+                                       <mn>8</mn><mo>=</mo><mn>8</mn>
+                                      </mtd>
+                                     </mtr>
+                                    </mtable>
+                                   </math>
+                                    </td>
+                                   <td style="font-size: 12pt; padding: 20px; vertical-align: top;"> <math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                     <mtr>
+                                      <mtd>
+                                       <mn>3</mn><mfenced>
+                                        <mrow>
+                                         <mo>&#x2212;</mo><mn>3</mn></mrow>
+                                       </mfenced><mo>+</mo><mn>7</mn><mfenced>
+                                        <mn>1</mn>
+                                       </mfenced><mo>=</mo><mo>&#x2212;</mo><mn>2</mn>
+                                      </mtd>
+                                     </mtr>
+                                     <mtr>
+                                      <mtd>
+                                       <mo>&#x2212;</mo><mn>2</mn><mo>=</mo><mo>&#x2212;</mo><mn>2</mn>
+                                      </mtd>
+                                     </mtr>
+                                    </mtable>
+                                   </math>
+                                    </td>
+                                   </tr>
+                                   </tbody>
+                                   </table>
+                                   </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer id="copyright2024"></footer>
+    <!--<link rel="stylesheet" href="../../../style.css">-->
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+    <!--<script src="../../../script.js"></script>-->
+    <script src="/HS/textBook/script.js"></script>
+</body>
+
+</html>

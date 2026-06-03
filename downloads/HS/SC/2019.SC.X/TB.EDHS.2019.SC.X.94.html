@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <script id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <meta charset="utf-8" />
+    <!-- Insert Lesson Title for html window-->
+    <title>Simple Harmonic Motion</title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Insert all page elements inside the wrapper div!-->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Simple Harmonic Motion</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Simple Harmonic Motion</a></li>
+                        <li><a href="#heading1">Describing Harmonic Motion</a></li>
+                        <li><a href="#heading2">Conservation of Momentum in Collisions</a></li>
+                        <li><a href="#heading3">Conservation in Repulsions</a></li>
+                        <li><a href="summary">Summary</a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+
+            <h2 id="heading1"><em>Describing Harmonic Motion</em></h2>
+            <p>Simple harmonic motion is the repeated back and forth motion of an object experiencing periodic motion which obeys Hooke's law. Hooke's law states that the net force is proportional to the displacement from the equilibrium position and is always in opposition to the direction of displacement. This "restoring force" is always acting opposite to the direction of displacement and directed towards returning the object to the equilibrium position. Hence the negative sign in the equation for Hooke's law.</p>
+            <p>Hooke's law: <em>F<sub>s</sub></em> = <em>F</em> = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-<em>kx</em></p>
+            <p>Where:</p>
+            <p><em>F<sub>s</sub></em> is the restoring spring force in newtons</p>
+            <p><em>k</em> is the spring constant in newtons/meter (N/m)</p>
+            <p><em>x</em> is the displacement in meters (m)</p>
+            <!--image-->
+            <div style="width: 226px; font-size:80%; text-align:center;">
+                <img width="226px;" height="144" src="TB.EDHS.2019.SC.X.94/TBimage1.png"
+                    alt="The image shows a cue ball about to be struck in the direction of another billiard ball." />
+                <p class="caption">This diagram shows the forces at work in the harmonic motion of a mass and horizontal spring.</p>
+            </div>
+            <p>With a mass mounted to a horizontal spring on a frictionless base, the spring force can be visualized. At the equilibrium point (<em>x<sub>0</sub></em>), the restoring force (<em>F<sub>s</sub></em>) is zero because <em>x</em> = 0. As the spring is extended to the right the restoring force (<em>F<sub>s</sub></em>) is non-zero because x &gt; 0. Because the restoring force always acts to bring the mass back to the equilibrium point the restoring force is in the opposite direction to the displacement; i.e. <em>F<sub>s</sub></em> &lt; 0. As the spring is compressed to the left, the restoring force (<em>F<sub>s</sub></em>) is non-zero because <em>x</em> &gt; 0. Again, because the restoring force always acts to bring the mass back to the equilibrium point, the restoring force is in the opposite direction to the displacement; i.e. <em>F<sub>s</sub></em> &gt; 0.</p>
+            <p><strong><em>Analyzing Simple Harmonic Motion</em></strong></p>
+            <p>Simple harmonic motion of a mass with a horizontal spring can be analyzed using Hooke's law from above.</p>
+            <p><strong><u>Example 1: Simple Harmonic Motion</u></strong></p>
+            <p>On a frictionless plane, for a spring with a constant valued at <em>k</em> = 25 N/m and the mass is shifted to the left of the equilibrium point by <em>x</em> = 0.50 meters, calculate the spring force.</p>
+            <p><em>F<sub>s</sub></em> = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-<em>kx</em> = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-(25 N/m)(0.5 m) = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-12.5 N to the right</p>
+            <p>If mass now shifts past the equilibrium point and the displacement (<em>x</em>) is now 0.60 m to the right, calculate the force.</p>
+            <p><em>F<sub>s</sub></em> = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-<em>kx</em> = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-(25 N/m)(0.6 m) = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-15.0 N to the left</p>
+            <p>The acceleration is not constant and therefore we cannot use the constant acceleration equations.</p>
+            <p><em>F<sub>s</sub> = ma</em> = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-<em>kx</em> and solving for the acceleration: <math> <mrow> <mi>a</mi><mo>=</mo><mo>&#x2212;</mo><mfrac> <mi>k</mi> <mi>m</mi> </mfrac> <mi>x</mi></mrow> </math></p>
+            <p><strong><u>Example 2: Simple Harmonic Motion</u></strong></p>
+            <p>On a frictionless plane, a spring with a constant valued at <em>k</em> = 25 N/m has a mass that is shifted to the left of the equilibrium point by <em>x</em> = 0.50 meters. The mass of the object is 2 kg. Calculate the acceleration.</p>
+            <p>This is an application of the formula: <math> <mrow> <mi>a</mi><mo>=</mo><mo>&#x2212;</mo><mfrac> <mi>k</mi> <mi>m</mi> </mfrac> <mi>x</mi></mrow> </math></p>
+            <p><math> <mrow> <mi>a</mi><mo>=</mo><mo>&#x2212;</mo><mfrac> <mi>k</mi> <mi>m</mi> </mfrac> <mi>x</mi><mo>=</mo><mo>&#x2212;</mo><mfrac> <mrow> <mn>25</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'> <mtext>N</mtext> <mtext>m</mtext> </mfrac> </mrow> <mrow> <mn>2</mn><mtext>&#x00A0;kg</mtext></mrow> </mfrac> <mo stretchy='false'>(</mo><mn>0.5</mn><mtext>&#x00A0;m</mtext><mo stretchy='false'>)</mo><mo>=</mo><mo>&#x2212;</mo><mn>6.25</mn><mtext>&#x00A0;N&#x00A0;to&#x00A0;the&#x00A0;right</mtext></mrow> </math> </p>
+            <p>If mass now shifts past the equilibrium point and the displacement (<em>x</em>) is now 0.60 m to the right, calculate the acceleration.</p>
+            <p><math> <mrow> <mi>a</mi><mo>=</mo><mo>&#x2212;</mo><mfrac> <mi>k</mi> <mi>m</mi> </mfrac> <mi>x</mi><mo>=</mo><mo>&#x2212;</mo><mfrac> <mrow> <mn>25</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'> <mtext>N</mtext> <mtext>m</mtext> </mfrac> </mrow> <mrow> <mn>2</mn><mtext>&#x00A0;kg</mtext></mrow> </mfrac> <mo stretchy='false'>(</mo><mn>0.6</mn><mtext>&#x00A0;m</mtext><mo stretchy='false'>)</mo><mo>=</mo><mo>&#x2212;</mo><mn>7.5</mn><mtext>&#x00A0;N&#x00A0;to&#x00A0;the&#x00A0;left</mtext></mrow> </math> </p>
+            <p><strong><em>Spring Motion</em></strong></p>
+            <p>From Hooke's law: <em>F<sub>s</sub></em> = <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-<em>kx</em></p>
+            <p>From this <em>F<sub>s</sub></em> is acting in direct proportion to the displacement "<em>x</em>" and in the opposite direction (the negative sign). The equilibrium point (<em>x<sub>0</sub></em>) is the position of the mass when the spring is at rest. If the motion of the mass connected to a vertical spring were tracked in time it would show a gently rolling motion up and down as the seconds ticked by. If the time is tracked horizontally the curve will appear similar to the waves in a pond which is a sine wave.</p>
+            <p>The height of the wave from the trough to the peak is twice the amplitude, the amplitude being the height of the wave or the depth of the trough from the equilibrium level. The period (<em>T</em>) of the movement is the time it takes for the mass attached to the spring to move one full cycle (from the lowest position, up to the highest position and all the way back down to the lowest position).</p>
+            <div style="width: 226px; font-size:80%; text-align:center;">
+                <img width="226px;" height="144" src="TB.EDHS.2019.SC.X.94/TBimage2.png"
+                    alt="The image compares the movement of a spring, above and below its equilibrium position to a position on a sine wave" />
+                <p class="caption">Simple harmonic motion affects a vertical spring over time.</p>
+            </div>
+            <p>If the spring motion had no losses, it would continue on this path forever. This wave motion is called sinusoidal motion and is at the heart of harmonic motion.</p>
+            <p><strong><em>Simple Harmonic Motion and Uniform Circular Motion</em></strong></p>
+            <p>Simple harmonic motion is another way to perceive uniform circular motion. If we could watch an object in perfectly horizontal uniform circular motion we would see that as a point on the object traverses around the circle and this is traced over time that we will again see a sinusoidal curve. In the illustration below, as the circle spins clockwise, the point moves clockwise. As the point moves from point 1 through 2, 3, and onward, the height of the point from the median (<em>x<sub>0</sub></em>) is traced in time.</p>
+            <p>This will present a sine wave, as seen below, with the period (<em>T</em>) of the wave equal to the rotational speed (rpm) of the point on the circle. The amplitude of the wave is the same as the radius of the circle. As the point moves from point 1 to point 2 on the circle its vertical travel is a small amount. The vertical travel between point 2 and point 3 is much more even though the travel along the circle is only slightly larger. This explains why the slope of the curve &ndash; which is the vertical distance change divided by the horizontal time change &ndash; is less between points 1 and 2 compared to the slope between points 2 and 3.</p>
+            <div style="width: 226px; font-size:80%; text-align:center;">
+                <img width="226px;" height="144" src="TB.EDHS.2019.SC.X.94/TBimage3.png"
+                    alt="Image above shows the points of a circle from uniform circular motion and there they would appear on a sine wave" />
+            </div>
+            <p>Discounting for distance from your position, you see the object traveling from its uppermost position, through a center position and then off to the lowermost position and back again. Note that the speed of the object changes through the travel from top to bottom and back again. When it is close to the upper or lower ends, the motion is slower while in the center it is at top speed. Also, at the upper and lower positions, the apparent vertical velocity changes direction.</p>
+            <h2 id="heading2">Conservation of Energy</h2>
+            <p>The law of conservation of energy states:</p>
+            <p style="margin-left: 40 px">The total energy of an isolated system remains constant.</p>
+            <p>This can also be explained as:</p>
+            <p style="margin-left: 40 px">Energy can neither be created nor destroyed.</p>
+            <p>This can be used to compare the potential and kinetic energy of a spring in simple harmonic motion.</p>
+            <p>Potential energy in a spring: <em>E<sub>p</sub></em> = &frac12;<em>kx</em><sup>2</sup></p>
+            <p>Kinetic energy of the mass attached to the spring: <em>E<sub>k</sub></em> = &frac12;<em>mv</em><sup>2</sup></p>
+            <p>Once work is supplied to start the oscillations of the mass on a vertically hanging spring, the energy cycles from potential energy to kinetic energy and back again. As the displacement of the mass increases to a maximum, the potential energy also increases to a maximum. When the displacement is zero, the potential energy is zero, the velocity is at its maximum, and therefore, the kinetic energy is at its maximum level. Without losses, this would go on endlessly.</p>
+            <p><strong><em>Applying the Conservation of Energy</em></strong></p>
+            <p>Vertical spring motion up and down can alternately be graphed against time using time along the horizontal axis. The total energy = potential energy + kinetic energy. When the spring and mass are at rest, there is no energy in the system. Once energy is added (using work), the energy level oscillates from the maximum positive displacement through the equilibrium position and the maximum negative displacement back through the equilibrium position and back to maximum positive displacement to start again. At the maximum displacement, the potential energy is maximum and the kinetic energy is zero. At the equilibrium position, the kinetic energy is maximum and the potential energy is zero.</p>
+            <p>Refer back to the image of the vertical spring with a mass attached. When the mass is at its highest point (second image of the spring), the potential energy is at a maximum and kinetic energy is zero. When the mass is moving down (last image), some of the potential energy has become kinetic energy. When the mass reaches the equilibrium position (first image), the potential energy is zero and the kinetic energy is at its maximum. In the third image, where the mass is lowest, the potential energy is again at its maximum and the kinetic energy is zero.</p>
+            <p>Generally, at the peaks and troughs, when the motion is momentarily stopped and just before the mass begins its return path, the potential energy is at its maximum and the kinetic energy at zero. Similar to gravitational potential energy, the mass now has energy stored in a force field, created by the spring force, directing its movement into the direction of the return path. As the mass passes through the equilibrium position (<em>x<sub>0</sub></em>) on its return path it has its maximum kinetic energy because its velocity is at a maximum and the potential energy is zero.</p>
+            <p><strong><u>Example 3: Energy and Simple Harmonic Motion</u></strong></p>
+            <p>A vertical spring with a spring constant (<em>k</em>) of 31.25 N/m is oscillated with a maximum displacement of 0.4 m using a mass of 200 g attached to the spring. Calculate the potential energy at the maximum displacement, the kinetic energy and velocity at the equilibrium point.</p>
+            <p><em>E<sub>p</sub></em> = &frac12;<em>kx</em><sup>2</sup></p>
+            <p><em>E<sub>p</sub></em> = &frac12;(31.25 N/m)(0.4 m)<sup>2</sup></p>
+            <p><em>E<sub>p</sub></em> = 2.5 J</p>
+            <p><em>E<sub>k</sub></em> = &frac12;<em>mv</em><sup>2</sup></p>
+            <p>2<em>E<sub>k</sub></em> = <em>mv</em><sup>2</sup></p>
+            <p><math> <mrow> <mfrac> <mrow> <mn>2</mn><msub> <mi>E</mi> <mi>k</mi> </msub> </mrow> <mi>m</mi> </mfrac> <mo>=</mo><msup> <mi>v</mi> <mn>2</mn> </msup> </mrow> </math> </p>
+            <p><math> <mrow> <mi>v</mi><mo>=</mo><msqrt> <mrow> <mfrac> <mrow> <mn>2</mn><msub> <mi>E</mi> <mi>k</mi> </msub> </mrow> <mi>m</mi> </mfrac> </mrow> </msqrt> </mrow> </math> </p>
+            <p><math> <mrow> <mi>v</mi><mo>=</mo><msqrt> <mrow> <mfrac> <mrow> <mn>2</mn><mo stretchy='false'>(</mo><mn>2.5</mn><mtext>&#x00A0;J</mtext><mo stretchy='false'>)</mo></mrow> <mrow> <mn>0.2</mn><mtext>&#x00A0;kg</mtext></mrow> </mfrac> </mrow> </msqrt> </mrow> </math> </p>
+            <p><math> <mrow> <mi>v</mi><mo>=</mo><msqrt> <mrow> <mfrac> <mrow> <mn>5.0</mn><mtext>&#x00A0;J</mtext></mrow> <mrow> <mn>0.2</mn><mtext>&#x00A0;kg</mtext></mrow> </mfrac> </mrow> </msqrt> </mrow> </math> </p>
+            <p><math> <mrow> <mi>v</mi><mo>=</mo><msqrt> <mrow> <mn>25</mn></mrow> </msqrt> </mrow> </math> </p>
+            <p><math> <mrow> <mi>v</mi><mo>=</mo><mn>5.0</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'> <mtext>m</mtext> <mtext>s</mtext> </mfrac> </mrow> </math> </p>
+
+            <h2 id="summary">Summary</h2>
+            <p>Simple harmonic motion occurs in systems that will repeat continually unless an outside force acts upon it. A spring with a mass attached is a good example. When the spring is stretched by a force, potential energy is stored in the spring. The spring produces a restoring force that will take the mass from the stretched position past the equilibrium position to a distance of compression equal to the distance it was stretched. When it has been stretched, the spring was given potential energy. When it is being restored, the potential energy is being converted to kinetic energy. When it reaches the equilibrium, the kinetic energy is at its maximum and the potential energy is zero. Past equilibrium, the kinetic energy decreases and the potential energy increases.</p>
+            <h2 id="ConceptReinforcement"><em>Concept Reinforcement</em></h2>
+            <ol>
+                <li>
+                    <p>Explain simple harmonic motion</p>
+                    <p><textarea id="response1" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Explain how to analyze simple harmonic motion.</p>
+                    <p><textarea id="response2" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Apply the conservation of energy to systems undergoing simple harmonic motion, such as a spring.</p>
+                    <p><textarea id="response3" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Define the total energy of the system and where potential energy is at a maximum and where kinetic energy is at a maximum. Determine the velocity when the kinetic energy is at its maximum.</p>
+                    <ol type="a">
+                        <li><em>k</em> = 50 N/m, <em>x</em> = 4 m, <em>m</em> = 20 kg</li>
+                        <li><em>k</em> = 300 N/m, <em>x</em> = 2 m, <em>m</em> = 40 kg</li>
+                    </ol>
+                    <p><textarea id="response4" maxlength="3000"></textarea></p>
+                </li>
+            </ol>
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

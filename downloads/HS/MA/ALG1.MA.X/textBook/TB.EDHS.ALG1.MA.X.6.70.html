@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Unit Review: Statistics Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>
+        try {
+            Typekit.load({
+                async: true
+            });
+        } catch (e) { }
+    </script>
+    <!--<link rel="stylesheet" href="https://mediacdn.harrisdigitallearning.com/HS/textBook/style.css">-->
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="mainOuter">
+        <div class="mainInner">
+            <div class="titleDiv">
+                <table class="titleAndIcon">
+                    <tr>
+                        <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                        <td class="lessonTitleText"> Unit Review: Statistics Practice </td>
+                    </tr>
+                </table>
+                <p id="lessonIntro">
+                    The following review activities provide additional practice for each objective. Choose the objective
+                    you need to practice, or work through all of the activities for a complete review.
+                </p>
+            </div>
+            <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed">
+                <span class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 1
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Explain the importance of randomness in data collection and solve problems with
+                                collected data.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span>
+            </button>
+            <div class="objectivePanelDiv" id="panel1">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p>
+                        Random sampling is the process of randomly selecting members from a population to be studied. A
+                        sample that is selected randomly is a good representative of the entire population being
+                        studied. A random sample, along with a margin of error, can be used to solve problems with
+                        collected data, like estimating a population total, mean, or percentage.
+                    </p>
+                    <p>First, read the following scenario and determine whether the sampling method is random. Explain
+                        your reasoning. </p>
+                    <blockquote>
+                        <p>An English teacher wants to determine which book to add next year based on their students'
+                            preferences. The teacher decides to select a sample of students to survey. The teacher
+                            emailed every student enrolled in their classes for next year asking to participate in the
+                            survey. They select the first 30 students who respond to the email to be in the sample. </p>
+                    </blockquote>
+                    <p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer001"
+                            class="textarea"></textarea></p>
+                    <p style="text-align: center;"> <button
+                            onclick="document.getElementById('Question001Answer').style.visibility='visible'; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                        <div style="visibility: hidden" id="Question001Answer">
+                            <p> This is not an example of random sampling. This sample is not representative of the
+                                entire population. It's also biased because some students may not have access to the
+                                Internet or a device to check email, or the email may have gone to a junk folder and was
+                                missed by the student. </p>
+                        </div>
+                    </div>
+                    <p>Next, read through the following scenario.</p>
+                    <blockquote>
+                        <p>A sample of 30 randomly selected high school teachers in a school district were asked if they
+                            worked a part-time job in addition to teaching during the school year. Seventeen of the
+                            teachers surveyed indicated that they did have a second job, with a margin of error of ± 2
+                            teachers. </p>
+                    </blockquote>
+                    <p>Express the possible number of survey respondents who answered "yes" to the survey as an
+                        inequality. </p>
+                    <p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer002"
+                            class="textarea"></textarea></p>
+                    <p style="text-align: center;"> <button
+                            onclick="document.getElementById('Question002Answer').style.visibility='visible'; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                        <div style="visibility: hidden" id="Question002Answer">
+                            <p> The possible number of survey respondents that answered "yes" can vary by plus or minus
+                                2 teachers. </p>
+                            <p><math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                        <mtr>
+                                            <mtd>
+                                                <mn>17</mn>
+                                                <mo>&#x2212;</mo>
+                                                <mn>2</mn>
+                                                <mo>&#x2264;</mo>
+                                                <mi>t</mi>
+                                                <mo>&#x2264;</mo>
+                                                <mn>17</mn>
+                                                <mo>+</mo>
+                                                <mn>2</mn>
+                                            </mtd>
+                                        </mtr>
+                                        <mtr>
+                                            <mtd>
+                                                <mn>15</mn>
+                                                <mo>&#x2264;</mo>
+                                                <mi>t</mi>
+                                                <mo>&#x2264;</mo>
+                                                <mn>19</mn>
+                                            </mtd>
+                                        </mtr>
+                                    </mtable>
+
+                                </math>
+                            </p>
+                            <p>The possible number of teachers who answered "yes" to the survey is between 15 and 19.
+                            </p>
+                        </div>
+                    </div>
+                    <p>Next, examine the same problem using percentages by completing the following steps.</p>
+                    <p>
+                    <table class="lessonTable" cellpadding="10"
+                        style="width: 900px; max-width: 100%; border: none; border-spacing: 0;">
+                        <tr>
+                            <th
+                                style="width: 30%; font-size: 16pt; border-right: solid 2px #ffffff; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; border-radius: 5px 0px 0px 0px;">
+                                Step
+                            </th>
+                            <th
+                                style="width: 35%; font-size: 16pt; border-right: solid 2px #ffffff; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center;">
+                                Answer
+                            </th>
+                            <th
+                                style="width: 35%; font-size: 16pt; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; border-radius: 0px 5px 0px 0px;">
+                                Check Your Work
+                            </th>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: left;"> Express the number of survey respondents who said "yes" as
+                                    a percent of those surveyed. </p>
+                            </td>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: center; margin: 0;">
+                                    <span
+                                        style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                        Text area. </span>
+                                    <textarea style="width: 98%; outline: none; border-radius: 5px; height: 8em;"
+                                        maxlength="3000" id="Question003"></textarea>
+                                </p>
+                            </td>
+                            <td style="font-size: 12pt; background-color: #f7f7f7; text-align: center;"> <button
+                                    onclick="document.getElementById('Question003Answer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; background-color: #f7f7f7;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px; min-height: 5em;">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 10px; text-align: left;"
+                                        id="Question003Answer">
+                                        <math class="mathtypeEquations">
+                                            <mrow>
+                                                <mfrac>
+                                                    <mrow>
+                                                        <mn>17</mn>
+                                                    </mrow>
+                                                    <mrow>
+                                                        <mn>30</mn>
+                                                    </mrow>
+                                                </mfrac>
+                                                <mo>&#x22C5;</mo>
+                                                <mn>100</mn>
+                                                <mo>=</mo>
+                                                <mn>48.6</mn>
+                                                <mo>&#x0025;</mo>
+                                            </mrow>
+                                        </math>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="padding: 0;">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: left;"> Express the margin of error as a percent of those
+                                    surveyed. </p>
+                            </td>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: center; margin: 0;">
+                                    <span
+                                        style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                        Text area. </span>
+                                    <textarea style="width: 98%; outline: none; border-radius: 5px; height: 8em;"
+                                        maxlength="3000" id="Question004"></textarea>
+                                </p>
+                            </td>
+                            <td style="font-size: 12pt; background-color: #f7f7f7; text-align: center;"> <button
+                                    onclick="document.getElementById('Question004Answer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; background-color: #f7f7f7;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px; min-height: 5em;">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 10px; text-align: left;"
+                                        id="Question004Answer">
+                                        <math class="mathtypeEquations">
+                                            <mrow>
+                                                <mo>&#x00B1;</mo>
+                                                <mfrac>
+                                                    <mn>2</mn>
+                                                    <mrow>
+                                                        <mn>30</mn>
+                                                    </mrow>
+                                                </mfrac>
+                                                <mo>&#x22C5;</mo>
+                                                <mn>100</mn>
+                                                <mo>=</mo>
+                                                <mo>&#x00B1;</mo>
+                                                <mn>6.7</mn>
+                                                <mo>&#x0025;</mo>
+                                            </mrow>
+                                        </math>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- p1Row -->
+                        <tr>
+                            <td colspan="3" style="padding: 0;">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: left;"> Express the statistic in terms of an estimated value and
+                                    the margin of error. </p>
+                            </td>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: center; margin: 0;">
+                                    <span
+                                        style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                        Text area. </span>
+                                    <textarea style="width: 98%; outline: none; border-radius: 5px; height: 8em;"
+                                        maxlength="3000" id="Question005"></textarea>
+                                </p>
+                            </td>
+                            <td style="font-size: 12pt; background-color: #f7f7f7; text-align: center;"> <button
+                                    onclick="document.getElementById('Question005Answer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; background-color: #f7f7f7;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px; min-height: 5em;">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 10px; text-align: left;"
+                                        id="Question005Answer">
+                                        <math class="mathtypeEquations">
+                                            <mrow>
+                                                <mn>48.6</mn>
+                                                <mo>&#x0025;</mo>
+                                                <mtext>&#x00A0;</mtext>
+                                                <mo>&#x00B1;</mo>
+                                                <mtext>&#x00A0;</mtext>
+                                                <mn>6.7</mn>
+                                                <mo>&#x0025;</mo>
+                                            </mrow>
+                                        </math>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="padding: 0;">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: left;"> Express the possible percentage of respondents who
+                                    answered "yes" to the survey as an inequality. </p>
+                            </td>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: center; margin: 0;">
+                                    <span
+                                        style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                        Text area. </span>
+                                    <textarea style="width: 98%; outline: none; border-radius: 5px; height: 8em;"
+                                        maxlength="3000" id="Question006"></textarea>
+                                </p>
+                            </td>
+                            <td style="font-size: 12pt; background-color: #f7f7f7; text-align: center;"> <button
+                                    onclick="document.getElementById('Question006Answer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; background-color: #f7f7f7;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px; min-height: 5em;">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 10px; text-align: left;"
+                                        id="Question006Answer">
+                                        <math class="mathtypeEquations">
+                                            <mtable columnalign='left'>
+                                                <mtr>
+                                                    <mtd>
+                                                        <mn>48.6</mn>
+                                                        <mo>&#x2212;</mo>
+                                                        <mn>6.7</mn>
+                                                        <mo>&#x2264;</mo>
+                                                        <mi>t</mi>
+                                                        <mo>&#x2264;</mo>
+                                                        <mn>48.6</mn>
+                                                        <mo>+</mo>
+                                                        <mn>6.7</mn>
+                                                    </mtd>
+                                                </mtr>
+                                                <mtr>
+                                                    <mtd>
+                                                        <mn>41.9</mn>
+                                                        <mo>&#x0025;</mo>
+                                                        <mo>&#x2264;</mo>
+                                                        <mi>t</mi>
+                                                        <mo>&#x2264;</mo>
+                                                        <mn>55.3</mn>
+                                                        <mo>&#x0025;</mo>
+                                                    </mtd>
+                                                </mtr>
+                                            </mtable>
+                                        </math>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="padding: 0;">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: left;"> Express the same inequality using decimals instead of
+                                    percentages. </p>
+                            </td>
+                            <td rowspan="2"
+                                style="font-size: 12pt; background-color: #f7f7f7; border-right: solid 2px #00abeb;">
+                                <p style="text-align: center; margin: 0;">
+                                    <span
+                                        style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                        Text area. </span>
+                                    <textarea style="width: 98%; outline: none; border-radius: 5px; height: 8em;"
+                                        maxlength="3000" id="Question007"></textarea>
+                                </p>
+                            </td>
+                            <td style="font-size: 12pt; background-color: #f7f7f7; text-align: center;"> <button
+                                    onclick="document.getElementById('Question007Answer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; background-color: #f7f7f7;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px; min-height: 5em;">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 10px; text-align: left;"
+                                        id="Question007Answer">
+                                        <math class="mathtypeEquations">
+                                            <mrow>
+                                                <mn>0.419</mn>
+                                                <mo>&#x2264;</mo>
+                                                <mi>t</mi>
+                                                <mo>&#x2264;</mo>
+                                                <mn>0.553</mn>
+                                            </mrow>
+                                        </math>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                    </p>
+                    <p>If the district has 196 high school teachers, how many are expected to have a part-time job? Use
+                        the same margin of error.</p>
+                    <p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer008"
+                            class="textarea"></textarea></p>
+                    <p style="text-align: center;"> <button
+                            onclick="document.getElementById('Question008Answer').style.visibility='visible'; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                        <div style="visibility: hidden" id="Question008Answer">
+                            <p> Multiply the decimals in the last inequality by the number of high school teachers in
+                                the district. Round your values to the nearest whole number. </p>
+                            <p><math class="mathtypeEquations">
+                                    <mtable columnalign='left'>
+                                        <mtr>
+                                            <mtd>
+                                                <mn>0.419</mn>
+                                                <mfenced>
+                                                    <mrow>
+                                                        <mn>196</mn>
+                                                    </mrow>
+                                                </mfenced>
+                                                <mo>&#x2264;</mo>
+                                                <mi>t</mi>
+                                                <mo>&#x2264;</mo>
+                                                <mn>0.553</mn>
+                                                <mfenced>
+                                                    <mrow>
+                                                        <mn>196</mn>
+                                                    </mrow>
+                                                </mfenced>
+                                            </mtd>
+                                        </mtr>
+                                        <mtr>
+                                            <mtd>
+                                                <mn>82</mn>
+                                                <mo>&#x2264;</mo>
+                                                <mi>t</mi>
+                                                <mo>&#x2264;</mo>
+                                                <mn>108</mn>
+                                            </mtd>
+                                        </mtr>
+                                    </mtable>
+                                </math>
+                            </p>
+                            <p>Between 82 and 108 of the high school teachers have a second, part-time job.</p>
+                        </div>
+                    </div>
+                </div>
+            </div> <button onclick="togglePanel('panel2', 'toggleButton2')" id="toggleButton2" class="collapsed"> <span
+                    class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 2
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Organize and interpret univariate data in appropriate displays.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span> </button>
+            <div class="objectivePanelDiv" id="panel2">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p>
+                        Data can be organized into displays to help visualize and interpret data distributions. This
+                        unit focuses on organizing and interpreting univariate data in displays, including frequency
+                        tables, line plots, circle graphs, bar charts, stem-and-leaf plots, histograms, and box plots.
+                    </p>
+                    <p>A library recorded the ages, in years, of their visitors during a weeknight.</p>
+                    <p><span style="font-family: 'Times New Roman'; font-size: 20pt; white-space: nowrap;"> {14, 15, 17,
+                            18, 20, 25, 32, 37, 45, 46, 50, 53, 55, 65, 66} </span></p>
+                    <p>First, organize the data in a stem-and-leaf plot.</p>
+                    <p>
+                    <table class="lessonTable" rules="all" cellspacing="0" cellpadding="7"
+                        style="text-align: center; min-width: 100px;">
+                        <tr>
+                            <th style="width: 50%; font-size: 14pt; padding-bottom: 3px; text-align: right;">
+                                Stem
+                            </th>
+                            <th style="width: 50%; font-size: 14pt; padding-bottom: 3px; text-align :left;">
+                                Leaf
+                            </th>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; text-align: right;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009A" class="textarea"></textarea></p>
+                            </td>
+                            <td style="font-size: 12pt; text-align: left;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009B" class="textarea"></textarea></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; text-align: right;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009C" class="textarea"></textarea></p>
+                            </td>
+                            <td style="font-size: 12pt; text-align: left;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009D" class="textarea"></textarea></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; text-align: right;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009E" class="textarea"></textarea></p>
+                            </td>
+                            <td style="font-size: 12pt; text-align: left;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009F" class="textarea"></textarea></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; text-align: right;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009G" class="textarea"></textarea></p>
+                            </td>
+                            <td style="font-size: 12pt; text-align: left;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009H" class="textarea"></textarea></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; text-align: right;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009I" class="textarea"></textarea></p>
+                            </td>
+                            <td style="font-size: 12pt; text-align: left;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009J" class="textarea"></textarea></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; text-align: right;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009K" class="textarea"></textarea></p>
+                            </td>
+                            <td style="font-size: 12pt; text-align: left;">
+                                <p style="text-align: center;"><textarea style="height: 2em" maxlength="3000"
+                                        id="studentAnswer009L" class="textarea"></textarea></p>
+                            </td>
+                        </tr>
+                    </table>
+                    </p>
+                    <p style="text-align: center">Key: 1 | 6 = 16</p>
+                    <p style="text-align: center;"> <button
+                            onclick="document.getElementById('Question009Answer').style.visibility='visible'; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                        <div style="visibility: hidden" id="Question009Answer">
+                            <p>
+                            <table class="lessonTable" rules="all" cellspacing="0" cellpadding="7"
+                                style="text-align: center; min-width: 100px;">
+                                <tr>
+                                    <th style="width: 50%; font-size: 14pt; padding-bottom: 3px; text-align: right;">
+                                        Stem
+                                    </th>
+                                    <th style="width: 50%; font-size: 14pt; padding-bottom: 3px; text-align :left;">
+                                        Leaf
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; text-align: right;">
+                                        1
+                                    </td>
+                                    <td style="font-size: 12pt; text-align: left;">
+                                        4 5 7 8
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; text-align: right;">
+                                        2
+                                    </td>
+                                    <td style="font-size: 12pt; text-align: left;">
+                                        0 5
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; text-align: right;">
+                                        3
+                                    </td>
+                                    <td style="font-size: 12pt; text-align: left;">
+                                        2 7
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; text-align: right;">
+                                        4
+                                    </td>
+                                    <td style="font-size: 12pt; text-align: left;">
+                                        5 6
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; text-align: right;">
+                                        5
+                                    </td>
+                                    <td style="font-size: 12pt; text-align: left;">
+                                        0 3 5
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; text-align: right;">
+                                        6
+                                    </td>
+                                    <td style="font-size: 12pt; text-align: left;">
+                                        5 6
+                                    </td>
+                                </tr>
+                            </table>
+                            </p>
+                        </div>
+                    </div>
+                    <p>Next, use the stem-and-leaf plot to determine if each statement is true or false.</p>
+                    <p>
+                    <table class="lessonTable" cellpadding="10"
+                        style="width: 900px; max-width: 100%; border: none; border-spacing: 0;">
+                        <tr>
+                            <th
+                                style="width: 57%; font-size: 16pt; border-right: solid 2px #ffffff; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; border-radius: 5px 0px 0px 0px;">
+                                Statement
+                            </th>
+                            <th
+                                style="width: 18%; font-size: 16pt; border-right: solid 2px #ffffff; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; white-space: nowrap;">
+                                True or False?
+                            </th>
+                            <th
+                                style="width: 25%; font-size: 16pt; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; border-radius: 0px 5px 0px 0px; white-space: nowrap;">
+                                Check Your Work
+                            </th>
+                        </tr>
+                        <tr name="row1">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    There are 15 visitors during this weeknight.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010A" name="trueFalse010A" value="trueFalse010A" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010A" name="trueFalse010A" value="trueFalse010A" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse010AAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse010AAnswer">
+                                        True
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr name="blankRow">
+                            <td colspan="3" style="padding: 0;"> &nbsp; </td>
+                        </tr>
+                        <tr name="row2">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    The oldest visitor during this weeknight is 65.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010B" name="trueFalse010B" value="trueFalse010B" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010B" name="trueFalse010B" value="trueFalse010B" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse010BAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse010BAnswer">
+                                        False
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr name="blankRow">
+                            <td colspan="3" style="padding: 0;"> &nbsp; </td>
+                        </tr>
+                        <tr name="row3">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    The youngest visitor during this weeknight is 14.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010C" name="trueFalse010C" value="trueFalse010C" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010C" name="trueFalse010C" value="trueFalse010C" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse010CAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse010CAnswer">
+                                        True
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr name="blankRow">
+                            <td colspan="3" style="padding: 0;"> &nbsp; </td>
+                        </tr>
+                        <tr name="row4">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    The median age of the visitors during this weeknight is 37 years.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010D" name="trueFalse010D" value="trueFalse010D" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse010D" name="trueFalse010D" value="trueFalse010D" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse010DAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse010DAnswer">
+                                        True
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- p1brow# 5-20 -->
+                        <tr name="row5">
+                        <tr>
+                            <td style="padding: 0px;" colspan="3">
+                                &nbsp;
+                            </td>
+                        </tr>
+                        <td rowspan="2"
+                            style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                            <p style="text-align: left;">
+                                The range of the visitors' ages during this weeknight is 25 years.
+                            </p>
+                        </td>
+                        <td rowspan="2"
+                            style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                            <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                <tr>
+                                    <td>
+                                        <span
+                                            style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                            Choice. </span>
+                                        <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                            id="trueFalse010E" name="trueFalse010E" value="trueFalse010E" />
+                                    </td>
+                                    <!-- answerChoice -->
+                                    <td style="font-size: 12pt;"> True </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span
+                                            style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                            Choice. </span>
+                                        <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                            id="trueFalse010E" name="trueFalse010E" value="trueFalse010E" />
+                                    </td>
+                                    <!-- answerChoice -->
+                                    <td style="font-size: 12pt;"> False </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;">
+                            <button
+                                onclick="document.getElementById('trueFalse010EAnswer').style.visibility='visible' ; return false;"
+                                style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                Solution
+                            </button>
+                        </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse010EAnswer">
+                                        False
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                    </p>
+                </div>
+            </div> <button onclick="togglePanel('panel3', 'toggleButton3')" id="toggleButton3" class="collapsed"> <span
+                    class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 3
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Compare data sets' shape, center, and spread, accounting for possible effects of outliers.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span> </button>
+            <div class="objectivePanelDiv" id="panel3">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p>
+                        A data distribution's shape, center, and spread can be determined or estimated from data displays. This allows for the comparison of two or more data displays. If a data set contains outliers, they may affect the distribution's shape, center, and spread.
+                    </p>
+                    <p>A box plot and a line plot are given.</p>
+                    <div class="caption" style="width: 500px; max-width: 100%; margin: auto;">
+                    <p><img style="width: 500px; height: auto;" src="TB.EDHS.ALG1.MA.X.6.70/01.png" alt="A box plot has a minimum of 4, first quartile of 6, second quartile of 8, third quartile of 10, and a maximum of 12." /></p>
+                    </div>
+                    <div class="caption" style="width: 500px; max-width: 100%; margin: auto;">
+                    <p><img style="width: 500px; height: auto;" src="TB.EDHS.ALG1.MA.X.6.70/02.png" alt="A line plot's horizontal axis ranges from whole numbers 1 to 5. There is 1 dot above 1, 2 dots above 2, 3 dots above 3, 6 dots above 4, and 7 dots above 5." /></p>
+                    </div>
+                    <p>Compare the shapes, medians, and ranges of the plots.</p>
+                    <p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer011" class="textarea"></textarea></p>
+                    <p style="text-align: center;"> <button onclick="document.getElementById('Question011Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                    <div style="visibility: hidden" id="Question011Answer">
+                    <p> The box plot is symmetric, with the second quartile the same distance from the first and third quartiles. The line plot is skewed left, with fewer data points to the left of the graph next to smaller numeric values. </p>
+                    <p> The box plot's median, 8, is higher than the line plot's median, 4. The box plot's range, 8, is more varied than that of the line plot, 4. </p>
+                    </div>
+                    </div>
+                    <p>Imagine the outlier 20 is added to the line plot. Would it change the median or range significantly?</p>
+                    <p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer012" class="textarea"></textarea></p>
+                    <p style="text-align: center;"> <button onclick="document.getElementById('Question012Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                    <div style="visibility: hidden" id="Question012Answer">
+                    <p> The line plot's median would not change, but the range would increase significantly from 8 to 19. </p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer id="copyright2024"></footer>
+    <!--<link rel="stylesheet" href="https://mediacdn.harrisdigitallearning.com/HS/textBook/style.css">-->
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+    <!--<script src="https://mediacdn.harrisdigitallearning.com/HS/textBook/script.js"></script>-->
+    <script src="/HS/textBook/script.js"></script>
+</body>
+
+</html>

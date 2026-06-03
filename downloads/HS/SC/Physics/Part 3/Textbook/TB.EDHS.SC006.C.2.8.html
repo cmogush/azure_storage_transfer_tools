@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <script id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <meta charset="utf-8" />
+    <!-- Insert Lesson Title for html window-->
+    <title>Kirchhoff's Laws</title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Insert all page elements inside the wrapper div!-->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Kirchhoff's Laws</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Kirchhoff's Laws</a></li>
+						<li><a href="#heading1">Ohm's Law</a></li>
+						<li><a href="#heading2">Kirchhoff's Rules</a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+		
+		
+		<h2 id="heading1">Ohm's Law</h2>
+<p>Georg Simon Ohm, in an 1827 publication presented the relationship he discerned between the current, voltage and resistance. Ohm's Law is now a standard formula used in electrical engineering.</p>
+<p>Ohm's Law: <em>V = IR</em></p>
+<p>Where:</p>
+<p><em>V</em> = voltage (or electrical potential difference) in volts (V)</p>
+<p><em>I</em> = current in amperes (A)</p>
+<p><em>R</em> = resistance in ohms (Ω)</p>
+
+<p>This translates to the voltage (<em>V</em>) is equal to the current (<em>I</em>) &times; resistance (<em>R</em>).</p>
+
+<p>Voltage is often also symbolized using the letter E, for electromotive force, emf, as well.</p>
+
+<p>Therefore, Ohm's law can also be presented as: Ohm's Law: <em>E = IR</em></p>
+
+<p><img src="TB.EDHS.SC006.C.2.8/georgeohm.png" alt="Picture of Georg Ohm."/></p>
+<p class="caption">Georg Ohm published the relationship between the voltage, current, and resistance.</p>
+<p><strong>Example 1</strong></p>
+<p>The voltage supplied by the battery is 20V. The resistor is 10k&Omega;. The amount of voltage reduction from one side of a component to the other is often called the voltage "drop." Calculate the current in the resistor and the voltage drop across the resistor.</p>
+<p>From <em>V = IR</em> and solving for the current: <math>
+ <mrow>
+  <mi>I</mi><mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mi>R</mi>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p>The current (I): <math>
+ <mrow>
+  <mi>I</mi><mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mi>R</mi>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>20</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>10</mn><mtext>&#x00A0;k&#x03A9;</mtext></mrow>
+  </mfrac>
+  <mo>=</mo><mn>2</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p>The voltage drop across the resistor can be calculated as the current &times; resistance; V = IR = (2 mA)(10 k&Omega;) = 20 V. In this case there is only one resistor and therefore the entire voltage is dropped across this one resistor.</p>
+<h2>Kirchhoff's Rules</h2>
+<p>Gustav Kirchhoff, a German physicist, in 1845 proposed two rules for DC (direct current) circuit analysis.</p>
+<p><img src="TB.EDHS.SC006.C.2.8/kirchhoff.png" alt="Picture of Gustav Robert Kirchhoff"/></p>
+<p class="caption">Kirchhoff developed the principles needed for the analysis of electric circuits.</p>
+<h3>Kirchhoff's Junction or Node Rule</h3>
+<p>Kirchhoff's Junction or Node Rule is following on the law of conservation of charge.</p>
+<blockquote>
+<p><em>The sum of all the currents entering any junction point is equal to the sum of all the currents leaving that junction point. </em></p>
+</blockquote>
+<p>This rule explains that at any connection between one component (say a battery) and other components (say several resistors) the charge flow from the battery into these various resistive objects is the same as the sum of the charge flow into the resistive objects. A junction or node is that point in the circuit where the wire from the battery connects to the wires that eventually lead into these various resistive objects.</p>
+<p><strong>Example 2</strong></p>
+<p>The voltage source supplies 50 V and the two resistors are 20 k&Omega; &amp; 30 k&Omega;. Find the total current transmitted out of the battery and the total current transmitted into the two resistors at every junction.</p>
+<p><img src="TB.EDHS.SC006.C.2.8/battery.png" alt="Image shows a simple circuit with a battery on the left labeled with the positive terminal on top and the negative terminal on the bottom and labeled at 50 V. On the left are two resistors on labeled 20 kiloohms and the other 30 kiloohms. Junctions on the top and bottom, as well as between the two resistors are circled."/></p>
+<p>In the diagram the three junctions are circled.</p>
+<p>First find the total current: There is a voltage of 50 V and two resistors in series (<em>R<sub>T</sub> = R<sub>A </sub>+ R<sub>B</sub></em>)</p>
+<p><em>R<sub>T</sub> = R<sub>A </sub>+ R<sub>B</sub> </em>= 20 k&Omega; + 30 k&Omega; = 50 k&Omega;</p>
+<p>From <em>V = IR</em> and solving for the current: <math>
+ <mrow>
+  <mi>I</mi><mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mi>R</mi>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p><math>
+ <mrow>
+  <mi>I</mi><mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mi>R</mi>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>50</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>50</mn><mtext>&#x00A0;k&#x03A9;</mtext></mrow>
+  </mfrac>
+  <mo>=</mo><mn>1</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p><strong>Junction 1:</strong> Plus (+) side of the battery and top side of the resistors</p>
+<p>Into the junction, there is 1 mA from the battery. Out of the junction, there is 1 mA into the two series resistors.</p>
+<p><strong>Junction2:</strong> Between the two resistors</p>
+<p>Into the junction is the current flowing out of the top resistor, which is 1 mA. Out of the junction is the current flowing into the bottom resistor, also 1 mA.</p>
+<p><strong>Junction3:</strong> Between the bottom resistor and the negative (-) terminal of the battery.</p>
+<p>Into and out of this junction is as with the others, simply 1mA.</p>
+<p><strong>Example 3</strong></p>
+<p>The voltage source supplies 50 V and the two resistors are 20 k&Omega; &amp; 30 k&Omega;. Find the total current transmitted out of the battery and the total current transmitted into the two resistors at the top junction the total current transmitted out of the two resistors and into the battery at the lower junction.</p>
+<p><img src="TB.EDHS.SC006.C.2.8/battery2.png" alt="Image shows a simple circuit with a battery on the left labeled with the positive terminal on top and the negative terminal on the bottom and labeled at 50 V. On the left, there is a resistor labeled 20 kiloohms. In between is another branch that contains a resistor labeled 30 kiloohms. Junctions on the top and bottom are circled."/></p>
+<p>In the diagram the two junctions are circled.</p>
+<p>First find the total current:</p>
+<p>Since the junction rule states that the current out of the battery into the top junction is equal to the currents flowing out into both resistors and from the fact that the voltage in a parallel setup like this is the same across both resistors, we can create the following formula:</p>
+<p><math >
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mi>T</mi>
+  </msub>
+  <mo>=</mo><msub>
+   <mi>I</mi>
+   <mi>A</mi>
+  </msub>
+  <mo>+</mo><msub>
+   <mi>I</mi>
+   <mi>B</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <msub>
+     <mi>V</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mrow>
+    <msub>
+     <mi>V</mi>
+     <mi>B</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>50</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>20</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mrow>
+    <mn>50</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>30</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p><math >
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mi>A</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <msub>
+     <mi>V</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>50</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>20</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>2.5</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p><math >
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mi>B</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <msub>
+     <mi>V</mi>
+     <mi>B</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>B</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>50</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>30</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>1.67</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p><em>I<sub>T&shy; </sub>= I<sub>A</sub> + I<sub>B</sub></em> = 2.5 mA + 1.67 mA = 4.17 mA</p>
+<p>The total current can be found if the total resistance is known.</p>
+<p><math>
+ <mrow>
+  <mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>B</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <mn>20</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <mn>30</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>3</mn>
+   <mrow>
+    <mn>60</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>2</mn>
+   <mrow>
+    <mn>60</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>5</mn>
+   <mrow>
+    <mn>60</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p>And inverting the equations it becomes: <math>
+ <mrow>
+  <msub>
+   <mi>R</mi>
+   <mi>T</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>60</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+   <mn>5</mn>
+  </mfrac>
+  <mo>=</mo><mn>12</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+</math>
+</p>
+<p>From this the current out of the battery is <math >
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mi>T</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <msub>
+     <mi>V</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>50</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>12</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>4.2</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p>From these two equations we can see that the current produced by the battery into the top junction is the same current that is in sum flowing out of the top node. This same current flows out of the resistors into the bottom junction and since the same current is flowing through the battery therefore the current flowing out of the bottom junction into the battery is the same as that flowing out of the resistors</p>
+<h3>Kirchhoff's Loop Rule</h3>
+<p>Kirchhoff's Loop Rule basically follows on the law of conservation of energy.</p>
+<p><em>The algebraic sum of the changes in electrical potential [energy] encountered in a complete traversal of any closed circuit is equal to zero. This presents the idea of a voltage drop across a component. </em></p>
+<p>This is typically calculated as <em>V = IR</em>, where <em>I</em> is the current through the component and R is the resistance of the component. The direction of the current is not a concern at this time but we can use convention current and loop around the circuit from the plus (+) terminal of the battery through each resistor in turn and back to the battery.</p>
+<p><strong>Example 4</strong></p>
+<p>The battery supplies 90 V, R<sub>A</sub> = 50 k&Omega; and R<sub>B</sub> = 40 k&Omega;. R<sub>T</sub> =R<sub>A </sub>+ R<sub>B</sub>, therefore R<sub>T</sub> = 90 k&Omega;</p>
+<p>The objective is to show that the voltage supplied by the battery is equal to the voltage drop across the two resistors.</p>
+
+<p><img src="TB.EDHS.SC006.C.2.8/battery3.png" alt="Image shows a simple circuit with a battery on the left labeled with the positive terminal on top and the negative terminal on the bottom and labeled at 90 V. On the left, there is are two resistors, one labeled 50 kiloohms and another labeled 40 kiloohms. A loop is drawn from the positive terminal around to the negative terminal."/></p>
+
+<p>The first step is to determine the total current running through the resistors.</p>
+<p><math >
+ <mrow>
+  <mi>I</mi><mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>90</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>90</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>1</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p>Now starting from the battery, the process is to determine the amount of voltage supplied or used in the components of one full loop around the circuit: The electric potential difference at the top of the battery is 90 V. The current through all the components in a series circuit is the same, 1 mA. The voltage drop across the top resistor (R<sub>A</sub> = 50 k&Omega;) is:</p>
+<p><em>V = IR</em> = (1 mA)(50 k&Omega;) = 50 V and the voltage drop across the second resistor (R<sub>B</sub> = 40 k&Omega;) is: <em>V = IR</em> = (1 mA)(40 k&Omega;) = 40 V.</p>
+<p>A drop is a negative value and hence around one complete loop in this circuit, there is 90 V &ndash; 50 V &ndash; 40 V = 0 V. There are no more resistive components therefore the loop is complete and in agreement with the rule.</p>
+<p><strong>Example 5</strong></p>
+<p><img src="TB.EDHS.SC006.C.2.8/battery4.png" alt="Image shows a simple circuit with a battery on the left labeled with the positive terminal on top and the negative terminal on the bottom and labeled at 90 V. On the left, there is a resistor that is labeled 40 kiloohms, and a branch in between the two that has a resistor that is labeled 60 kiloohms. A blue loop is drawn from the positive terminal around to the negative terminal around the inner pathway. A red loop is drawn in the same way around the outer pathway."/></p>
+
+<p>The battery supplies 90 V, R<sub>A</sub> = 60 k&Omega; and R<sub>B</sub> = 40 k&Omega;. The resistors are in parallel so this uses the reciprocal rule to find the total resistance.</p>
+<p><math>
+ <mrow>
+  <mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>B</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <mn>60</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>1</mn>
+   <mrow>
+    <mn>40</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>2</mn>
+   <mrow>
+    <mn>120</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>+</mo><mfrac>
+   <mn>3</mn>
+   <mrow>
+    <mn>120</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mn>5</mn>
+   <mrow>
+    <mn>120</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p><math>
+ <mrow>
+  <msub>
+   <mi>R</mi>
+   <mi>T</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>120</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+   <mn>5</mn>
+  </mfrac>
+  <mo>=</mo><mn>24</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+</math>
+</p>
+<p>The current flowing out of the battery is therefore:</p>
+<p><math >
+ <mrow>
+  <mi>I</mi><mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>T</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>90</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>24</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>3.75</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p>This current is split between the two resistors unevenly. In fact, there are two loops in this circuit an inner loop (blue) which is from the battery to the inner resistor (R<sub>A</sub>) and back again. And there is an outer loop (red) again from the battery around the outer resistor (R<sub>B</sub>) and back again. Using Kirchhoff's Node Rule, the assumption can be made that the current out of the battery equals the sum of the currents going into the two components.</p>
+<p>The current is shared where I<sub>T</sub> = I<sub>A</sub> + I<sub>B</sub>. Therefore 3.75 mA = I<sub>A</sub> + I<sub>B</sub></p>
+<p>Generally, it is known that in circuits like this where the two components are parallel to the battery the voltage out of the battery is equal to the voltage "drop" across each component &ndash; across each resistor. As far as the Kirchhoff's Loop rule is concerned this shows that the voltage changes through one full loop around each section of the circuit sum to zero. All parallel circuits constructed in this manner will have the voltage across one component equal to the voltage across the other component and both are equal to the magnitude of the voltage out of the battery. The voltage across the battery will be called positive and the voltage "dropped' across each component will be negative.</p>
+<p>With some additional work it can be shown that the current results in a zero sum through each loop.</p>
+<p>Inner Loop (R<sub>A</sub>):</p>
+<p>Voltage out of the battery = 90 V. Voltage drop across the 60 k&Omega; resistor is 90 V and therefore the current: <math >
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mi>A</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>90</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>60</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>1.5</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p>Outer Loop (R<sub>B</sub>):</p>
+<p>Voltage out of the battery = 90V. Voltage drop across the 40 k&Omega; resistor is 90 V and therefore the current: <math >
+ <mrow>
+  <msub>
+   <mi>I</mi>
+   <mi>A</mi>
+  </msub>
+  <mo>=</mo><mfrac>
+   <mi>V</mi>
+   <mrow>
+    <msub>
+     <mi>R</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mo>=</mo><mfrac>
+   <mrow>
+    <mn>90</mn><mtext>&#x00A0;V</mtext></mrow>
+   <mrow>
+    <mn>40</mn><mtext>&#x00A0;k</mtext><mi>&#x03A9;</mi></mrow>
+  </mfrac>
+  <mo>=</mo><mn>2.25</mn><mtext>&#x00A0;mA</mtext></mrow>
+</math>
+</p>
+<p><em>I<sub>A</sub> + I<sub>B</sub></em> = 1.5 mA + 2.25 mA = 3.75 mA.</p>
+		
+		
+            <h2 id="ConceptReinforcement"><em>Concept Reinforcement</em></h2>
+            <ol>
+                <li>
+                    <p>State Ohm's Law and explain the symbols. 
+</p>
+                    <p><textarea id="response1" maxlength="3000"></textarea></p>
+                </li>
+				
+				<li>
+                   <p>State Kirchhoff's Junction Rule. 
+</p>
+                    <p><textarea id="response2" maxlength="3000"></textarea></p>
+                </li>
+				
+				<li>
+                    <p>State Kirchhoff's Loop Rule.
+</p>
+                    <p><textarea id="response3" maxlength="3000"></textarea></p>
+                </li>
+			<li>
+                    <p>Using the figure to the below and using Kirchhoff's Junction Rule show the current into the junctions is equal to the current exiting the junctions. Voltage = 100 V, R1 = 10 kΩ, R2 = 20 kΩ
+</p>
+                    <p><textarea id="response4" maxlength="3000"></textarea></p>
+                </li>
+				
+				<li>
+                    <p>Using the figure to the below and using Kirchhoff's Loop Rule show the voltages around the inner and outer loops sum to zero. Voltage = 100 V, R1 = 10 kΩ, R2 = 20 kΩ<br />
+						<img src="TB.EDHS.SC006.C.2.8/simplecircuit.png" alt="Image shows a simple circuit with a battery on the left labeled with the positive terminal on top and the negative terminal on the bottom and labeled at 100 V. On the left, there is a resistor that is labeled 20 kiloohms, and a branch in between the two that has a resistor that is labeled 10 kiloohms. Arrows are drawn to show a loop in the inner and outer pathways."/><br />
+
+</p>
+                    <p><textarea id="response5" maxlength="3000"></textarea></p>
+                </li>
+               
+			   
+			   
+		
+            </ol>
+
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

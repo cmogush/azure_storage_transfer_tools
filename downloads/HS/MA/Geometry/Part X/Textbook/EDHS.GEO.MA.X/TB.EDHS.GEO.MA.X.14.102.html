@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Distance Formula Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+    <!-- live  -->
+
+    <link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+    <!-- production -->
+
+    <!--<link href="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css"
+        rel="stylesheet" />-->
+    <!--[if lt IE 9]> <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script> <![endif]-->
+
+</head>
+
+<body>
+    <div id="wrapper">
+        <header> <img id="courseImage" height="128" width="128"
+                src="https://mediacdn.harrisdigitallearning.com/MS/CourseSyllabi/imgs/ContentIcons/OpenBook.png"
+                style="padding: 4px; background-color: #ffffff;" />
+            <div id="courseName">
+                <p id="title" class="boxTitle">Distance Formula Practice</p>
+            </div>
+        </header>
+        <article id="content">
+            <p>This lesson consists of three objectives:</p>
+            <div class="objectivesBoxGreenBorderWhiteFill">
+                <div class="objectivesTextBlack">
+                    <ol>
+                        <li> State the distance formula. </li>
+                        <li> Derive the distance formula from the Pythagorean theorem. </li>
+                        <li> Use the distance formula to solve mathematical and real-world problems. </li>
+                    </ol>
+                </div>
+            </div>
+            <p> The following review activities provide additional practice for each objective. Select the objective you
+                need to practice, or work through all of the activities for a comprehensive review. </p>
+            <p> Workspace is provided with each exercise to record your work. However, you may want to work through each
+                exercise in your notebook, correcting any steps as necessary based on the solutions shown. This will
+                allow you to reference these items as you study for future assessments. </p>
+            <!--Objective 1 Button-->
+            <button class="accordion">Objective 1 &ndash; State the distance formula.</button>
+            <!--Object 1 Panel div-->
+            <div class="panel">
+                <p> On a number line, the distance between two numbers is the absolute value of their difference. On the
+                    coordinate plane, the distance between two points is found using the distance formula. This formula
+                    accounts for both the <i>x</i>- and a <i>y</i>-coordinates of a point. </p>
+                <p><u><b>Practice 1</b></u></p>
+                <p>State the distance formula for two points on the coordinate plane, either in words or using symbols.
+                </p>
+                <p><textarea maxlength="3000" id="practice_1_text1"
+                        style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question001Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question001Answer">
+                        <p> The distance formula states that the distance between two points on the coordinate plane is
+                            equal to the square root of the sum of the difference between <i>x</i>-coordinates squared
+                            plus the difference between the <i>y</i>-coordinates squared. </p>
+                        <p><math>
+                                <mrow>
+                                    <mi>d</mi>
+                                    <mo>=</mo>
+                                    <msqrt>
+                                        <mrow>
+                                            <msup>
+                                                <mrow>
+                                                    <mo stretchy='false'>(</mo>
+                                                    <msub>
+                                                        <mi>x</mi>
+                                                        <mn>2</mn>
+                                                    </msub>
+                                                    <mo>&#x2212;</mo>
+                                                    <msub>
+                                                        <mi>x</mi>
+                                                        <mn>1</mn>
+                                                    </msub>
+                                                    <mo stretchy='false'>)</mo>
+                                                </mrow>
+                                                <mn>2</mn>
+                                            </msup>
+                                            <mo>+</mo>
+                                            <msup>
+                                                <mrow>
+                                                    <mo stretchy='false'>(</mo>
+                                                    <msub>
+                                                        <mi>y</mi>
+                                                        <mn>2</mn>
+                                                    </msub>
+                                                    <mo>&#x2212;</mo>
+                                                    <msub>
+                                                        <mi>y</mi>
+                                                        <mn>1</mn>
+                                                    </msub>
+                                                    <mo stretchy='false'>)</mo>
+                                                </mrow>
+                                                <mn>2</mn>
+                                            </msup>
+                                        </mrow>
+                                    </msqrt>
+                                </mrow>
+                            </math>
+                        </p>
+                    </div>
+                </div>
+                <br>
+            </div>
+            <!--Objective 2 Button-->
+            <button class="accordion">Objective 2 &ndash; Derive the distance formula from the Pythagorean
+                theorem.</button>
+            <!--Object 2 Panel div-->
+            <div class="panel">
+                <p> The distance formula is used to find the distance between two points on the coordinate plane that do
+                    not lie on either the same vertical or horizontal line. The distance formula is a derivation of the
+                    Pythagorean theorem. This theorem states that in a right triangle, the hypotenuse squared is equal
+                    to the sum of the squares of the legs. </p>
+                <p><span style="font-size: 150%;"><i>c</i><sup>2</sup> = <i>a</i><sup>2</sup> +
+                        <i>b</i><sup>2</sup></span></p>
+                <p><u><b>Practice 2</b></u></p>
+                <p>In the diagram, segment <i>NO</i> has endpoints at <span
+                        style="font-size: 150%;">(<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>)</span> and <span
+                            style="font-size: 150%;">(<i>x</i><sub>2</sub>, <i>y</i><sub>2</sub>)</span>, triangle
+                        <i>NOP</i> is a right triangle, and angle <i>P</i> is a right angle.</p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;"
+                            src="TB.EDHS.GEO.MA.X.14.102/Image1.TB.EDHS.GEO.MA.X.14.102.png"
+                            alt="On the coordinate plane, line segment N O has endpoints at N x sub 1 y sub 1 and O x sub 2 y sub 2. Point P is at x sub 1 y sub 2. Dashed lines form segments N P and O P. Segments N O, N P, and O P form a right triangle where N O is the hypotenuse" />
+                    </p>
+                </div>
+                <p>Use the diagram to derive the distance formula from the Pythagorean theorem by completing each step
+                    in the table. </p>
+                <!-- ADJUST TABLE WIDTH, COLUMN WIDTHS, TEXT-ALIGN, VERTICAL-ALIGN AS NECESSARY TO SUIT CONTENT -->
+                <p>
+                <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                    <tbody>
+                        <tr>
+                            <th style="width: 35%; padding: 10px 20px 0px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;"
+                                scope="col">Step </th>
+                            <th style="width: 65%; padding: 10px 20px 5px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: left; font-size: 16pt;"
+                                scope="col">Answer </th>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> State the length of segment <i>NP</i> as the difference between two of the
+                                    coordinates. </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 12em;" maxlength="3000"
+                                    id="Question02textarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>&nbsp; </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> State the length of segment <i>OP</i> as the difference between two of the
+                                    coordinates. </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 12em;" maxlength="3000"
+                                    id="Question02textarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>&nbsp; </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> Use the Pythagorean theorem to express the hypotenuse of △<i>NOP</i> in terms of its
+                                    legs. </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 12em;" maxlength="3000"
+                                    id="Question02textarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>&nbsp; </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> Find the length of segment <i>NO</i> by taking the square root of both sides of the
+                                    equation from step 3. </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 12em;" maxlength="3000"
+                                    id="Question02textarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>&nbsp; </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> Substitute the expressions for segment <i>NP</i> and <i>OP</i> from steps 1 and 2
+                                    into the equation from step 3. </p>
+                            </td>
+                            <td
+                                style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text area. </span>
+                                <textarea style="width: 100%; height: 12em;" maxlength="3000"
+                                    id="Question02textarea"></textarea>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                </p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question002Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question002Answer">
+                        <p>
+                        <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                            <tbody>
+                                <tr>
+                                    <th style="width: 35%; padding: 10px 20px 3px 20px; border-radius: 5px 5px 0px 0px; background-color: #444; border-bottom: 10px solid #444; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;"
+                                        scope="col">Step</th>
+                                    <th style="width: 65%; padding: 10px 20px 3px 20px; border-bottom: 10px solid #444; vertical-align: middle; text-align: left; font-size: 16pt;"
+                                        scope="col">Answer</th>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> State the length of segment <i>NP</i> as the difference between two of the
+                                            coordinates. </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> <math>
+                                                <mrow>
+                                                    <mover accent='true'>
+                                                        <mrow>
+                                                            <mi>N</mi>
+                                                            <mi>P</mi>
+                                                        </mrow>
+                                                        <mo stretchy='true'>&#x00AF;</mo>
+                                                    </mover>
+                                                    <mo>=</mo>
+                                                    <mo stretchy='false'>(</mo>
+                                                    <msub>
+                                                        <mi>x</mi>
+                                                        <mn>2</mn>
+                                                    </msub>
+                                                    <mo>&#x2212;</mo>
+                                                    <msub>
+                                                        <mi>x</mi>
+                                                        <mn>1</mn>
+                                                    </msub>
+                                                    <mo stretchy='false'>)</mo>
+                                                </mrow>
+                                            </math>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> State the length of segment <i>OP</i> as the difference between two of the
+                                            coordinates. </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> <math>
+                                                <mrow>
+                                                    <mover accent='true'>
+                                                        <mrow>
+                                                            <mi>O</mi>
+                                                            <mi>P</mi>
+                                                        </mrow>
+                                                        <mo stretchy='true'>&#x00AF;</mo>
+                                                    </mover>
+                                                    <mo>=</mo>
+                                                    <mo stretchy='false'>(</mo>
+                                                    <msub>
+                                                        <mi>y</mi>
+                                                        <mn>2</mn>
+                                                    </msub>
+                                                    <mo>&#x2212;</mo>
+                                                    <msub>
+                                                        <mi>y</mi>
+                                                        <mn>1</mn>
+                                                    </msub>
+                                                    <mo stretchy='false'>)</mo>
+                                                </mrow>
+                                            </math>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> Use the Pythagorean theorem to express the hypotenuse of △<i>NOP</i> in
+                                            terms of its legs. </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> <math>
+                                                <mrow>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mover accent='true'>
+                                                                <mrow>
+                                                                    <mi>N</mi>
+                                                                    <mi>O</mi>
+                                                                </mrow>
+                                                                <mo stretchy='true'>&#x00AF;</mo>
+                                                            </mover>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                    <mo>=</mo>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mover accent='true'>
+                                                                <mrow>
+                                                                    <mi>N</mi>
+                                                                    <mi>P</mi>
+                                                                </mrow>
+                                                                <mo stretchy='true'>&#x00AF;</mo>
+                                                            </mover>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                    <mo>+</mo>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mover accent='true'>
+                                                                <mrow>
+                                                                    <mi>O</mi>
+                                                                    <mi>P</mi>
+                                                                </mrow>
+                                                                <mo stretchy='true'>&#x00AF;</mo>
+                                                            </mover>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                </mrow>
+                                            </math>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> Find the length of segment <i>NO</i> by taking the square root of both sides
+                                            of the equation from step 3. </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> <math>
+                                                <mrow>
+                                                    <mover accent='true'>
+                                                        <mrow>
+                                                            <mi>N</mi>
+                                                            <mi>O</mi>
+                                                        </mrow>
+                                                        <mo stretchy='true'>&#x00AF;</mo>
+                                                    </mover>
+                                                    <mo>=</mo>
+                                                    <msqrt>
+                                                        <mrow>
+                                                            <msup>
+                                                                <mrow>
+                                                                    <mover accent='true'>
+                                                                        <mrow>
+                                                                            <mi>N</mi>
+                                                                            <mi>P</mi>
+                                                                        </mrow>
+                                                                        <mo stretchy='true'>&#x00AF;</mo>
+                                                                    </mover>
+                                                                </mrow>
+                                                                <mn>2</mn>
+                                                            </msup>
+                                                            <mo>+</mo>
+                                                            <msup>
+                                                                <mrow>
+                                                                    <mover accent='true'>
+                                                                        <mrow>
+                                                                            <mi>O</mi>
+                                                                            <mi>P</mi>
+                                                                        </mrow>
+                                                                        <mo stretchy='true'>&#x00AF;</mo>
+                                                                    </mover>
+                                                                </mrow>
+                                                                <mn>2</mn>
+                                                            </msup>
+                                                        </mrow>
+                                                    </msqrt>
+                                                </mrow>
+                                            </math>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> Substitute the expressions for segment <i>NP</i> and <i>OP</i> from steps 1
+                                            and 2 into the equation from step 3. </p>
+                                    </td>
+                                    <td
+                                        style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> <math>
+                                                <mrow>
+                                                    <mover accent='true'>
+                                                        <mrow>
+                                                            <mi>N</mi>
+                                                            <mi>O</mi>
+                                                        </mrow>
+                                                        <mo stretchy='true'>&#x00AF;</mo>
+                                                    </mover>
+                                                    <mo>=</mo>
+                                                    <msqrt>
+                                                        <mrow>
+                                                            <msup>
+                                                                <mrow>
+                                                                    <mo stretchy='false'>(</mo>
+                                                                    <msub>
+                                                                        <mi>x</mi>
+                                                                        <mn>2</mn>
+                                                                    </msub>
+                                                                    <mo>&#x2212;</mo>
+                                                                    <msub>
+                                                                        <mi>x</mi>
+                                                                        <mn>1</mn>
+                                                                    </msub>
+                                                                    <mo stretchy='false'>)</mo>
+                                                                </mrow>
+                                                                <mn>2</mn>
+                                                            </msup>
+                                                            <mo>+</mo>
+                                                            <msup>
+                                                                <mrow>
+                                                                    <mo stretchy='false'>(</mo>
+                                                                    <msub>
+                                                                        <mi>y</mi>
+                                                                        <mn>1</mn>
+                                                                    </msub>
+                                                                    <mo>&#x2212;</mo>
+                                                                    <msub>
+                                                                        <mi>y</mi>
+                                                                        <mn>2</mn>
+                                                                    </msub>
+                                                                    <mo stretchy='false'>)</mo>
+                                                                </mrow>
+                                                                <mn>2</mn>
+                                                            </msup>
+                                                        </mrow>
+                                                    </msqrt>
+                                                </mrow>
+                                            </math>
+                                        </p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        </p>
+                    </div>
+                </div>
+                <br>
+            </div>
+            <!--Objective 3 Button-->
+            <button class="accordion">Objective 3 &ndash; Use the distance formula to solve mathematical and real-world
+                problems.</button>
+            <!--Object 3 Panel div-->
+            <div class="panel">
+                <p> The distance formula can be used to solve mathematical and real-world problems. A typical
+                    mathematical problem may involve finding the distance between two points on the coordinate plane. A
+                    real-world problem involves an application, such as finding the distance between two cities on a
+                    map. </p>
+                <p><u><b>Practice 3</b></u></p>
+                <p>On the coordinate plane, point <i>A</i> is at (<img width="3" height="3"
+                        src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                        alt="negative" />-9, 4) and point <i>B</i> is at (<img width="3" height="3"
+                        src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                        alt="negative" />-1, <img width="3" height="3"
+                        src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                        alt="negative" />-3). Find the distance between the two points. Round your answer to the nearest
+                    tenth of a unit.</p>
+                <p><textarea maxlength="3000" id="practice_1_text1"
+                        style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question003Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question003Answer">
+                        <p> <math>
+                                <mtable>
+                                    <mtr>
+                                        <mtd>
+                                            <mover accent='true'>
+                                                <mrow>
+                                                    <mi>A</mi>
+                                                    <mi>B</mi>
+                                                </mrow>
+                                                <mo stretchy='true'>&#x00AF;</mo>
+                                            </mover>
+                                            <mo>=</mo>
+                                            <msqrt>
+                                                <mrow>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>1</mn>
+                                                            <mo>+</mo>
+                                                            <mn>9</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                    <mo>+</mo>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>3</mn>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>4</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                </mrow>
+                                            </msqrt>
+
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <msqrt>
+                                                <mrow>
+                                                    <msup>
+                                                        <mn>8</mn>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                    <mo>+</mo>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>7</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                </mrow>
+                                            </msqrt>
+
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <msqrt>
+                                                <mrow>
+                                                    <mn>64</mn>
+                                                    <mo>+</mo>
+                                                    <mn>49</mn>
+                                                </mrow>
+                                            </msqrt>
+
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <msqrt>
+                                                <mrow>
+                                                    <mn>113</mn>
+                                                </mrow>
+                                            </msqrt>
+
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <mn>10.6</mn>
+                                        </mtd>
+                                    </mtr>
+                                </mtable>
+
+                            </math>
+                        </p>
+                        <p>The distance between the points is 10.6 units.</p>
+                    </div>
+                </div>
+                <p><u><b>Practice 4</b></u></p>
+                <p>Two boats leave an island at the same time. In one hour, boat <i>A</i> has traveled 30 miles to the
+                    north and 40 miles to the east of the island, and boat <i>B</i> has traveled 30 miles south and 20
+                    miles to the west of the island. Assuming the island is at the coordinates (0, 0), how far apart are
+                    the two boats? Round your answer to the nearest tenth of a mile. </p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;"
+                            src="TB.EDHS.GEO.MA.X.14.102/Image2.TB.EDHS.GEO.MA.X.14.102.png"
+                            alt="diagram of an island at 0 comma 0 on the coordinate plane, boat A at 40 comma 30 and boat B at negative 20 comma negative 30" />
+                    </p>
+                </div>
+                <p><textarea maxlength="3000" id="practice_1_text1"
+                        style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question004Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question004Answer">
+                        <p> If the island is at (0, 0), then boat <i>A</i> is at (40, 30) and boat <i>B</i> is at (<img
+                                width="3" height="3"
+                                src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                alt="negative" />-20, <img width="3" height="3"
+                                src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                alt="negative" />-30). Use the distance formula to find the distance between the boats.
+                        </p>
+                        <p><math>
+                                <mtable>
+                                    <mtr>
+                                        <mtd>
+                                            <mi>d</mi>
+                                            <mo>=</mo>
+                                            <msqrt>
+                                                <mrow>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mn>40</mn>
+                                                            <mo>+</mo>
+                                                            <mn>20</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                    <mo>+</mo>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mn>30</mn>
+                                                            <mo>+</mo>
+                                                            <mn>30</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </msup>
+                                                </mrow>
+                                            </msqrt>
+
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <msqrt>
+                                                <mrow>
+                                                    <mn>3600</mn>
+                                                    <mo>+</mo>
+                                                    <mn>3600</mn>
+                                                </mrow>
+                                            </msqrt>
+
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <msqrt>
+                                                <mrow>
+                                                    <mn>7200</mn>
+                                                </mrow>
+                                            </msqrt>
+
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <mn>84.9</mn>
+                                        </mtd>
+                                    </mtr>
+                                </mtable>
+
+                            </math>
+                        </p>
+                        <p>The boats are 84.9 miles apart from each other.</p>
+                    </div>
+                </div>
+                <p><u><b>Practice 5</b></u></p>
+                <p>Pavel is waiting at the comic store for his friends Gianna and Kyle. Pavel's, Gianna's, and Kyle's
+                    locations (<i>P</i>, <i>G</i>, and <i>K</i>) are at the points indicated on the map. </p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;"
+                            src="TB.EDHS.GEO.MA.X.14.102/Image3.TB.EDHS.GEO.MA.X.14.102.png"
+                            alt="map grid with points P, K and G on the grid. Point K is 2 units to the right and 2 units below point P. Point G is 1 unit above and 3 units to the right of P." />
+                    </p>
+                </div>
+                <p>Assume that the coordinates of Pavel's location are (0, 0). Each square on the map represents a
+                    square with 625-foot sides. Is Gianna or Kyle closer to Pavel? By how many feet? Round your answer
+                    to the nearest tenth of a foot.</p>
+                <p><textarea maxlength="3000" id="practice_1_text1"
+                        style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question005Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question005Answer">
+                        <p> If point <i>P</i> is at (0, 0), then point <i>G</i> is at (3, 1) and point <i>K</i> is at (2, <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative" />-2). Find the distances between point <i>P</i> and points <i>G</i> and <i>K</i>. </p>
+                        <p><math>
+                            <mrow>
+                             <mover accent='true'>
+                              <mrow>
+                               <mi>P</mi><mi>G</mi></mrow>
+                              <mo stretchy='true'>&#x00AF;</mo>
+                             </mover>
+                             <mo>=</mo><msqrt>
+                              <mrow>
+                               <msup>
+                                <mrow>
+                                 <mo stretchy='false'>(</mo><mn>3</mn><mo>&#x2212;</mo><mn>0</mn><mo stretchy='false'>)</mo></mrow>
+                                <mn>2</mn>
+                               </msup>
+                               <mo>+</mo><msup>
+                                <mrow>
+                                 <mo stretchy='false'>(</mo><mn>1</mn><mo>&#x2212;</mo><mn>0</mn><mo stretchy='false'>)</mo></mrow>
+                                <mn>2</mn>
+                               </msup>
+                               </mrow>
+                             </msqrt>
+                             <mo>=</mo><msqrt>
+                              <mrow>
+                               <mn>10</mn></mrow>
+                             </msqrt>
+                             <mo>=</mo><mn>3.2</mn><mo stretchy='false'>(</mo><mn>625</mn><mo stretchy='false'>)</mo><mo>=</mo><mn>2</mn><mo>,</mo><mn>000</mn><mtext>&#x00A0;ft</mtext></mrow>
+                           </math>
+                           </p>
+                        <p><math>
+                            <mrow>
+                             <mover accent='true'>
+                              <mrow>
+                               <mi>P</mi><mi>K</mi></mrow>
+                              <mo stretchy='true'>&#x00AF;</mo>
+                             </mover>
+                             <mo>=</mo><msqrt>
+                              <mrow>
+                               <mo stretchy='false'>(</mo><mn>2</mn><mo>&#x2212;</mo><mn>0</mn><mo stretchy='false'>)</mo><mmultiscripts>
+                                <mo>+</mo>
+                                <mprescripts/>
+                                <none/>
+                                <mn>2</mn>
+                               </mmultiscripts>
+                               <mo stretchy='false'>(</mo><mo>&#x2212;</mo><mn>2</mn><mo>&#x2212;</mo><mn>0</mn><mo stretchy='false'>)</mo><mmultiscripts>
+                                <mrow></mrow>
+                                <mprescripts/>
+                                <none/>
+                                <mn>2</mn>
+                               </mmultiscripts>
+                               </mrow>
+                             </msqrt>
+                             <mo>=</mo><msqrt>
+                              <mn>8</mn>
+                             </msqrt>
+                             <mo>=</mo><mn>2.8</mn><mo stretchy='false'>(</mo><mn>625</mn><mo stretchy='false'>)</mo><mo>=</mo><mn>1</mn><mo>,</mo><mn>750</mn><mtext>&#x00A0;ft</mtext></mrow>
+                           </math>
+                           </p>
+                        <p>Kyle is 250 feet closer to Pavel.</p>
+                    </div>
+                </div>
+                <br>
+            </div>
+        </article>
+        <!-- live -->
+
+        <script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+        <!-- production -->
+
+        <!--<script src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/JS/Textbook.js"></script>-->
+</body>
+
+</html>

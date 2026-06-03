@@ -1,0 +1,550 @@
+
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>The Metric System and Scientific Notation</title>
+        <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="wrapper"><!-- Put all page elements inside the wrapper div!-->
+        <header>
+            <h1 id="title">The Metric System and Scientific Notation</h1>
+        </header>
+        <nav><!-- Put major navigational links here! ../../../-->
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">The Metric System and Scientific Notation</a></li>
+						<li><a href="#heading1">Significant Figures in Data and Calculations</a></li>
+						<li><a href="#heading2">Identifying and Determining Significant Figures</a></li>
+						<li><a href="#heading3">The Metric System</a></li>
+						<li><a href="#heading4">Accuracy and Precision</a></li>
+						<li><a href="#summary">Summary</a></li>
+						<li><a href="#ConceptReinforcement">ConceptReinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+            <article><!-- Put the full text of the work inside the article element!-->
+		
+		<h2 id="heading1">Significant Figures in Data and Calculations</h2>
+<p>Suppose you have a chance to work at the zoo with the elephants. The elephants are fed about 100 kg (kilograms) of food per day, which equates to a volume of approximately 42 liters. The zookeepers thus show you that the density of the food given to the elephants is therefore and <em>exactly</em> 2.380952381 kg/liter.</p>
+
+<p>This seems to be extraordinarily accurate. It states that for every liter there are exactly 2380.952381 grams of food. But since the only figure present 
+(100 kg) is an estimate, it is false to state such an exact figure for density (for a result of a calculation using those estimates). Going from a three-digit estimate for mass to a ten-digit exact result for density seems like a bit too much of a stretch.</p>
+
+
+<p>What if the elephants' mass are recorded via a kilogram scale that has a smallest unit being 100 kg? It can measure values such as 2,200 kg or 2,300 kg, but not more precise measures of 2,150 kg, or 2,248 kg, etc. If someone told you the weight of the elephants in the following table, what would you tell them?</p>
+
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<th width="84">
+<p><strong>Elephant </strong></p>
+</th>
+<th width="84">
+<p><strong>Mass (kg)</strong></p>
+</th>
+</tr>
+<tr>
+<td width="84">
+<p>1</p>
+</td>
+<td width="84">
+<p>2,541</p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p>2</p>
+</td>
+<td width="84">
+<p>2,687</p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p>3</p>
+</td>
+<td width="84">
+<p>2,456</p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p>4</p>
+</td>
+<td width="84">
+<p>2,503</p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p><strong>Total</strong></p>
+</td>
+<td width="84">
+<p><strong>10,187</strong></p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p><strong>Average</strong></p>
+</td>
+<td width="84">
+<p><strong>2,546.75</strong></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Here's the thing; the accuracy of the table is impossible. Measuring in ONLY 100 kg increments should not yield those masses on the right. This table frankly should not exist. This is but one instance of why is it vital to properly use significant figures.</p>
+
+
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<th width="84">
+<p><strong>Elephant </strong></p>
+</th>
+<th width="84">
+<p><strong>Mass (kg)</strong></p>
+</th>
+<th width="84">
+<p><strong>Proper Mass (kg)</strong></p>
+</th>
+</tr>
+<tr>
+<td width="84">
+<p>1</p>
+</td>
+<td width="84">
+<p>2,541</p>
+</td>
+<td width="84">
+<p>2,500</p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p>2</p>
+</td>
+<td width="84">
+<p>2,687</p>
+</td>
+<td width="84">
+<p>2,700</p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p>3</p>
+</td>
+<td width="84">
+<p>2,456</p>
+</td>
+<td width="84">
+<p>2,500</p>
+</td>
+</tr>
+<tr>
+<td width="84">
+<p>4</p>
+</td>
+<td width="84">
+<p>2,503</p>
+</td>
+<td width="84">
+<p>2,500</p>
+</td>
+</tr>
+<tr>
+<th width="84">
+<p><strong>Total</strong></p>
+</th>
+<td width="84">
+<p><strong>10,187</strong></p>
+</td>
+<td width="84">
+<p><strong>10,200</strong></p>
+</td>
+</tr>
+<tr>
+<th width="84">
+<p><strong>Average</strong></p>
+</th>
+<td width="84">
+<p><strong>2,546.75</strong></p>
+</td>
+<td width="84">
+<p><strong>2,550</strong></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>"Significant figures" </strong>is a term meaning the number of digits in a value that provides meaningful information. With the elephant scale described, the measurements with the proper <strong>significant figures </strong>would look like the column of "Proper Mass (kg)" on the right. Notice that the weights are as accurate as they can be with this scale (to the nearest 100 kg).</p>
+<h2 id="heading2">Identifying and Determining Significant Figures</h2>
+<p>There are a few rules for determining how many figures are in fact significant to a given value. The general rule of thumb is to eliminate as many zeroes as possible. Specifically, adhere to the following:</p>
+
+<ol type="a">
+<li>All non-zero digits are significant. For the number 34,500, only the three non-zero digits (3, 4, 5) are significant (since there is no decimal point).</li>
+<li>All zeros between non-zero digits are significant. With 1.023 or 1,023 the zero is significant. The total significant figures here is 4 (1, 0, 2, 3).</li>
+<li>All zeros written to the left of non-zero digits are not significant. This is useful for numbers smaller than one. For 0.000123 only the 3 non-zero digits (123) are significant. This can also be stated as 1.23 &times; 10<sup>-4</sup> or 123 &times; 10<sup>-6</sup>, in which case you will follow rule A.</li>
+<li>Zeros to the right of non-zero digits are significant if a decimal point is present. "310" means that this is accurate to the 10 units (only 3 &amp; 1 are significant, the zero is not significant). "310." (with the decimal point) means that this is accurate to the 1 units (all 3 digits are significant). "310.0" (with the decimal point) means that this is accurate to the 0.1 units (all 4 digits 310 and .0 are significant).</li>
+<li>Ignore the exponential part when using scientific notation. 4.500 &times; 10<sup>4</sup> has 4 significant digits (4.500) but the <strong>exponential part</strong>, the 10<sup>4</sup> which means 10,000 (see Scientific Notation below), is not taken into consideration; i.e. it is ignored, meaning there are still only 4 significant digits even though the fully printed number is 45,000.</li>
+<li>In multiplication or division, determine which number has the fewest significant digits. The answer needs to have the same number of significant digits.</li>
+<li>In addition and subtraction, determine which number has the least number of places after the decimal. The answer should have the same number of places after the decimal.</li>
+</ol>
+
+<h2 id="heading3">The Metric System</h2>
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<th width="162">
+<p><strong>Quantity</strong></p>
+</th>
+<th width="72">
+<p><strong>Unit</strong></p>
+</th>
+<th width="66">
+<p><strong>Symbol</strong></p>
+</th>
+</tr>
+<tr>
+<td width="162">
+<p>Length</p>
+</td>
+<td width="72">
+<p>meter</p>
+</td>
+<td width="66">
+<p>m</p>
+</td>
+</tr>
+<tr>
+<td width="162">
+<p>Time</p>
+</td>
+<td width="72">
+<p>second</p>
+</td>
+<td width="66">
+<p>s</p>
+</td>
+</tr>
+<tr>
+<td width="162">
+<p>Mass</p>
+</td>
+<td width="72">
+<p>kilogram</p>
+</td>
+<td width="66">
+<p>kg</p>
+</td>
+</tr>
+<tr>
+<td width="162">
+<p>Temperature</p>
+</td>
+<td width="72">
+<p>kelvin</p>
+</td>
+<td width="66">
+<p>k</p>
+</td>
+</tr>
+<tr>
+<td width="162">
+<p>Amount of a substance</p>
+</td>
+<td width="72">
+<p>mole</p>
+</td>
+<td width="66">
+<p>mole</p>
+</td>
+</tr>
+<tr>
+<td width="162">
+<p>Electric current</p>
+</td>
+<td width="72">
+<p>Ampere</p>
+</td>
+<td width="66">
+<p>A</p>
+</td>
+</tr>
+<tr>
+<td width="162">
+<p>Luminous Intensity</p>
+</td>
+<td width="72">
+<p>candela</p>
+</td>
+<td width="66">
+<p>cd</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>The SI (International System), or metric system, consists of seven base units. Unlike the imperial/customary system, <em>only</em> these units are used; every measurement for length, for instance, is based off of a meter. This is where and how significant figures come into play, as the metric system uses <strong>scientific notation</strong>.</p>
+
+<p>One kilometer is 1,000 meters. One millimeter is 0.001 meters. In both cases, the meter is the base unit, and the decimal point is adjusted accordingly. Every conversion in the metric system is based on powers of ten, as seen in the following table.</p>
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody>
+<tr>
+<th width="75">
+<p><strong>Prefix</strong></p>
+</th>
+<th width="151">
+<p><strong>Symbol</strong></p>
+</th>
+<th width="94">
+<p><strong>Magnitude</strong></p>
+</th>
+<td width="176">
+<p><strong>Multiply base value by:</strong></p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>tera-</p>
+</td>
+<td width="151">
+<p>T</p>
+</td>
+<td width="94">
+<p>10<sup>12</sup></p>
+</td>
+<td width="176">
+<p>1,000,000,000,000</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>giga-</p>
+</td>
+<td width="151">
+<p>G</p>
+</td>
+<td width="94">
+<p>10<sup>9</sup></p>
+</td>
+<td width="176">
+<p>1,000,000,000</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>mega-</p>
+</td>
+<td width="151">
+<p>M</p>
+</td>
+<td width="94">
+<p>10<sup>6</sup></p>
+</td>
+<td width="176">
+<p>1,000,000</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>kilo-</p>
+</td>
+<td width="151">
+<p>k</p>
+</td>
+<td width="94">
+<p>10<sup>3</sup></p>
+</td>
+<td width="176">
+<p>1,000</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>hecto-</p>
+</td>
+<td width="151">
+<p>h</p>
+</td>
+<td width="94">
+<p>10<sup>2</sup></p>
+</td>
+<td width="176">
+<p>100</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>deka-</p>
+</td>
+<td width="151">
+<p>da</p>
+</td>
+<td width="94">
+<p>10</p>
+</td>
+<td width="176">
+<p>10</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>deci-</p>
+</td>
+<td width="151">
+<p>d</p>
+</td>
+<td width="94">
+<p>10<sup>-1</sup></p>
+</td>
+<td width="176">
+<p>0.1</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>centi-</p>
+</td>
+<td width="151">
+<p>c</p>
+</td>
+<td width="94">
+<p>10<sup>-2</sup></p>
+</td>
+<td width="176">
+<p>0.01</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>milli-</p>
+</td>
+<td width="151">
+<p>m</p>
+</td>
+<td width="94">
+<p>10<sup>-3</sup></p>
+</td>
+<td width="176">
+<p>0.001</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>micro-</p>
+</td>
+<td width="151">
+<p>&mu; (Greek letter mu)</p>
+</td>
+<td width="94">
+<p>10<sup>-6</sup></p>
+</td>
+<td width="176">
+<p>0.000001</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>nano-</p>
+</td>
+<td width="151">
+<p>n</p>
+</td>
+<td width="94">
+<p>10<sup>-9</sup></p>
+</td>
+<td width="176">
+<p>0.000000001</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>pico-</p>
+</td>
+<td width="151">
+<p>p</p>
+</td>
+<td width="94">
+<p>10<sup>-12</sup></p>
+</td>
+<td width="176">
+<p>0.000000000001</p>
+</td>
+</tr>
+<tr>
+<td width="75">
+<p>femto-</p>
+</td>
+<td width="151">
+<p>f</p>
+</td>
+<td width="94">
+<p>10<sup>-15</sup></p>
+</td>
+<td width="176">
+<p>0.000000000000001</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Moving up and down on this chart is merely a matter of adding or removing zeroes. This conversion process is simple and helps with maintaining accuracy and precision with any given quantity.</p>
+<h2 id="heading4">Accuracy and Precision</h2>
+<p>How well the data is to a given study depends on its accuracy and precision. <strong>Accuracy</strong> is how close to a target, correct value the data in question is. <strong>Precision </strong>is how close the data values are to one another.</p>
+<p>Consider the following example. Suppose you are tasked with verifying the freezing/melting point of water, 0 degrees Celsius (32 degrees Fahrenheit). Running an experiment five times yields the results of 3&deg;C, 1&deg;C, 7&deg;C, 2&deg;C, and -6&deg;C.</p>
+<p>Insofar as accuracy is concerned, 1, 2, and 3 ̊ C are fairly accurate. They're not too far away from the correct value of 0 ̊ C. Conversely, the other too data sets are very and relatively inaccurate; they're too far away from the correct measurement. Regarding precision, those accurate values are also precise; they're close to one another. The two outliers of -6 and 7&deg;C, not so much.</p>
+		
+		
+
+
+<h2 id="summary">Summary</h2>
+                <p>
+				How correct data is in a given study depends greatly on how it is measured, collected, and analyzed. Significant figures help to maximize said data's accuracy, and the metric system capitalizes on those significant figures in an easily-convertible format. Reducing the amount of potential errors can greatly maximize a set's accuracy and precision.
+                </p>
+				<hr />
+				<div class="conceptReinforcement"><h2 id="ConceptReinforcement">Concept Reinforcement</h2>
+			
+                <ol>
+                    <li>
+					    Why are significant figures used?
+                        <textarea id="response1" maxlength="3000"></textarea>
+                       
+                    </li>
+					<li>
+						How many meters are in 2.3 kilometers?
+                        <textarea id="response2" maxlength="3000"></textarea>
+                       
+                    </li>
+					<li>
+						How many millimeters are in 40 hectometers?
+						<textarea id="response3" maxlength="3000"></textarea>
+                       
+                    </li>
+					<li>
+						Is it possible for data to be accurate yet imprecise? Why or why not?
+						<textarea id="response4" maxlength="3000"></textarea>
+                       
+                    </li>
+					
+                </ol>
+        </div>
+
+
+
+
+
+
+
+
+
+      </div>
+		</article>
+        <script src="/HS/JS/Textbooks/Textbook.js"></script>
+    </body>
+</html>

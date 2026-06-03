@@ -1,0 +1,278 @@
+
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Correlation and Correlation Coefficients Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>
+        try {
+            Typekit.load({
+                async: true
+            });
+        } catch (e) {}
+    </script>
+	<!-- -->
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="mainOuter">
+        <div class="mainInner">
+            <div class="titleDiv">
+                <table class="titleAndIcon">
+                    <tr>
+                        <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                        <td class="lessonTitleText">Correlation and Correlation Coefficients Practice</td>
+                    </tr>
+                </table>
+                <p id="lessonIntro">
+                    The following review activities provide additional practice for each objective. Choose the objective you need to practice, or work through all of the activities for a complete review.
+                </p>
+            </div>
+            <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed">
+                <span class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 1
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Determine whether a scatter plot exhibits positive, negative, or no correlation.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span>
+            </button>
+            <div class="objectivePanelDiv" id="panel1">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+
+                   <p>Correlation describes how well a linear model fits a data set. A scatter plot may have positive, negative, or no correlation.</p>
+
+<p>The following scatter plot models the relationship between a group of students' study time in hours and their exam scores.</p>
+<div style="width: 500px; font-size:80%; text-align:center;">
+<p><img src="TB.EDHS.ALG1.MA.X.8.85/img1.png" style="width: 500px; height: auto;" alt="A scatter plot's X-axis is labeled study time in hours, its Y-axis is labeled exam score, and the plot shows closely clustered data points that are close to an increasing regression line"/></p>
+<p>Image created with <A href="https://www.desmos.com/" target="_blank">Desmos</a>. </p>
+</div>
+
+<p>Determine whether the scatter plot exhibits positive, negative, or no correlation.</p>
+<p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer1" class="textarea"></textarea></p>
+<p style="text-align: center;"> <button onclick="document.getElementById('Question1Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+<div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+<div style="visibility: hidden" id="Question1Answer">
+<p> The data points follow an increasing line pattern and are closely clustered together, indicating the scatter plot shows a positive correlation.  </p>
+</div>
+</div>
+
+
+
+</div>
+</div>
+
+<button onclick="togglePanel('panel2', 'toggleButton2')" id="toggleButton2" class="collapsed">
+    <span class="toggle-text">
+        <table class="objectiveButtonBar">
+            <tr>
+                <td class="objectiveNumber">
+                    Objective 2
+                </td>
+                <td rowspan="2" class="symbolToggle">
+                    <span class="toggle-sign expanded">&minus;</span>
+                    <span class="toggle-sign collapsed">&plus;</span>
+                </td>
+            </tr>
+            <tr>
+                <td class="objectiveText">
+                    Use correlation coefficients to determine how well a linear regression equation fits a data set.
+                </td>
+            </tr>
+        </table> <br>
+    </span>
+</button>
+<div class="objectivePanelDiv" id="panel2">
+    <div class="toggleSquare"></div>
+    <div class="objectivePanelContent">
+
+        <p>A correlation coefficient indicates how well a linear regression equation models a data set. It is a value that falls in the range -1 ≤ <i>r</i> ≤ 1 and is determined by performing linear regression with technology.</p>
+<p>The following data set was used to create the previous activity's scatter plot on students' study time in hours and their exam scores.</p>
+
+<p>
+<table class="lessonTable" rules="all" cellspacing="0" cellpadding="12" style="text-align: center; min-width: 200px; margin: auto;">
+<tr>
+<th style="width: 50%; font-size: 14pt; padding-bottom: 3px;">
+<!-- <span style="font-family: 'Times New Roman'; font-size: 20pt;"> -->
+    Study Time
+<!-- </span> -->
+</th>
+<th style="width: 50%; font-size: 14pt; padding-bottom: 3px;">
+<!-- <span style="font-family: 'Times New Roman'; font-size: 20pt;"> -->
+    Exam Score
+<!-- </span> -->
+</th>
+</tr>
+<tr>
+<td style="font-size: 12pt;">
+1
+</td>
+<td style="font-size: 12pt;">
+52
+</td>
+</tr>
+<tr>
+<td style="font-size: 12pt;">
+2
+</td>
+<td style="font-size: 12pt;">
+63
+</td>
+</tr>
+<tr>
+<td style="font-size: 12pt;">
+3
+</td>
+<td style="font-size: 12pt;">
+60
+</td>
+</tr>
+<tr>
+<td style="font-size: 12pt;">
+3
+</td>
+<td style="font-size: 12pt;">
+71
+</td>
+</tr>
+<tr>
+    <td style="font-size: 12pt;">
+    4
+    </td>
+    <td style="font-size: 12pt;">
+    58
+    </td>
+    </tr>
+    <tr>
+        <td style="font-size: 12pt;">
+        5
+        </td>
+        <td style="font-size: 12pt;">
+        75
+        </td>
+        </tr>
+        <tr>
+            <td style="font-size: 12pt;">
+            5
+            </td>
+            <td style="font-size: 12pt;">
+            70
+            </td>
+            </tr>
+            <tr>
+                <td style="font-size: 12pt;">
+                6
+                </td>
+                <td style="font-size: 12pt;">
+                73
+                </td>
+                </tr>
+                <tr>
+                    <td style="font-size: 12pt;">
+                    6
+                    </td>
+                    <td style="font-size: 12pt;">
+                    82
+                    </td>
+                    </tr>
+                    <tr>
+                        <td style="font-size: 12pt;">
+                        7
+                        </td>
+                        <td style="font-size: 12pt;">
+                        75
+                        </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt;">
+                            7
+                            </td>
+                            <td style="font-size: 12pt;">
+                            80
+                            </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 12pt;">
+                                7
+                                </td>
+                                <td style="font-size: 12pt;">
+                                92
+                                </td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt;">
+                                    8
+                                    </td>
+                                    <td style="font-size: 12pt;">
+                                    86
+                                    </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="font-size: 12pt;">
+                                        8
+                                        </td>
+                                        <td style="font-size: 12pt;">
+                                        99
+                                        </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 12pt;">
+                                            9
+                                            </td>
+                                            <td style="font-size: 12pt;">
+                                            91
+                                            </td>
+                                            </tr>
+</table>
+</p>
+<p>
+    Using technology such as <A href="https://www.desmos.com/" target="_blank">Desmos</a>, perform linear regression and determine the data set's correlation coefficient. Then, use it to determine how well the linear model fits the data.
+</p>
+
+<p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer2" class="textarea"></textarea></p>
+<p style="text-align: center;"> <button onclick="document.getElementById('Question2Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+<div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+<div style="visibility: hidden" id="Question2Answer">
+<p> The linear regression results show that the correlation coefficient is 0.9. A correlation coefficient that is greater than 0.8 indicates a strong positive correlation. This means the linear model is a good fit for the data.  </p>
+</div>
+</div>
+
+
+
+
+
+    </div></div>
+
+
+
+</div>
+</div>
+
+    <footer id="copyright2024"></footer>
+<!--  -->
+<!--/HS/textBook/ -->
+    <script src="/HS/textBook/script.js"></script>
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+
+</body>
+
+</html>
+
+

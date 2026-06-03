@@ -1,0 +1,394 @@
+
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Modeling with Linear Equations Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>
+        try {
+            Typekit.load({
+                async: true
+            });
+        } catch (e) {}
+    </script>
+	<!-- /HS/textBook/ -->
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="mainOuter">
+        <div class="mainInner">
+            <div class="titleDiv">
+                <table class="titleAndIcon">
+                    <tr>
+                        <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                        <td class="lessonTitleText">Modeling with Linear Equations Practice</td>
+                    </tr>
+                </table>
+                <p id="lessonIntro">
+                   The following review activities provide additional practice for the lesson objective. Choose the objective you need to practice, or work through all of the activities for a complete review.
+                </p>
+            </div>
+            <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed">
+                <span class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 1
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Interpret the meaning of slope, intercepts, and solutions to linear equations in real-world situations.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span>
+            </button>
+            <div class="objectivePanelDiv" id="panel1">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+
+                    <p>Numerous real-world situations can be modeled with two-variable linear equations. When given a real-world situation, interpreting the meaning of an equation's slope, intercepts, and solutions involves figuring out what they mean in the context of the situation.</p>
+
+
+<table cellspacing="0" style=" width: 800px; max-width: 100%;">
+<tr>
+<td>
+    <p><img src="TB.EDHS.ALG1.MA.X.3.31/img1.png" alt="two hands playing a trading card game on a table" style="width: 400px; height: auto;"/></p>
+</td>
+<td style="padding-left: 15px; vertical-align: top;">
+    <p>Hasan is a huge fan of a collectible trading card game and bought a rare collector's card for $150. The card is expected to increase in value each year by $35. The following equation models this situation, where <i>y</i> is the value of the card, in dollars, and <i>x</i> is time, in years.</p>
+    <blockquote>
+        <p><span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+            <mrow>
+             <mi>y</mi><mo>=</mo><mn>35</mn><mi>x</mi><mo>+</mo><mn>150</mn></mrow>
+           </math></span>
+        </p>
+    </blockquote>
+</td>
+</table>
+
+<ol style="margin-top: 3px;">
+<li style="padding: 4px;"><p>What is the slope, and what does it mean in this situation?</p>
+    <p><textarea maxlength="3000" id="studentAnswer1" class="textarea"></textarea></p>
+    <p style="text-align: center;"> <button onclick="document.getElementById('Question1Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+    <div style="visibility: hidden" id="Question1Answer">
+
+<p>The slope is 35. It is the rate at which the card's value is increasing, $35 per year.</p>
+    </div></div>
+</li>
+<li style="padding: 4px;"><p>What is the <i>y</i>-intercept, and what does it mean in this situation?</p>
+    <p><textarea maxlength="3000" id="studentAnswer2" class="textarea"></textarea></p>
+    <p style="text-align: center;"> <button onclick="document.getElementById('Question2Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+    <div style="visibility: hidden" id="Question2Answer">
+<p>The <i>y</i>-intercept is (0, 150). The <i>x</i>-coordinate zero means no time has passed yet while the <i>y</i>-coordinate 150 is the card's initial value, $150.</p>
+    </div></div>
+</li>
+<li style="padding: 4px;"><p>What is the <i>x</i>-intercept, and does it make sense to consider it in this situation?</p>
+    <p><textarea maxlength="3000" id="studentAnswer3" class="textarea"></textarea></p>
+    <p style="text-align: center;"> <button onclick="document.getElementById('Question3Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+    <div style="visibility: hidden" id="Question3Answer">
+<p>Use the equation to determine the <i>x</i>-intercept; substitute zero for <i>y</i> and solve for <i>x</i>.</p>
+<p><span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mtable columnalign='left'>
+     <mtr>
+      <mtd>
+       <mn>0</mn><mo>=</mo><mn>35</mn><mi>x</mi><mo>+</mo><mn>150</mn>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mo>&#x2212;</mo><mn>150</mn><mo>=</mo><mn>35</mn><mi>x</mi>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mi>x</mi><mo>=</mo><mo>&#x2212;</mo><mn>4.29</mn>
+      </mtd>
+     </mtr>
+    </mtable>
+
+   </math></span>
+</p>
+<p>The <i>x</i>-intercept is (-4.29, 0). It doesn't make sense to consider the <i>x</i>-intercept in this situation. Since the <i>x</i>-coordinate represents the number of years after Hasan bought the card, it doesn't make sense to consider any <i>x</i>-values less than zero, since time cannot be negative.</p>
+</div></div>
+</li>
+<li style="padding: 4px;"><p>A solution to this equation is (7, 395). What does this solution mean in this situation?</p>
+    <p><textarea maxlength="3000" id="studentAnswer4" class="textarea"></textarea></p>
+    <p style="text-align: center;"> <button onclick="document.getElementById('Question4Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+    <div style="visibility: hidden" id="Question4Answer">
+<p>The <i>x</i>-coordinate of a point represents the number of years after Hasan bought the card and the <i>y</i>-coordinate represents the card's value in dollars. The solution (7, 395) means that at 7 years the card will be worth $395. </p>
+
+</li>
+</ol>
+
+</div>
+</div>
+
+
+<button onclick="togglePanel('panel2', 'toggleButton2')" id="toggleButton2" class="collapsed">
+    <span class="toggle-text">
+        <table class="objectiveButtonBar">
+            <tr>
+                <td class="objectiveNumber">
+                    Objective 2
+                </td>
+                <td rowspan="2" class="symbolToggle">
+                    <span class="toggle-sign expanded">&minus;</span>
+                    <span class="toggle-sign collapsed">&plus;</span>
+                </td>
+            </tr>
+            <tr>
+                <td class="objectiveText">
+                    Write linear equations and use them to solve real-world problems.
+                </td>
+            </tr>
+        </table> <br>
+    </span>
+</button>
+<div class="objectivePanelDiv" id="panel2">
+    <div class="toggleSquare"></div>
+    <div class="objectivePanelContent">
+
+    <p>It's not only important to be able to interpret an equation's features and solutions, but also to be able to write equations that model real-world problems. Then, the equations can be used to solve the problems.</p>
+<p>First, read the following problem.</p>
+<blockquote>
+    <p>Quinn is moving abroad and having her car shipped to her new home. The car is being lowered onto a ship that will transport it overseas. The car is initially positioned 45 feet above the ship and is lowered at a rate of 1.5 feet per second. How long will it take for the car to land on the ship?</p>
+    </blockquote>
+<p>Complete each step to solve the problem.</p>
+<center>
+<p>
+<table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+<tbody>
+<tr>
+<th style="width: 35%; padding: 10px 20px 0px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff; text-shadow: 1px 1px 1px #333;" scope="col"> Step </th>
+<th style="width: 65%; padding: 10px 20px 5px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: left; font-size: 16pt;" scope="col"> Answer </th>
+</tr>
+<tr>
+<td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+<p>
+    Read the problem carefully and determine what you need to solve.
+</p>
+</td>
+<td style="width: auto; padding: 20px; background-color: #f7f7f7; text-align: center; font-size: 12pt;">
+<span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+<textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question1Atextarea"></textarea>
+</td>
+</tr>
+<tr>
+<td colspan="2" style="padding:0;">&nbsp;</td>
+</tr>
+<tr>
+<td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+<p>
+    Describe what the independent and dependent variables represent in this problem.
+</p>
+</td>
+<td style="width: auto; padding: 20px; background-color: #f7f7f7; text-align: center; margin: 0; font-size: 12pt;">
+<span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+<textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question2Btextarea"></textarea>
+</td>
+</tr>
+<tr>
+<td colspan="2" style="padding:0;">&nbsp;</td>
+</tr>
+<tr>
+<td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+<p>
+    Read the problem again and note if any key features, like slope or intercepts, are given.
+</p>
+</td>
+<td style="width: auto; padding: 20px; background-color: #f7f7f7; text-align: center; margin: 0; font-size: 12pt;">
+<span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+<textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question3Ctextarea"></textarea>
+</td>
+</tr>
+<tr>
+    <td colspan="2" style="padding:0;">&nbsp;</td>
+    </tr>
+    <tr>
+    <td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+    <p>
+        Use the information from the previous two steps to write a linear equation that models the problem. Let <i>x</i> be the independent variable and <i>y</i> be the dependent variable.
+    </p>
+    </td>
+    <td style="width: auto; padding: 20px; background-color: #f7f7f7; text-align: center; margin: 0; font-size: 12pt;">
+    <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+    <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question4Ctextarea"></textarea>
+    </td>
+    </tr>
+    <tr>
+        <td colspan="2" style="padding:0;">&nbsp;</td>
+        </tr>
+        <tr>
+        <td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+        <p>
+            Use your equation from the previous step to solve the problem. State your answer in terms of the problem.
+        </p>
+        </td>
+        <td style="width: auto; padding: 20px; background-color: #f7f7f7; text-align: center; margin: 0; font-size: 12pt;">
+        <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+        <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question5Ctextarea"></textarea>
+        </td>
+        </tr>
+</tbody>
+</table>
+</p>
+</center>
+<p style="text-align: center;"> <button onclick="document.getElementById('Question13Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+<div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+<div style="visibility: hidden" id="Question13Answer">
+<Center>
+    <p>
+    <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+    <tbody>
+    <tr>
+    <th style="width: 35%; padding: 10px 20px 3px 20px; border-radius: 5px 5px 0px 0px; background-color: #444; border-bottom: 10px solid #444; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;" scope="col"> Step </th>
+    <th style="width: 65%; padding: 10px 20px 3px 20px; border-bottom: 10px solid #444; vertical-align: middle; text-align: left; font-size: 16pt;" scope="col"> Answer </th>
+    </tr>
+    <tr>
+    <td style="padding: 20px; text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+    <p>
+        Read the problem carefully and determine what you need to solve.
+    </p>
+    </td>
+    <td style="padding: 20px; background-color: #ffffff; color: #000000; text-align: left; font-size: 12pt; vertical-align: top;">
+    <p>
+        You need to determine how long will it take for the car to land on the ship.
+    </p>
+    </td>
+    </tr>
+    <tr>
+    <td colspan="2" style="padding: 0;">&nbsp;</td>
+    </tr>
+    <tr>
+    <td style="padding: 20px; text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+    <p>
+        Describe what the independent and dependent variables represent in this problem.
+    </p>
+    </td>
+    <td style="padding: 20px; background-color: #ffffff; color: #000000; text-align: left; font-size: 12pt; vertical-align: top;">
+    <p>
+        The independent variable is independent, meaning it does not depend on or change based on another variable. The independent variable is time, in seconds.</p>
+        <p>The dependent variable is dependent, meaning it depends on and can change based on the independent variable. The dependent variable is the car's position, in feet. This variable depends on how many seconds have passed.
+
+    </p>
+    </td>
+    </tr>
+    <tr>
+    <td colspan="2" style="padding: 0;">&nbsp;</td>
+    </tr>
+    <tr>
+    <td style="padding: 20px; text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+    <p>
+        Read the problem again and note if any key features, like slope or intercepts, are given.
+    </p>
+    </td>
+    <td style="padding: 20px; background-color: #ffffff; color: #000000; text-align: left; font-size: 12pt; vertical-align: top;">
+    <p>
+        The car's initial position of 45 feet above the ship represents the <i>y</i>-intercept, (0, 45).</p>
+       <p> The rate at which the car is lowered, 1.5 feet per second, represents the slope. Since the car is being lowered, the slope is negative.
+
+    </p>
+    </td>
+    </tr>
+    <tr>
+        <td colspan="2" style="padding: 0;">&nbsp;</td>
+        </tr>
+        <tr>
+        <td style="padding: 20px; text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+        <p>
+            Use the information from the previous two steps to write a linear equation that models the problem. Let <i>x</i> be the independent variable and <i>y</i> be the dependent variable.
+        </p>
+        </td>
+        <td style="padding: 20px; background-color: #ffffff; color: #000000; text-align: left; font-size: 12pt; vertical-align: top;">
+        <p>
+            The slope is -1.5 and the <i>y</i>-intercept is (0, 45). Use this information to write the equation in slope-intercept form.
+        </p>
+        <p><span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+            <mtable columnalign='left'>
+             <mtr>
+              <mtd>
+               <mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi>
+              </mtd>
+             </mtr>
+             <mtr>
+              <mtd>
+               <mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>1.5</mn><mi>x</mi><mo>+</mo><mn>45</mn>
+              </mtd>
+             </mtr>
+            </mtable>
+
+           </math></span>
+        </p>
+        </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="padding: 0;">&nbsp;</td>
+            </tr>
+            <tr>
+            <td style="padding: 20px; text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+            <p>
+                Use your equation from the previous step to solve the problem. State your answer in terms of the problem.
+            </p>
+            </td>
+            <td style="padding: 20px; background-color: #ffffff; color: #000000; text-align: left; font-size: 12pt; vertical-align: top;">
+            <p>
+                The car's position will be zero feet when it lands on the ship. Substitute zero for <i>y</i> and solve for <i>x</i>.
+            </p>
+            <p><span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+                <mtable columnalign='left'>
+                 <mtr>
+                  <mtd>
+                   <mn>0</mn><mo>=</mo><mo>&#x2212;</mo><mn>1.5</mn><mi>x</mi><mo>+</mo><mn>45</mn>
+                  </mtd>
+                 </mtr>
+                 <mtr>
+                  <mtd>
+                   <mo>&#x2212;</mo><mn>45</mn><mo>=</mo><mo>&#x2212;</mo><mn>1.5</mn><mi>x</mi>
+                  </mtd>
+                 </mtr>
+                 <mtr>
+                  <mtd>
+                   <mi>x</mi><mo>=</mo><mn>30</mn>
+                  </mtd>
+                 </mtr>
+                </mtable>
+
+               </math></span>
+            </p>
+            <p>It will take 30 seconds for the car to land on the ship.</p>
+            </td>
+            </tr>
+    </tbody>
+    </table>
+    </p>
+</center>
+</div>
+</div>
+
+    </div></div>
+
+
+    <footer id="copyright2024"></footer>
+<!-- /HS/textBook/ -->
+<!-- -->
+    <script src="/HS/textBook/script.js"></script>
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+
+</body>
+
+</html>

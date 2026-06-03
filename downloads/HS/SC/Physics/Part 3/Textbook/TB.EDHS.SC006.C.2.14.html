@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <script id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <meta charset="utf-8" />
+    <!-- Insert Lesson Title for html window-->
+    <title>Ohm's Law Applied</title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Insert all page elements inside the wrapper div!-->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Ohm's Law Applied</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Ohm's Law Applied</a></li>
+                        <li><a href="#heading1">Review of Basic Units</a></li>
+                        <li><a href="#heading2">Resistivity and Resistance</a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+
+            <h2 id="heading1"><em>Review of Basic Units</em></h2>
+            <p>Voltage (V) also called the difference in electrical potential energy is measured in volts (V) which is a unit of energy per unit of charge 1volt = 1 joule/coulomb. (1V = 1 J/C)</p>
+            <p>Current is measured in amperes where: 1 ampere = 1 coulomb/second (1A = 1 C/s)</p>
+            <p>1 Coulomb = 6.24 &times; 10<sup>18</sup> (protons or electrons)</p>
+            <p>Resistance is measured in ohms (&ohm;).</p>
+            <p>Ohm's Law: <em>V</em> = <em>IR</em></p>
+            <p>Where:</p>
+            <p><em>V</em> = voltage (or electrical potential difference) in volts (V)</p>
+            <p><em>I</em> = current in amperes (A)</p>
+            <p><em>R</em> = resistance in ohms (&ohm;)</p>
+            <p><strong>Example 1</strong></p>
+            <p>A lamp has a resistance of 100 &ohm; and to light it sufficiently the current across the lamp is 10 mA. What is the required voltage across the lamp? Explain what this means. What does this mean if you need to light 1,000 similar lamps? </p>
+            <div style="width: 800px; font-size:80%; text-align:center;">
+                <img width="800px;" height="380" src="TB.EDHS.SC006.C.2.14/TBimage1.png"
+                    alt="The image shows the diagram of the example being described." />
+            </div>
+            <p>Using Ohm's Law <em>V</em> = <em>IR</em> = we have:</p>
+            <p>This means that to have 10 mA of current flow through this lamp an electrical potential difference of 1 Volt is sufficient.</p>
+            <p>For 1 lamp, 1 volt is required.</p>
+            <p>If you need to light up 1,000 lamps in series we would need 1,000 Volts; 1 V for each lamp in series. Resistances in series are additive, therefore 1,000 similar lamps in series would have 100 k&ohm; of resistance total, and current flowing through a set of series resistances is always the same.</p>
+            <p><em>V</em> = <em>IR<sub>T</sub></em> = (10 mA)(100 k&ohm;) = 1,000 V = 1 kV</p>
+            <p>If you need to light up 1,000 lamps in parallel, you would need 1,000 &times; 10 mA of current to be supplied but the voltage could stay at 1 Volt. The voltage is always the same across parallel resistances but the currents are additive.</p>
+            <p>Note that the total resistance represented by 1,000 lamps in parallel can be calculated using the formula: <math> <mrow> <mfrac> <mn>1</mn> <mrow> <msub> <mi>R</mi> <mrow> <msub> <mrow></mrow> <mi>T</mi> </msub> </mrow> </msub> </mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;</mtext><mstyle displaystyle='true'> <munderover> <mo>&#x2211;</mo> <mrow> <mi>i</mi><mtext>&#x00A0;=&#x00A0;1</mtext></mrow> <mi>n</mi> </munderover> <mrow> <mfrac> <mn>1</mn> <mrow> <msub> <mi>R</mi> <mi>i</mi> </msub> </mrow> </mfrac> </mrow> </mstyle></mrow> </math> but since in this case you will have the voltage of 1V and you know the total current (<em>I<sub>T</sub></em>) equals 1,000 &times; 10 mA, you can find the total resistance using Ohm's Law <em>V</em> = <em></em> and solving for resistance: <math> <mrow> <msub> <mi>R</mi> <mrow> <mi>T</mi><mtext>&#x00A0;</mtext></mrow> </msub> <mo>=</mo><mtext>&#x00A0;</mtext><mfrac> <mi>V</mi> <mrow> <msub> <mi>I</mi> <mi>T</mi> </msub> </mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;</mtext><mfrac> <mrow> <mn>1</mn><mtext>&#x00A0;V</mtext></mrow> <mrow> <mo stretchy='false'>(</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo stretchy='false'>)</mo><mtext>(10&#x00A0;mA)</mtext></mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;</mtext><mfrac> <mrow> <mn>1</mn><mtext>&#x00A0;V</mtext></mrow> <mrow> <mn>10</mn><mtext>&#x00A0;A</mtext></mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;0</mtext><mtext>.1&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </math>.</p>
+            <p>Therefore we would need to get a power source that could supply the 10 A of current for all these 1,000 lamps while keeping the voltage at 1 Volt across the lamps.</p>
+            
+
+            <h2 id="heading2"><em>Resistivity and Resistance</em></h2>
+            <p>Resistance of a component depends upon the resistivity and dimensions of the component.</p>
+            <p>Resistance: <math><mrow><mi>R</mi><mo>=</mo><mi>&#x03C1;</mi><mfrac><mi>L</mi><mi>A</mi></mfrac></mrow></math></p>
+            <p>Where:</p>
+            <p><em>R</em> = resistance in ohms (&ohm;).</p>
+            <p>&rho; = resistivity, a property of the material in ohm-meters (&ohm;&middot;m).</p>
+            <p><em>L</em> = the length of the component in meters (m).</p>
+            <p><em>A</em> = the cross sectional area of the component in square meters (m<sup>2</sup>).</p>
+            <p>There is a direct relation between the resistance and the resistivity. A material which has a higher resistivity has more resistance.</p>
+            <p>There is also a direct relation between the resistance and the length. A longer component has more resistance.</p>
+            <p>There is an inverse relation between the resistance and the cross sectional area. A larger cross sectional area reduces the resistance.</p>
+            <p>Resistivity (&rho;) is the reciprocal of the conductivity; i.e. electrical conductivity (&sigma;) = 1/&rho;.</p>
+
+            <p><strong>Example 2</strong></p>
+            <p>Imagine that you need to establish an electrical connection within the home. We have the choice of copper, aluminum or iron for the connection. We have a choice of 3 sizes with diameters of: 0.25 cm, 0.20 cm, or 0.15 cm. The length will be 50 meters. Determine the resistance of each of these choices.</p>
+            <p>Resistivity of copper = 1.72 &times; 10<sup><img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-8</sup>&ohm;-m</p>
+            <p>Resistivity of aluminum = 2.65 &times; 10<sup><img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">-8</sup>&ohm;-m</p>
+            <p>Resistivity of iron = 9.71 &times; 10<sup><img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative">8</sup>&ohm;-m</p>
+            <p>Area of a circle is given by A = &pi;r<sup>2</sup> or A = (&pi;d<sup>2</sup>)/4</p>
+            <p>Resistance: <math> <mrow> <mi>R</mi><mo>=</mo><mi>&#x03C1;</mi><mfrac> <mi>L</mi> <mi>A</mi> </mfrac> <mo>=</mo><mi>&#x03C1;</mi><mfrac> <mi>L</mi> <mrow> <mfrac> <mrow> <mi>&#x03C0;</mi><msup> <mi>d</mi> <mn>2</mn> </msup> </mrow> <mn>4</mn> </mfrac> </mrow> </mfrac> <mo>=</mo><mi>&#x03C1;</mi><mfrac> <mrow> <mn>4</mn><mi>L</mi></mrow> <mrow> <mi>&#x03C0;</mi><msup> <mi>d</mi> <mn>2</mn> </msup> </mrow> </mfrac> </mrow> </math> </p>
+            <p>For copper:</p>
+            <p>Resistance of a wire with a 0.25 cm diameter: </p>
+            <p><math> <mrow> <mi>R</mi><mo>=</mo><mi>&#x03C1;</mi><mfrac> <mrow> <mn>4</mn><mi>L</mi></mrow> <mrow> <mi>&#x03C0;</mi><msup> <mi>d</mi> <mn>2</mn> </msup> </mrow> </mfrac> <mo>=</mo><mo stretchy='false'>(</mo><mn>1.72</mn><mo>&#x00D7;</mo><msup> <mrow> <mn>10</mn></mrow> <mrow> <mo>&#x2212;</mo><mn>8</mn></mrow> </msup> <mtext>&#x00A0;</mtext><mi>&#x03A9;</mi><mo>&#x00B7;</mo><mtext>m)</mtext><mfenced> <mrow> <mfrac> <mrow> <mn>4</mn><mo stretchy='false'>(</mo><mn>50</mn><mtext>&#x00A0;m)</mtext></mrow> <mrow> <mo stretchy='false'>(</mo><mn>3.14</mn><mo stretchy='false'>)</mo><msup> <mrow> <mo stretchy='false'>(</mo><mn>0.25</mn><mtext>&#x00A0;cm)</mtext></mrow> <mn>2</mn> </msup> </mrow> </mfrac> </mrow> </mfenced></mrow> </math> </p>
+            <p>The area units must be in meters, not centimeters for this to be more easily calculated.</p>
+            <p>Therefore:</p>
+            <p><math> <mrow> <mi>R</mi><mo>=</mo><mi>&#x03C1;</mi><mfrac> <mrow> <mn>4</mn><mi>L</mi></mrow> <mrow> <mi>&#x03C0;</mi><msup> <mi>d</mi> <mn>2</mn> </msup> </mrow> </mfrac> <mo>=</mo><mo stretchy='false'>(</mo><mn>1.72</mn><mo>&#x00D7;</mo><msup> <mrow> <mn>10</mn></mrow> <mrow> <mo>&#x2212;</mo><mn>8</mn></mrow> </msup> <mtext>&#x00A0;</mtext><mi>&#x03A9;</mi><mo>&#x00B7;</mo><mtext>m)</mtext><mfenced> <mrow> <mfrac> <mrow> <mn>4</mn><mo stretchy='false'>(</mo><mn>50</mn><mtext>&#x00A0;m)</mtext></mrow> <mrow> <mo stretchy='false'>(</mo><mn>3.14</mn><mo stretchy='false'>)</mo><msup> <mrow> <mo stretchy='false'>(</mo><mn>0.0025</mn><mtext>&#x00A0;m)</mtext></mrow> <mn>2</mn> </msup> </mrow> </mfrac> </mrow> </mfenced><mo>=</mo><mn>0.175</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </math> </p>
+            <p>Resistance of a wire with a 0.20 cm diameter:</p>
+            <p><math> <mrow> <mi>R</mi><mo>=</mo><mi>&#x03C1;</mi><mfrac> <mrow> <mn>4</mn><mi>L</mi></mrow> <mrow> <mi>&#x03C0;</mi><msup> <mi>d</mi> <mn>2</mn> </msup> </mrow> </mfrac> <mo>=</mo><mo stretchy='false'>(</mo><mn>1.72</mn><mo>&#x00D7;</mo><msup> <mrow> <mn>10</mn></mrow> <mrow> <mo>&#x2212;</mo><mn>8</mn></mrow> </msup> <mtext>&#x00A0;</mtext><mi>&#x03A9;</mi><mo>&#x00B7;</mo><mtext>m)</mtext><mfenced> <mrow> <mfrac> <mrow> <mn>4</mn><mo stretchy='false'>(</mo><mn>50</mn><mtext>&#x00A0;m)</mtext></mrow> <mrow> <mo stretchy='false'>(</mo><mn>3.14</mn><mo stretchy='false'>)</mo><msup> <mrow> <mo stretchy='false'>(</mo><mn>0.002</mn><mtext>&#x00A0;m)</mtext></mrow> <mn>2</mn> </msup> </mrow> </mfrac> </mrow> </mfenced><mo>=</mo><mn>0.274</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </math> </p>
+            <p>Resistance of a wire with a 0.15 cm diameter:</p>
+            <p><math> <mrow> <mi>R</mi><mo>=</mo><mi>&#x03C1;</mi><mfrac> <mrow> <mn>4</mn><mi>L</mi></mrow> <mrow> <mi>&#x03C0;</mi><msup> <mi>d</mi> <mn>2</mn> </msup> </mrow> </mfrac> <mo>=</mo><mo stretchy='false'>(</mo><mn>1.72</mn><mo>&#x00D7;</mo><msup> <mrow> <mn>10</mn></mrow> <mrow> <mo>&#x2212;</mo><mn>8</mn></mrow> </msup> <mtext>&#x00A0;</mtext><mi>&#x03A9;</mi><mo>&#x00B7;</mo><mtext>m)</mtext><mfenced> <mrow> <mfrac> <mrow> <mn>4</mn><mo stretchy='false'>(</mo><mn>50</mn><mtext>&#x00A0;m)</mtext></mrow> <mrow> <mo stretchy='false'>(</mo><mn>3.14</mn><mo stretchy='false'>)</mo><msup> <mrow> <mo stretchy='false'>(</mo><mn>0.0015</mn><mtext>&#x00A0;m)</mtext></mrow> <mn>2</mn> </msup> </mrow> </mfrac> </mrow> </mfenced><mo>=</mo><mn>0.487</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </math> </p>
+            <p>The calculations for aluminum and iron are the same as for copper only using the resistivity values for those elements. See the table for the final figures.</p>
+            <table style="border-collapse: collapse; border: 1px solid;">
+                <tr>
+                    <th style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">Wire (cm)</th>
+                    <th style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">Copper</th>
+                    <th style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">Aluminum</th>
+                    <th style="padding: 25px; border-bottom: 1px solid;">Iron</th>
+                </tr>
+                <tr>
+                    <th style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">0.25</th>
+                    <td style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">0.175</td>
+                    <td style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">0.269</td>
+                    <td style="padding: 25px; border-bottom: 1px solid;">0.989</td>
+                </tr>
+                <tr>
+                    <th style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">0.2</th>
+                    <td style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">0.274</td>
+                    <td style="padding: 25px; border-right: 1px solid; border-bottom: 1px solid;">0.422</td>
+                    <td style="padding: 25px; border-bottom: 1px solid;">1.545</td>
+                </tr>
+                <tr>
+                    <th style="padding: 25px; border-right: 1px solid;">0.15</th>
+                    <td style="padding: 25px; border-right: 1px solid;">0.487</td>
+                    <td style="padding: 25px; border-right: 1px solid;">0.749</td>
+                    <td style="padding: 25px;">2.7547</td>
+                </tr>
+            </table>
+            <p>As should be expected the material with the lowest resistivity (copper) and the largest cross sectional area (0.25 cm) has the lowest resistance. Note that though aluminum is not substantially more resistive than copper, iron would be a poor substitute being close to 6 times more resistive.</p>
+
+            <p><strong>Example 3</strong></p>
+            <p>Lights can also be represented using the symbol of a circle with a cross. The lights are to be organized as in the figure. Are the lamps in series or in parallel? If the voltage is 100 V what is the voltage on each of the lamps? If all the lamps are the same and the resistance of each lamp is 150 ohms what is the total resistance that the battery sees?</p>
+            <div style="width: 800px; font-size:80%; text-align:center;">
+                <img width="800px;" height="380" src="TB.EDHS.SC006.C.2.14/TBimage2.png"
+                    alt="The image shows the diagram discussed in the problem" />
+            </div>
+            <p>First: Are the lamps in series or parallel?</p>
+            <p>The way to determine if the lamps are in series is to examine if the lamps are end to end in a change from one side of the battery to the other side. In this representation that does not appear to be the case. To determine if the lamps are in parallel check to see if each lamp is connected directly to either side of the battery.</p>
+            <p>Here the lmaps are all in parallel and with the lamps all in parallel each lamp has 100 V across it.</p>
+            <p>What is the equivalent resistance? Since these resistors are in parallel we use the formula:</p>
+            <p><math> <mrow> <mfrac> <mn>1</mn> <mrow> <msub> <mi>R</mi> <mi>T</mi> </msub> </mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;</mtext><mstyle displaystyle='true'> <munderover> <mo>&#x2211;</mo> <mrow> <mi>i</mi><mtext>&#x00A0;=&#x00A0;1</mtext></mrow> <mi>n</mi> </munderover> <mrow> <mfrac> <mn>1</mn> <mrow> <msub> <mi>R</mi> <mi>i</mi> </msub> </mrow> </mfrac> </mrow> </mstyle></mrow> </math> where n = 11 and therefore  <math> <mrow> <mfrac> <mn>1</mn> <mrow> <msub> <mi>R</mi> <mi>T</mi> </msub> </mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;</mtext><mstyle displaystyle='true'> <munderover> <mo>&#x2211;</mo> <mrow> <mi>i</mi><mtext>&#x00A0;=&#x00A0;1</mtext></mrow> <mrow> <mn>11</mn></mrow> </munderover> <mrow> <mfrac> <mn>1</mn> <mrow> <msub> <mi>R</mi> <mi>i</mi> </msub> </mrow> </mfrac> </mrow> </mstyle></mrow> </math> </p>
+            <p>With each lamp having 150 &ohm; of resistance the formula is: <math> <mrow> <mfrac> <mn>1</mn> <mrow> <msub> <mi>R</mi> <mi>T</mi> </msub> </mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;</mtext><mstyle displaystyle='true'> <munderover> <mo>&#x2211;</mo> <mrow> <mi>i</mi><mtext>&#x00A0;=&#x00A0;1</mtext></mrow> <mrow> <mn>11</mn></mrow> </munderover> <mrow> <mfrac> <mn>1</mn> <mrow> <mn>150</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </mfrac> </mrow> </mstyle><mtext>&#x00A0;=&#x00A0;</mtext><mfrac> <mrow> <mn>11</mn></mrow> <mrow> <mn>150</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </mfrac> </mrow> </math> </p>
+            <p>Therefore <math> <mrow> <msub> <mi>R</mi> <mi>T</mi> </msub> <mtext>&#x00A0;=&#x00A0;</mtext><mfrac> <mrow> <mn>150</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> <mrow> <mn>11</mn></mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;13</mtext><mtext>.64&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </math> </p>
+            <p>What is the current in each lamp if they each have 100 V across them and the resistance is 150 ohms?</p>
+            <p>From Ohm's Law <em>V</em> = <em>IR</em> and solving for the current you have: <math> <mrow> <mi>I</mi><mtext>&#x00A0;=&#x00A0;</mtext><mfrac> <mi>V</mi> <mi>R</mi> </mfrac> </mrow> </math></p>
+            <p><math> <mrow> <mi>I</mi><mtext>&#x00A0;=&#x00A0;</mtext><mfrac> <mi>V</mi> <mi>R</mi> </mfrac> <mtext>&#x00A0;=&#x00A0;</mtext><mfrac> <mrow> <mn>100</mn><mtext>&#x00A0;V</mtext></mrow> <mrow> <mn>150</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </mfrac> <mtext>&#x00A0;=&#x00A0;0</mtext><mtext>.67&#x00A0;A</mtext></mrow> </math> </p>
+            <p><strong>Example 4</strong></p>
+            <p>You have a package of batteries. Each battery cell is rated to provide 1.5 A with 10 V.</p>
+            <p>What happens if you put 10 of these in series?</p>
+            <p>You know that the voltages are additive in series. Therefore we will have 100 Volts of potential difference. The current will still be 1.5 A.</p>
+            <p>What happens if we put 10 of these in parallel?</p>
+            <p>You know that these will be like resistors in parallel. They will all keep the same voltage. You will have 10 batteries and 10 volts of electrical potential difference. What about the current?</p>
+            <p>The current in a parallel set of batteries is additive, just as it is with resistors. Therefore this would supply I = (1.5 A)(10) = 15 A (amperes) of current.</p>
+
+
+            <h2 id="ConceptReinforcement"><em>Concept Reinforcement</em></h2>
+            <ol>
+                <li>
+                    <p>Explain Ohm's Law.</p>
+                    <p><textarea id="response1" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Find the missing variable:</p>
+                    <ol type="A">
+                        <li>
+                            <p>Voltage is 150 V, 4 resistors in series, each 10 kΩ. What is the voltage drop across each resistor? What is the current in each resistor?</p>
+                            <p><textarea id="response2" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Voltage is 1,000 V. Current is 100 mA. 4 resistors in parallel. What size are the resistors if they are all the same size?</p>
+                            <p><textarea id="response3" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>2 batteries in series, each battery supplies 20 V, 15 mA. Two resistors in series, both the same size. How much voltage is dropped across each resistor? If the current is 15 mA as rated for the batteries, what is the size of the two resistors?</p>
+                            <p><textarea id="response4" maxlength="3000"></textarea></p>
+                        </li>
+                    </ol>
+                </li>
+            </ol>
+
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

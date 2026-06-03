@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+  <meta charset="utf-8">
+  <title>Operations on Polynomials: Addition and Subtraction</title>
+  <script src="https://use.typekit.net/eaw4uex.js"></script>
+  <script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+  <link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+  <!--[if lt IE 9]> <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script> <![endif]-->
+</head>
+
+<body>
+  <div id="wrapper">
+    <header> <img id="courseImage" height="128" width="128" src="/HS/CriticalConcepts/Icons%20Emojis/writing_in_a_book.png" alt="pencil writing in a book" />
+      <div id="courseName">
+        <p id="title" class="boxTitle">Operations on Polynomials: Addition and Subtraction</p>
+      </div>
+    </header>
+    <article id="content">
+      <p> This lesson consists of four objectives: </p>
+      <div class="objectivesBoxGreenBorderWhiteFill">
+        <div class="objectivesTextBlack">
+          <ol>
+            <li> Identify polynomials. </li>
+            <li> Classify polynomials by their number of terms and degree. </li>
+            <li> Add and subtract polynomials. </li>
+            <li> Solve a mathematical or real-world application by adding and subtracting polynomials. </li>
+          </ol>
+        </div>
+      </div>
+      <p>The following exercises provide additional practice for each objective. Select which practice exercise you need based on the objectives, or work through all of them for a comprehensive review.</p>
+      <p>Workspace is provided with each exercise to record your work. However, you may want to work through each exercise in your notebook, correcting any steps as necessary based upon the solutions shown. This will allow you to reference these items as you study for future assessments.</p>
+      <!--Objective 1 Button--> <button class="accordion">Objective 1 &ndash; Identify polynomials.</button>
+      <!--Objective 1 panel div -->
+      <div class="panel">
+        <p>A <strong>polynomial</strong> is an algebraic expression of one or more terms. It may have constants, one or more variables, and positive integer exponents. Terms can be either positive or negative.</p>
+        <p>Polynomials can <em>never</em> have terms with:</p>
+        <ul>
+          <li>Negative exponents</li>
+          <li>Fractional exponents</li>
+          <li>A variable in the denominator of a fraction</li>
+          <li>A variable under a radical symbol</li>
+          <li>Decimal exponents, such as 1.5</li>
+        </ul>
+        <div id="practiceTitle">Practice 1</div>
+        <div id="practiceProblem">
+          <p> Determine which of the following expressions can be described as a polynomial. Reveal the answer to check your work. </p>
+          <table style="width: 100%; border: none; border-spacing: 0; margin: auto;">
+            <tr>
+              <th class="practiceBlueBoxWhiteTitle"> Expression </th>
+              <th class="practiceBlueBoxWhiteTitle"> Polynomial? </th>
+              <th class="practiceBlueBoxWhiteTitle"> Check Your Work </th>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-4<em>x</em><sup>2</sup><em>y</em><sup>3</sup> &minus; 1 </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice1_Q1"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question1Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden;" id="Question1Answer" class="sampleAnswerText">
+                    <p> yes </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <span class="mathtypeEquations"><math>
+                      <mrow>
+                        <mfrac>
+                          <mrow>
+                            <mn>5</mn>
+                            <mi>x</mi>
+                          </mrow>
+                          <mi>y</mi>
+                        </mfrac>
+                        <mo>&#x2212;</mo>
+                        <mn>2</mn>
+                        <msup>
+                          <mi>x</mi>
+                          <mn>2</mn>
+                        </msup>
+                        <mo>+</mo>
+                        <mn>200</mn>
+                      </mrow>
+                    </math> </span> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice1_Q2"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question2Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden;" id="Question2Answer" class="sampleAnswerText">
+                    <p> No, there is a variable in the denominator of a fraction. </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <span class="mathtypeEquations"><math>
+                      <mrow>
+                        <mn>3</mn>
+                        <msup>
+                          <mi>x</mi>
+                          <mn>2</mn>
+                        </msup>
+                        <mo>+</mo>
+                        <mn>2</mn>
+                        <mi>x</mi>
+                        <mo>+</mo>
+                        <msup>
+                          <mi>x</mi>
+                          <mrow>
+                            <mstyle scriptlevel='+1'>
+                              <mfrac>
+                                <mn>2</mn>
+                                <mn>3</mn>
+                              </mfrac>
+                            </mstyle>
+                          </mrow>
+                        </msup>
+                      </mrow>
+                    </math> </span> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice1_Q3"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question3Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden;" id="Question3Answer" class="sampleAnswerText">
+                    <p> No, there is a fractional exponent. </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> 1 + <em>x</em> + <em>x</em><sup>2</sup> + <em>x</em><sup>3</sup><em>y</em> + 1000 </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice1_Q4"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question4Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden;" id="Question4Answer" class="sampleAnswerText">
+                    <p> yes </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <span class="mathtypeEquations"><math>
+                      <mrow>
+                        <mfrac>
+                          <mrow>
+                            <msqrt>
+                              <mi>x</mi>
+                            </msqrt>
+                          </mrow>
+                          <mrow>
+                            <mn>100</mn>
+                          </mrow>
+                        </mfrac>
+                        <mo>&#x2212;</mo>
+                        <msup>
+                          <mi>x</mi>
+                          <mrow>
+                            <mo>&#x2212;</mo>
+                            <mn>2</mn>
+                          </mrow>
+                        </msup>
+                      </mrow>
+                    </math> </span> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice1_Q5"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question5Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden;" id="Question5Answer" class="sampleAnswerText">
+                    <p> No, there is a variable in a radical symbol and a negative exponent. </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+          </table>
+        </div> <br />
+      </div>
+      <!--END Objective 1 panel div-->
+      <!--Objective 2 Button--> <button class="accordion">Objective 2 &ndash; Classify polynomials by their number of terms and degree.</button>
+      <!--Objective 2 panel div -->
+      <div class="panel">
+        <p>A polynomial may be classified by its number of terms. In this classification, special names are used that represent the number of terms of a polynomial.</p>
+        <blockquote>
+          <p>Monomial &rarr; one term</p>
+          <p>Binomial &rarr; two terms</p>
+          <p>Trinomial &rarr; three terms</p>
+          <p>Polynomial &rarr; four or more terms</p>
+        </blockquote>
+        <p>A polynomial may also be classified by its degree. To find the degree of a term, add the exponents for all variables in that term. The degree of a polynomial is the highest degree of any of its terms. This lesson covers the names of polynomials with a degree of 0&ndash;2 only.</p>
+        <blockquote>
+          <p>Degree of 0 &rarr; constant</p>
+          <p>Degree of 1 &rarr; linear</p>
+          <p>Degree of 2 &rarr; quadratic</p>
+        </blockquote>
+        <div id="practiceTitle">Practice 2</div>
+        <div id="practiceProblem">
+          <p>Classify the polynomial by its number of terms. If the expression is not a polynomial, state this in your response. </p>
+          <table style="width: 100%; border: none; border-spacing: 0; margin: auto;">
+            <tr>
+              <th class="practiceBlueBoxWhiteTitle"> Polynomial </th>
+              <th class="practiceBlueBoxWhiteTitle"> Classification </th>
+              <th class="practiceBlueBoxWhiteTitle"> Check Your Work </th>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> 5<em>x</em><sup>2</sup> &minus; 2<em>x</em> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice2_Q6"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question6Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question6Answer" class="sampleAnswerText">
+                    <p> Two terms &rarr; binomial </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-<em>x</em><sup>2</sup><em>y</em> + <em>x</em><sup>2</sup><em>y</em><sup>2</sup> + <em>xy</em><sup>2</sup> + 10 </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice2_Q7"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question7Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question7Answer" class="sampleAnswerText">
+                    <p> Four terms &rarr; polynomial </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> 9<em>x</em><sup>2</sup> &minus; 25 + 5<em>x</em> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice2_Q8"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question8Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question8Answer" class="sampleAnswerText">
+                    <p> Three terms &rarr; trinomial </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> 14 </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice2_Q9"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question9Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question9Answer" class="sampleAnswerText">
+                    <p> One term &rarr; monomial </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <span class="mathtypeEquations"><math>
+                      <mrow>
+                        <mfrac>
+                          <mn>3</mn>
+                          <mrow>
+                            <msqrt>
+                              <mn>9</mn>
+                            </msqrt>
+                          </mrow>
+                        </mfrac>
+                        <mo>+</mo>
+                        <mi>x</mi>
+                      </mrow>
+                    </math> </span> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice2_Q10"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question10Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden;" id="Question10Answer" class="sampleAnswerText">
+                    <p> Two terms &rarr; binomial </p>
+                    <p> The radical in the denominator does not have a variable so this is still considered a polynomial. </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <span class="mathtypeEquations"><math display='block'>
+                      <mrow>
+                        <msup>
+                          <mi>x</mi>
+                          <mrow>
+                            <mfrac>
+                              <mn>1</mn>
+                              <mn>2</mn>
+                            </mfrac>
+                          </mrow>
+                        </msup>
+                        <mo>&#x2212;</mo>
+                        <mn>7</mn>
+                        <mi>x</mi>
+                        <mo>+</mo>
+                        <mn>4</mn>
+                        <msup>
+                          <mi>x</mi>
+                          <mn>2</mn>
+                        </msup>
+                      </mrow>
+                    </math> </span> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice2_Q11"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question11Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden;" id="Question11Answer" class="sampleAnswerText">
+                    <p> Not a polynomial; the first term is raised to a fractional exponent. </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+          </table>
+        </div> <br />
+        <div id="practiceTitle">Practice 3</div>
+        <div id="practiceProblem">
+          <p>Classify each polynomial by its degree.</p>
+          <table style="width: 100%; border: none; border-spacing: 0; margin: auto;">
+            <tr>
+              <th class="practiceBlueBoxWhiteTitle"> Term </th>
+              <th class="practiceBlueBoxWhiteTitle"> Degree </th>
+              <th class="practiceBlueBoxWhiteTitle"> Check Your Work </th>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> 9<em>x</em><sup>2</sup> + 2<em>x</em> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice3_Q12"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question12Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question12Answer" class="sampleAnswerText">
+                    <p> Quadratic </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-11<em>x</em> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice3_Q13"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question13Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question13Answer" class="sampleAnswerText">
+                    <p> Linear </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <span class="mathtypeEquations"><math>
+                      <mrow>
+                        <mfrac>
+                          <mrow>
+                            <mn>2</mn>
+                            <msup>
+                              <mi>x</mi>
+                              <mn>2</mn>
+                            </msup>
+                          </mrow>
+                          <mrow>
+                            <mn>14</mn>
+                          </mrow>
+                        </mfrac>
+                      </mrow>
+                    </math> </span> </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice3_Q14"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question14Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question14Answer" class="sampleAnswerText">
+                    <p> Quadratic </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-15 </p>
+              </td>
+              <td rowspan="2" class="PracticeTableGray">
+                <p> <textarea class="textarea" maxlength="3000" id="Practice3_Q15"></textarea> </p>
+              </td>
+              <td class="PracticeTableGray" style="border-right: 0px;"> <button onclick="document.getElementById('Question15Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white"> Solution </button> </td>
+            </tr>
+            <tr>
+              <td class="PracticeTableGray" style="border-right: 0px;">
+                <div class="sampleAnswerBox">
+                  <div style="text-align: center; visibility:hidden; white-space: nowrap;" id="Question15Answer" class="sampleAnswerText">
+                    <p> Constant </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">&nbsp;</td>
+            </tr>
+          </table>
+        </div> <br />
+      </div>
+      <!--END Objective 2 panel div-->
+      <!--Objective 3 Button--> <button class="accordion">Objective 3 &ndash; Add and subtract polynomials.</button>
+      <!--Objective 3 panel div -->
+      <div class="panel">
+        <p>Polynomials are closed under addition and subtraction. This means that when you add or subtract a polynomial by another polynomial, the result is always a polynomial.</p>
+        <p>Follow these steps to add polynomial expressions:</p>
+        <table style="margin-left: auto; margin-right: auto; width: 60%;">
+          <tbody>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen">Step 1</p>
+              </td>
+              <td class="contentInstructionalSteps1Text" width="400px"> Remove parentheses if necessary. </p>
+              </td>
+            </tr>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen">Step 2</p>
+              </td>
+              <td class="contentInstructionalSteps1Text" width="400px"> Group like terms. </p>
+              </td>
+            </tr>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen">Step 3</p>
+              </td>
+              <td class="contentInstructionalSteps1Text" width="400px"> Combine like terms. </p>
+              </td>
+            </tr>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen" style="margin-top: 15px;">Step 4</p>
+              </td>
+              <td class="contentInstructionalSteps1TextLastRow" width="400px"> State the answer in standard form with terms in descending order by degree. </p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Follow these steps to subtract polynomial expressions:</p>
+        <table style="margin-left: auto; margin-right: auto; width: 60%;">
+          <tbody>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen">Step 1</p>
+              </td>
+              <td class="contentInstructionalSteps1Text" width="400px"> Distribute the subtraction sign to each term of the polynomial being subtracted. </td>
+            </tr>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen">Step 2</p>
+              </td>
+              <td class="contentInstructionalSteps1Text" width="400px"> Remove parentheses. </p>
+              </td>
+            </tr>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen">Step 3</p>
+              </td>
+              <td class="contentInstructionalSteps1Text" width="400px"> Group like terms. </p>
+              </td>
+            </tr>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen">Step 4</p>
+              </td>
+              <td class="contentInstructionalSteps1Text" width="400px"> Combine like terms. </p>
+              </td>
+            </tr>
+            <tr>
+              <td width="120" style="vertical-align: top;">
+                <p class="instructionStepBoxGreen" style="margin-top: 15px;">Step 5</p>
+              </td>
+              <td class="contentInstructionalSteps1TextLastRow" width="400px"> State the answer in standard form with terms in descending order by degree. </p>
+              </td>
+            </tr>
+          </tbody>
+        </table> <br />
+        <div id="practiceTitle">Practice 4</div>
+        <div id="practiceProblem">
+          <p>Simplify the expression.</p>
+          <blockquote>
+            <p> (<img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-2<em>x</em><sup>2</sup> &minus; 10<em>x</em> + 4) + (14<em>x</em> &minus; 5<em>x</em><sup>2</sup>) </p>
+          </blockquote>
+          <p><textarea style="height: 10em" maxlength="3000" id="practice_4_text1" class="textarea"></textarea></p>
+          <p><button onclick="document.getElementById('Question17Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+          <div class="sampleAnswerBox">
+            <div style="visibility:hidden;" id="Question17Answer" class="sampleAnswerText">
+              <blockquote>
+                <p> <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-2<em>x</em><sup>2</sup> &minus; 10<em>x</em> + 4 + 14<em>x</em> &minus; 5<em>x</em><sup>2</sup> </p>
+                <p> = <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-2<em>x</em><sup>2</sup> &minus; 5<em>x</em><sup>2</sup> &minus; 10<em>x</em> + 14<em>x</em> + 4 = </p>
+                <p> = <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-7<em>x</em><sup>2</sup> + 4<em>x</em> + 4 </p>
+              </blockquote>
+              <p> Notice that the answer is given in standard form, with the exponents on the variables descending in value from left to right. </p>
+            </div>
+          </div>
+        </div> <br />
+        <div id="practiceTitle">Practice 5</div>
+        <div id="practiceProblem">
+          <p>Simplify the expression.</p>
+          <blockquote>
+            <p> (4 &minus; 6<em>d </em><sup>2</sup> + 3<em>d </em>) &minus; (9<em>d </em><sup>2 </sup>+ 7<em>d</em> &minus; 2) </p>
+          </blockquote>
+          <p><textarea style="height: 10em" maxlength="3000" id="practice_5_text1" class="textarea"></textarea></p>
+          <p><button onclick="document.getElementById('Question18Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+          <div class="sampleAnswerBox">
+            <div style="visibility:hidden;" id="Question18Answer" class="sampleAnswerText">
+              <blockquote>
+                <p> (4 &minus; 6<em>d </em><sup>2</sup> + 3<em>d</em>) &minus; (9<em>d </em><sup>2 </sup>+ 7<em>d</em> &minus; 2) </p>
+                <p> = (4 &minus; 6<em>d </em><sup>2</sup> + 3<em>d</em>) &minus; 9<em>d </em><sup>2 </sup>&minus; 7<em>d</em> + 2 </p>
+                <p> = 4 &minus; 6<em>d </em><sup>2</sup> + 3<em>d</em> &minus; 9<em>d </em><sup>2 </sup> &minus; 7<em>d</em> + 2 </p>
+                <p> =<img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-6<em>d </em><sup>2</sup> &minus; 9<em>d </em><sup>2 </sup>+ 3<em>d</em> &minus; 7<em>d</em> + 2 + 4 </p>
+                <p> =<img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-15<em>d </em><sup>2 </sup>&minus; 4<em>d</em> + 6 </p>
+              </blockquote>
+            </div>
+          </div>
+        </div> <br />
+        <div id="practiceTitle">Practice 6</div>
+        <div id="practiceProblem">
+          <p>Simplify the expression.</p>
+          <blockquote>
+            <p> (9<em>p</em><sup>2</sup> + 3 &minus; 11<em>p</em>) &minus; (7<em>p</em> &minus; 3<em>p</em><sup>2</sup> + 4) + (3<em>p</em> + 2) </p>
+          </blockquote>
+          <p><textarea style="height: 10em" maxlength="3000" id="practice_6_text1" class="textarea"></textarea></p>
+          <p><button onclick="document.getElementById('Question19Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+          <div class="sampleAnswerBox">
+            <div style="visibility:hidden;" id="Question19Answer" class="sampleAnswerText">
+              <blockquote>
+                <p> (9<em>p</em><sup>2</sup> + 3 &minus; 11<em>p</em>) &minus; (7<em>p</em> &minus; 3<em>p</em><sup>2</sup> + 4) + (3<em>p</em> + 2) </p>
+                <p> = (9<em>p</em><sup>2</sup> + 3 &minus; 11<em>p</em>) &minus; 7<em>p</em> + 3<em>p</em><sup>2</sup> &minus; 4 + (3<em>p</em> + 2) </p>
+                <p> = 9<em>p</em><sup>2</sup> + 3 &minus; 11<em>p</em> &minus; 7<em>p</em> + 3<em>p</em><sup>2</sup> &minus; 4 + 3<em>p</em> + 2 </p>
+                <p> = 9<em>p</em><sup>2</sup> + 3<em>p</em><sup>2</sup> &minus; 11<em>p</em> &minus; 7<em>p</em> + 3<em>p</em> &minus; 4 + 3 + 2 </p>
+                <p> = 12<em>p</em><sup>2</sup> &minus; 15<em>p</em> + 1 </p>
+              </blockquote>
+            </div>
+          </div>
+        </div> <br />
+      </div>
+      <!--END Objective 3 panel div-->
+      <!--Objective 4 Button--> <button class="accordion">Objective 4 &ndash; Solve a mathematical or real-world application by adding and subtracting polynomials.</button>
+      <!--Objective 4 panel div -->
+      <div class="panel">
+        <p>When solving application problems involving polynomial addition and subtraction, you will need to interpret the problem and decide if you need to add or subtract the polynomials to get your answer. Some problems may require you to evaluate the polynomial for a given value.</p>
+        <div id="practiceTitle">Practice 7</div>
+        <div id="practiceProblem">
+          <p>Write an expression that models perimeter of the triangle.</p>
+          <p style="text-align: center;"><img src="TB.Alg1CRC.7.26/triangle.png" width="372" height="276" alt="Triangle with side lengths 3 x squared, 4 x plus 12, and 2 x squared plus x minus 8" /></p>
+          <p><textarea style="height: 10em" maxlength="3000" id="practice_7_text1" class="textarea"></textarea></p>
+          <p><button onclick="document.getElementById('Question20Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+          <div class="sampleAnswerBox">
+            <div style="visibility:hidden;" id="Question20Answer" class="sampleAnswerText">
+              <p>The perimeter is the sum of the sides of a polygon. Add the three polynomials together.</p>
+              <blockquote>
+                <p> (3<em>x</em><sup>2</sup>) + (4<em>x</em> + 12) + (2<em>x</em><sup>2</sup> + <em>x</em> &minus; 8) </p>
+                <p> = 3<em>x</em><sup>2</sup> + 2<em>x</em><sup>2</sup> + 4<em>x</em> + <em>x</em> + 12 &minus; 8 </p>
+                <p> = 5<em>x</em><sup>2</sup> + 5<em>x</em> + 4 </p>
+                </p>
+              </blockquote>
+            </div>
+          </div>
+        </div> <br /> <br />
+        <div id="practiceTitle">Practice 8</div>
+        <div id="practiceProblem">
+          <p>The number of adult books at a local library is modeled by the expression <br />3<em>b</em><sup>2</sup> &minus; 7<em>b</em> + 200, and the number of young adult books is modeled by the expression <em>b</em><sup>2</sup> &minus; 320. Write an expression that shows how many more adult books than young adult books are in the library.</p>
+          <p><textarea style="height: 10em" maxlength="3000" id="practice_8_text1" class="textarea"></textarea></p>
+          <p><button onclick="document.getElementById('Question21Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+          <div class="sampleAnswerBox">
+            <div style="visibility:hidden;" id="Question21Answer" class="sampleAnswerText">
+              <p>Subtract the expression representing young adult books from the expression representing adult books. </p>
+              <blockquote>
+                <p>(3<em>b</em><sup>2</sup> &minus; 7<em>b</em> + 200) &minus; (<em>b</em><sup>2</sup> &minus; 320)</p>
+                <p> = 3<em>b</em><sup>2</sup> &minus; 7<em>b</em> + 200 &minus; <em>b</em><sup>2</sup> + 320</p>
+                <p> = 3<em>b</em><sup>2</sup> &minus; <em>b</em><sup>2</sup> &minus; 7<em>b</em> + 200 + 320</p>
+                <p> = 2<em>b</em><sup>2</sup> &minus; 7<em>b</em> + 520</p>
+              </blockquote>
+            </div>
+          </div>
+        </div> <br />
+        <div id="practiceTitle">Practice 9</div>
+        <div id="practiceProblem">
+          <p>The number of spectators at a home hockey game is modeled by the polynomial <img width="3" height="3" src="/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-0.35<em>s</em><sup>2</sup> &minus; 0.17<em>s</em> + 22, where <em>s</em> is the number of spectators in thousands. The number of spectators at away games is modeled by the polynomial 0.05<em>s<sup>2</sup></em> + 15, where <em>s</em> is the number of spectators in thousands. How many more fans go to a home game versus an away game?</p>
+          <p><textarea style="height: 10em" maxlength="3000" id="practice_9_text1" class="textarea"></textarea></p>
+          <p><button onclick="document.getElementById('Question23Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px;">Solution</button></p>
+          <div class="sampleAnswerBox">
+            <div style="visibility:hidden;" id="Question23Answer" class="sampleAnswerText">
+              <blockquote>
+                <p>(0.35<em>s</em><sup>2</sup> &minus; 0.17<em>s</em> + 22) &minus; (0.05<em>s<sup>2</sup></em> + 15) </p>
+                <p> = 0.35<em>s</em><sup>2</sup> &minus; 0.17<em>s</em> + 22 &minus; 0.05<em>s<sup>2</sup></em> &minus; 15 </p>
+                <p> = 0.35<em>s</em><sup>2</sup> &minus; 0.05<em>s<sup>2</sup></em> &minus; 0.17<em>s</em> + 22 &minus; 15 </p>
+                <p> = 0.30<em>s</em><sup>2</sup> &minus; 0.17<em>s</em> + 7</p>
+              </blockquote>
+            </div>
+          </div>
+        </div> <br />
+      </div>
+      <!--END Objective 4 panel div-->
+    </article>
+    <!--end of content div-->
+    <div id="copyright">
+      <p>&copy; 2021 EdisonLearning, Inc. All Rights Reserved. </p>
+    </div>
+  </div>
+  <!--end of wrapper div-->
+  <script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+</body>
+
+</html>

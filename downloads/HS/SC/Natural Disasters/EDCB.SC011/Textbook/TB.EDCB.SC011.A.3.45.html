@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <!-- Insert Lesson Title for html window -->
+    <title>Impacts</title>
+    <!-- Accessible Stylesheet -->
+    <link href="/HS/CSS/Textbooks/Textbook-accessible.css" rel="stylesheet" />
+    <!-- Polyfill & MathJax -->
+    
+    <script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <!-- Insert all page elements inside the wrapper div! -->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Impacts</h1>
+        </header>
+        <!-- Table of Contents Navigation -->
+        <nav aria-label="Table of Contents">
+            <button aria-controls="toc-list" aria-expanded="false" class="toc-toggle" id="toc-toggle">Jump To...</button>
+            <ul aria-hidden="true" class="toc-list" id="toc-list">
+                <li><a href="#title">Impacts</a></li>
+                <li>
+                    <a href="#heading1">Introduction</a>
+                    <ul>
+                        <li><a href="#heading2">Calculating NEO orbits</a></li>
+                        <li><a href="#heading3">The Torino Scale of impact probability.</a></li>
+                    </ul>
+                </li>
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#conceptreinforcement">Concept Reinforcement</a></li>
+            </ul>
+        </nav>
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Insert the lesson content inside the article element! -->
+            <article>
+                <!-- ================================================================================ -->
+                <h2 id="heading1">Introduction</h2>
+                <p>Scientists use the laws of planetary motion and gravity to calculate the paths of Near Earth Objects (NEOs). Astronomers must consider the effects of the Sun's gravity, the effects of the gravity of each of the planets, especially Jupiter, the effect of the gravity of the Moon, and the gravity of the three largest asteroids in the Asteroid Belt in addition to the gravity of the Earth itself on a NEO to calculate its most probable orbit. Astronomers and astrophysicists use a complex computer algorithm to calculate the path of the NEO.</p>
+                <figure class="center">
+                    <img class="lesson-img" width="468" src="TB.EDCB.SC011.A.3.45/image1.png" alt="diagram showing the asteroid belts in our solar system" />
+                    <figcaption>Asteroid Belt</figcaption>
+                </figure>
+                <h2 id="heading2">Calculating NEO orbits</h2>
+                <p>Recall that astronomers use CCD cameras to create images of the sky, which are then compared to locate moving objects. If an object is discovered, astronomers and astrophysicists calculate the likely orbit of the object for each image. They then compare the calculated position with the observed position in the next image. The difference between the observed orbit and the calculated orbit is called the residual, (an important mathematical concept beyond the scope of this unit). The calculation for the NEO's orbit is adjusted, and recalculated over several iterations until the sum of squares of the residuals reaches a minimum. This is the "best fit" orbit and is the one used to calculate the potential of the object to intersect the orbit of the Earth. As new observations of the NEO are made, the best fit orbit can be further updated and corrected. Once the orbit has been calculated, a computer algorithm calculates the orbital path of the NEO and the Earth for the next 100 years and hazardously close approaches are listed in the Earth Close Approach tables available on NASA's website. Approximately 20 close approaches occur each month.</p>
+                <figure class="center">
+                    <img class="lesson-img" width="586" src="TB.EDCB.SC011.A.3.45/image2.png" alt="table ranging from 1 to 10 where 1 is No Hazard and 10 is Certain Collision" />
+                    <figcaption>The Torino Scale</figcaption>
+                </figure>
+                <h3 id="heading3">The Torino Scale of impact probability.</h3>
+                <p>NASA uses two scales to communicate the probability of an impact and the potential destruction that will be caused by a collision with an interplanetary object. The Torino scale is designed for public communication. It is color coded and easy to understand. Levels 0 through 4 warrant no concern by the public. Nearly every NEO assigned to one of these categories either poses no risk at all, or is likely to be reassigned to the zero risk category as additional observations are made. Level 5 through 7 require contingency planning by national or international governmental organizations. The risk of an impact large enough to cause significant damage over a fairly large area over a 10 to 100 year period is high. Levels 8 through 10 indicate an impact is certain to occur causing local, regional, or global disaster.</p>
+                <p>The Palermo scale, on the other hand, is designed for use by NEO specialists. The Palermo scale is a logarithmic scale, so each unit represents a ten-fold increase in risk, not a single unit increase. The Palermo scale compares the likelihood a PHA will impact the Earth with the likelihood any object of similar size will impact the Earth. If there is no difference between the two probabilities, then the probability of the PHA striking the Earth in a given year is no greater than a random chance. The scale ranges from -2 to +2. A -2 rating means the object is only 1% more likely to strike the Earth than a random object. A +2 rating means the object is 100 times more likely than a random object to strike the Earth.</p>
+                <!-- ================================================================================ -->
+                <h2 id="summary">Summary</h2>
+                <p>Scientists use the laws of planetary motion and gravity to calculate the paths of NEOs. Astronomers and astrophysicists calculate the likely orbit of the object, and then compare the calculated position with the observed position in the next image. The resulting "best fit" orbit is used to calculate the potential of the object to intersect the orbit of the Earth. A computer algorithm calculates the orbital path of the NEO and the Earth for the next 100 years and hazardously close approaches are identified. NASA uses two scales to communicate the probability of an impact and the potential destruction that will be caused by a collision with an interplanetary object. The Torino scale is designed for public communication. It is color coded and easy to understand. The Palermo scale, on the other hand, is designed for use by NEO specialists.</p>
+                <!-- ================================================================================ -->
+                <h2 id="conceptreinforcement">Concept Reinforcement</h2>
+                <form aria-label="Concept Reinforcement Questions" id="concept-reinforcement-form">
+                    <ol type="1">
+                        <li>
+                            <p id="question_text_01">How is a best fit orbit calculated?</p>
+                            <textarea aria-labelledby="question_text_01" class="answer-field" id="student_answer01" maxlength="3000"></textarea>
+                        </li>
+                        <li>
+                            <p id="question_text_02">What is the Torino scale and why is it used?</p>
+                            <textarea aria-labelledby="question_text_02" class="answer-field" id="student_answer02" maxlength="3000"></textarea>
+                        </li>
+                        <li>
+                            <p id="question_text_03">What is the Palermo scale and for whom is it intended?</p>
+                            <textarea aria-labelledby="question_text_03" class="answer-field" id="student_answer03" maxlength="3000"></textarea>
+                        </li>
+                    </ol>
+                </form>
+            </article>
+        </main>
+        <footer id="copyright"></footer>
+    </div>
+    <!-- end #wrapper -->
+    <!-- Scripts -->
+    <script src="/HS/JS/Textbooks/Textbook-accessible.js"></script>
+</body>
+</html>

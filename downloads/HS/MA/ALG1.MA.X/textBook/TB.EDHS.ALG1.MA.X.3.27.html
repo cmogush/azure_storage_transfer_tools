@@ -1,0 +1,431 @@
+
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Graphing Linear Equations Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>
+        try {
+            Typekit.load({
+                async: true
+            });
+        } catch (e) {}
+    </script>
+	<!-- /HS/textBook/ -->
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="mainOuter">
+        <div class="mainInner">
+            <div class="titleDiv">
+                <table class="titleAndIcon">
+                    <tr>
+                        <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                        <td class="lessonTitleText">Graphing Linear Equations Practice</td>
+                    </tr>
+                </table>
+                <p id="lessonIntro">
+                   The following review activities provide additional practice for the lesson objective. Choose the objective you need to practice, or work through all of the activities for a complete review.
+                </p>
+            </div>
+            <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed">
+                <span class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 1
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Graph linear equations using tables of values.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span>
+            </button>
+            <div class="objectivePanelDiv" id="panel1">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+
+        <p>A table of values is a table of <i>x</i>- and <i>y</i>-coordinates that represent some of the points on a line. To graph a linear equation using a table of values, choose at least three <i>x</i>-values and list them in the table's left column. Then, substitute an <i>x</i>-value into the linear equation and solve for <i>y</i>. Repeat with the remaining <i>x</i>-values and list the corresponding <i>y</i>-values in the table's right column. Plot the points from the table on a coordinate plane and draw a straight line through the points.</p>
+<p>Graph the linear equation <span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mrow>
+     <mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>0.25</mn><mi>x</mi><mo>+</mo><mn>3</mn></mrow>
+   </math></span>
+    using a table of values. First, complete the following table. Then, use the table to graph the equation. You may practice graphing by hand on paper or with your choice of tool. When you are done graphing, reveal the answer to check your work.</p>
+<center>
+<p>
+<table rules="all" cellspacing="0" cellpadding="12" style="text-align: center; min-width: 200px;">
+<tr>
+<th style="width: 50%;"> <span style="font-family: 'Times New Roman' ; font-size: 20pt;"> <em>x </em> </span> </th>
+<th style="width: 50%;"> <span style="font-family: 'Times New Roman' ; font-size: 20pt;"> <em>y </em> </span> </th>
+</tr>
+<tr>
+<td style="font-size: 12pt;"> -2 </td>
+<td style="font-size: 12pt;">
+<span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text input. </span>
+<input style="height: 1.9em; width: 98%; margin: auto; text-align: center;" maxlength="3000" id="tChartinput1A" />
+</td>
+</tr>
+<tr>
+<td style="font-size: 12pt;"> 0 </td>
+<td style="font-size: 12pt;">
+<span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text input. </span>
+<input style="height: 1.9em; width: 98%; margin: auto; text-align: center;" maxlength="3000" id="tChartinput1B" />
+</td>
+</tr>
+<tr>
+<td style="font-size: 12pt;"> 2 </td>
+<td style="font-size: 12pt;">
+<span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text input. </span>
+<input style="height: 1.9em; width: 98%; margin: auto; text-align: center;" maxlength="3000" id="tChartinput1C" />
+</td>
+</tr>
+<tr>
+<td style="font-size: 12pt;"> 4 </td>
+<td style="font-size: 12pt;">
+<span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text input. </span>
+<input style="height: 1.9em; width: 98%; margin: auto; text-align: center;" maxlength="3000" id="tChartinput1D" />
+</td>
+</tr>
+<tr>
+    <td style="font-size: 12pt;"> 6 </td>
+    <td style="font-size: 12pt;">
+    <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text input. </span>
+    <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;" maxlength="3000" id="tChartinput1E" />
+    </td>
+    </tr>
+</table>
+</p>
+</center>
+<p style="text-align: center;"> <button onclick="document.getElementById('Question1Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+<div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+<div style="visibility: hidden" id="Question1Answer">
+    <center>
+    <p>
+    <table cellspacing="0" cellpadding="5" style="width: 650px; max-width: 100%; border: 5px solid #4c4c4c; border-radius: 15px; margin-top: 10px; margin-bottom: 20px; padding: 5px;">
+    <tbody>
+    <tr>
+    <th style="width: 55%; padding: 10px 10px 3px 10px; font-size: 18pt; border-bottom: 10px solid #4c4c4c; text-align: left; font-size: 16pt;"> <i>Y</i>-Values </th>
+    <th style="padding: 10px 10px 3px 10px; font-size: 18pt; border-bottom: 10px solid #4c4c4c; text-align: left; font-size: 16pt;"> Completed Table </th>
+    </tr>
+    <tr>
+    <td style="font-size: 12pt; padding: 20px; vertical-align: top;"> <p><span style="font-family: 'Times New Roman'; font-size: 20pt;">
+        <math columalign="left">
+            <mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>0.25</mn><mfenced>
+             <mrow>
+              <mo>&#x2212;</mo><mn>2</mn></mrow>
+            </mfenced><mo>+</mo><mn>3</mn><mo>=</mo><mn>3.5</mn>
+           </math>
+    </span>
+    </p>
+    <p><span style="font-family: 'Times New Roman'; font-size: 20pt;">
+        <math columalign="left">
+            <mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>0.25</mn><mfenced>
+             <mn>0</mn>
+            </mfenced><mo>+</mo><mn>3</mn><mo>=</mo><mn>3</mn>
+           </math>
+    </span>
+    </p>
+    <p><span style="font-family: 'Times New Roman'; font-size: 20pt;">
+        <math columalign="left">
+            <mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>0.25</mn><mfenced>
+             <mn>2</mn>
+            </mfenced><mo>+</mo><mn>3</mn><mo>=</mo><mn>2.5</mn>
+           </math>
+
+    </span>
+    </p>
+    <p><span style="font-family: 'Times New Roman'; font-size: 20pt;">
+        <math columalign="left">
+            <mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>0.25</mn><mfenced>
+             <mn>4</mn>
+            </mfenced><mo>+</mo><mn>3</mn><mo>=</mo><mn>4</mn>
+           </math>
+
+    </span>
+    </p>
+    <p><span style="font-family: 'Times New Roman'; font-size: 20pt;">
+        <math columalign="left">
+            <mi>y</mi><mo>=</mo><mo>&#x2212;</mo><mn>0.25</mn><mfenced>
+             <mn>6</mn>
+            </mfenced><mo>+</mo><mn>3</mn><mo>=</mo><mn>1.5</mn>
+           </math>
+
+    </span>
+    </p>
+
+</td>
+    <td style="font-size: 12pt; padding: 20px; vertical-align: top;"> <table rules="all" cellspacing="0" cellpadding="12" style="text-align: center; min-width: 200px;">
+        <tr>
+        <th style="width: 50%;"> <span style="font-family: 'Times New Roman' ; font-size: 20pt;"> <em>x </em> </span> </th>
+        <th style="width: 50%;"> <span style="font-family: 'Times New Roman' ; font-size: 20pt;"> <em>y </em> </span> </th>
+        </tr>
+        <tr>
+        <td style="font-size: 12pt;"> -2 </td>
+        <td style="font-size: 12pt;">
+       3.5
+        </td>
+        </tr>
+        <tr>
+        <td style="font-size: 12pt;"> 0 </td>
+        <td style="font-size: 12pt;">
+        3
+        </td>
+        </tr>
+        <tr>
+        <td style="font-size: 12pt;"> 2 </td>
+        <td style="font-size: 12pt;">
+       2.5
+        </td>
+        </tr>
+        <tr>
+        <td style="font-size: 12pt;"> 4 </td>
+        <td style="font-size: 12pt;">
+        4
+        </td>
+        </tr>
+        <tr>
+            <td style="font-size: 12pt;"> 6 </td>
+            <td style="font-size: 12pt;">
+           1.5
+            </td>
+            </tr>
+        </table> </td>
+    </tr>
+    </tbody>
+    </table>
+    </p>
+</center>
+    <div style="width: auto; font-size:80%; text-align:center;">
+<p><img src="TB.EDHS.ALG1.MA.X.3.27/img1.png" alt="a straight line passing through the point 0 comma 3 with a slope of negative one-fourth"/></p>
+<p>Image created with <a href="https://www.desmos.com/" target="_blank">Desmos</a> </p>
+    </div>
+
+</div>
+</div>
+
+
+
+
+</div>
+</div>
+
+
+<button onclick="togglePanel('panel2', 'toggleButton2')" id="toggleButton2" class="collapsed">
+    <span class="toggle-text">
+        <table class="objectiveButtonBar">
+            <tr>
+                <td class="objectiveNumber">
+                    Objective 2
+                </td>
+                <td rowspan="2" class="symbolToggle">
+                    <span class="toggle-sign expanded">&minus;</span>
+                    <span class="toggle-sign collapsed">&plus;</span>
+                </td>
+            </tr>
+            <tr>
+                <td class="objectiveText">
+                    Graph linear equations using slope-intercept and point-slope forms.
+                </td>
+            </tr>
+        </table> <br>
+    </span>
+</button>
+<div class="objectivePanelDiv" id="panel2">
+    <div class="toggleSquare"></div>
+    <div class="objectivePanelContent">
+
+        <p>Slope-intercept form is the equation of a straight line in the form <span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+            <mrow>
+             <mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow>
+           </math></span>
+            where <i>m</i> is the slope and (0, <i>b</i>) is the <i>y</i>-intercept. To graph an equation in this form, identify the slope and <i>y</i>-intercept. Then, plot the <i>y</i>-intercept on a coordinate plane. From this point, use the slope to move to another point on the line and plot it. Repeat using the slope to plot points until you have enough to determine what the line should look like and draw a straight line through the points.</p>
+
+<p>Point-slope form is the equation of a straight line in the form <span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mrow>
+     <mi>y</mi><mo>&#x2212;</mo><msub>
+      <mi>y</mi>
+      <mn>1</mn>
+     </msub>
+     <mo>=</mo><mi>m</mi><mfenced>
+      <mrow>
+       <mi>x</mi><mo>&#x2212;</mo><msub>
+        <mi>x</mi>
+        <mn>1</mn>
+       </msub>
+       </mrow>
+     </mfenced></mrow>
+   </math></span>
+    where <i>m</i> is the slope and (<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>) is a point on the line. To graph an equation in this form, identify the slope and a point on the line. Plot the point on a coordinate plane and from this point, use the slope to move to another point on the line and plot it. Repeat using the slope to plot points until you have enough to determine what the line should look like and draw a straight line through the points.</p>
+<p>Graph the linear equation <span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mrow>
+     <mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>&#x2212;</mo><mn>2</mn></mrow>
+   </math></span>
+    using its slope and <i>y</i>-intercept. First, identify the slope and <i>y</i>-intercept. Then, use them to graph the equation. You may practice graphing by hand on paper or with your choice of tool. When you are done graphing, reveal the answer to check your work.</p>
+
+<p><textarea maxlength="3000" id="studentAnswer1" class="textarea"></textarea></p>
+<p style="text-align: center;"> <button onclick="document.getElementById('Question2Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+<div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+<div style="visibility: hidden" id="Question2Answer">
+<p> The slope is 5 and the <i>y</i>-intercept is (0, -2). </p>
+    <div style="width: auto; font-size:80%; text-align:center;">
+        <p><img src="TB.EDHS.ALG1.MA.X.3.27/img2.png" alt="a straight line passing through the point 0 comma negative 2 with a slope of 5"/></p>
+        <p>Image created with <a href="https://www.desmos.com/" target="_blank">Desmos</a> </p>
+            </div>
+
+
+</div>
+</div>
+<p>Graph the linear equation <span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mrow>
+     <mi>y</mi><mo>&#x2212;</mo><mn>3</mn><mo>=</mo><mo>&#x2212;</mo><mn>0.5</mn><mfenced>
+      <mrow>
+       <mi>x</mi><mo>+</mo><mn>1</mn></mrow>
+     </mfenced></mrow>
+   </math></span>
+    using its slope and a point on the line. First, identify the slope and a point on the line. Then, use them to graph the equation. You may practice graphing by hand on paper or with your choice of tool. When you are done graphing, reveal the answer to check your work.</p>
+
+    <p><textarea maxlength="3000" id="studentAnswer3" class="textarea"></textarea></p>
+    <p style="text-align: center;"> <button onclick="document.getElementById('Question3Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+    <div style="visibility: hidden" id="Question3Answer">
+<p>The slope is -0.5 and (-1, 3) is a point on the line.</p>
+<div style="width: auto; font-size:80%; text-align:center;">
+    <p><img src="TB.EDHS.ALG1.MA.X.3.27/img3.png" alt="a straight line passing through the point negative 1 comma 3 with a slope of negative one-half"/></p>
+    <p>Image created with <a href="https://www.desmos.com/" target="_blank">Desmos</a> </p>
+        </div>
+
+
+    </div></div>
+
+</div></div>
+
+<button onclick="togglePanel('panel3', 'toggleButton3')" id="toggleButton3" class="collapsed">
+    <span class="toggle-text">
+        <table class="objectiveButtonBar">
+            <tr>
+                <td class="objectiveNumber">
+                    Objective 3
+                </td>
+                <td rowspan="2" class="symbolToggle">
+                    <span class="toggle-sign expanded">&minus;</span>
+                    <span class="toggle-sign collapsed">&plus;</span>
+                </td>
+            </tr>
+            <tr>
+                <td class="objectiveText">
+                    Graph linear equations using intercepts.
+                </td>
+            </tr>
+        </table> <br>
+    </span>
+</button>
+<div class="objectivePanelDiv" id="panel3">
+    <div class="toggleSquare"></div>
+    <div class="objectivePanelContent">
+
+<p>Intercepts are the points where the line crosses the <i>x</i>- and <i>y</i>-axes. Standard form is the equation of a straight line in the form <span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mrow>
+     <mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi><mi>y</mi><mo>=</mo><mi>C</mi></mrow>
+   </math></span>
+    where <i>A</i>, <i>B</i>, and <i>C</i> are constants. When an equation is in this form, intercepts can be used to graph it. To determine the <i>x</i>-intercept, substitute zero for <i>y</i> in the equation and solve for <i>x</i>. To determine the <i>y</i>-intercept, substitute zero for <i>x</i> in the equation and solve for <i>y</i>. Plot both intercepts on a coordinate plane and draw a straight line through them.</p>
+
+<p>Graph the linear equation <span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mrow>
+     <mo>&#x2013;</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>y</mi><mo>=</mo><mn>20</mn></mrow>
+   </math></span>
+    using its intercepts. First, determine the <i>x</i>- and <i>y</i>-intercepts. Then, use them to graph the equation. You may practice graphing by hand on paper or with your choice of tool. When you are done graphing, reveal the answer to check your work.</p>
+
+    <p><textarea maxlength="3000" id="studentAnswer4" class="textarea"></textarea></p>
+    <p style="text-align: center;"> <button onclick="document.getElementById('Question4Answer').style.visibility='visible' ; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+    <div style="visibility: hidden" id="Question4Answer">
+
+<p><span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mtable>
+     <mtr>
+      <mtd>
+       <mo>&#x2013;</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mfenced>
+        <mn>0</mn>
+       </mfenced><mo>=</mo><mn>20</mn>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mo>&#x2212;</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>0</mn><mo>=</mo><mn>20</mn>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mo>&#x2212;</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>20</mn>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mi>x</mi><mo>=</mo><mo>&#x2212;</mo><mn>10</mn>
+      </mtd>
+     </mtr>
+    </mtable>
+
+   </math></span>
+</p>
+<p>The <i>x</i>-intercept is (-10, 0).</p>
+<p><span style="font-family: 'Times New Roman'; font-size: 20pt;"><math>
+    <mtable>
+     <mtr>
+      <mtd>
+       <mo>&#x2013;</mo><mn>2</mn><mfenced>
+        <mn>0</mn>
+       </mfenced><mo>+</mo><mn>5</mn><mi>y</mi><mo>=</mo><mn>20</mn>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mn>0</mn><mo>+</mo><mn>5</mn><mi>y</mi><mo>=</mo><mn>20</mn>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mn>5</mn><mi>y</mi><mo>=</mo><mn>20</mn>
+      </mtd>
+     </mtr>
+     <mtr>
+      <mtd>
+       <mi>y</mi><mo>=</mo><mn>4</mn>
+      </mtd>
+     </mtr>
+    </mtable>
+
+   </math></span>
+</p>
+<p>The <i>y</i>-intercept is (0, 4).</p>
+
+<div style="width: 600px; font-size:80%; text-align:center;">
+    <p><img src="TB.EDHS.ALG1.MA.X.3.27/img4.png" alt="a straight line passing through the points negative 10 comma 0 and 0 comma 4"/></p>
+    <p>Image created with <a href="https://www.desmos.com/" target="_blank">Desmos</a> </p>
+        </div>
+    </div></div>
+
+    </div></div>
+
+
+    <footer id="copyright2024"></footer>
+<!--  /HS/textBook/-->
+<!-- -->
+    <script src="/HS/textBook/script.js"></script>
+    <link href="/HS/textBook/style.css" rel="stylesheet" />
+
+</body>
+
+</html>

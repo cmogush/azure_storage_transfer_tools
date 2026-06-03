@@ -1,0 +1,548 @@
+ <!doctype html>
+ <html lang="en">
+ 
+ 
+
+ <head>
+     <meta charset="utf-8">
+     <title>Comparing and Ordering Real Numbers Practice</title>
+     <script src="https://use.typekit.net/eaw4uex.js"></script>
+     <script>
+         try {
+             Typekit.load({
+                 async: true
+             });
+         } catch (e) {}
+     </script>
+     <link href="/HS/textBook/style.css" rel="stylesheet" />
+ </head>
+
+ <body>
+     <div class="mainOuter">
+         <div class="mainInner">
+             <div class="titleDiv">
+                 <table class="titleAndIcon">
+                     <tr>
+                         <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                         <td class="lessonTitleText"> Comparing and Ordering Real Numbers Practice
+                         </td>
+                     </tr>
+                 </table>
+                 <p id="lessonIntro"> The following review activities provide additional practice for each objective. Choose the objective you need to practice, or work through all of the activities for a complete review. </p>
+             </div> <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed"> <span class="toggle-text">
+                     <table class="objectiveButtonBar">
+                         <tr>
+                             <td class="objectiveNumber"> Objective 1 </td>
+                             <td rowspan="2" class="symbolToggle"> <span class="toggle-sign expanded">&minus;</span> <span class="toggle-sign collapsed">&plus;</span> </td>
+                         </tr>
+                         <tr>
+                             <td class="objectiveText"> Compare and order a list of real numbers in different forms </td>
+                         </tr>
+                     </table> <br>
+                 </span> </button>
+             <div class="objectivePanelDiv" id="panel1">
+                 <div class="toggleSquare"></div>
+                 <div class="objectivePanelContent">
+                     <p>Since real numbers can appear in many forms, they can be compared by first converting them to the same form using a calculator. Then their values can be compared by using a number line or writing an inequality statement. The number line or inequality statement can be used to order the numbers in a specific way, like least to greatest.</p>
+                     <p>Compare and order the following list of real numbers from least to greatest.</p> <math class="mathtypeEquations" style="margin-left: 30px;">
+                         <mrow>
+                             <msqrt>
+                                 <mrow>
+                                     <mn>22</mn>
+                                 </mrow>
+                             </msqrt>
+                             <mtext>,&#x00A0;</mtext>
+                             <mfrac>
+                                 <mrow>
+                                     <mn>33</mn>
+                                 </mrow>
+                                 <mn>9</mn>
+                             </mfrac>
+                             <mtext>,&#x00A0;2,&#x00A0;</mtext>
+                             <msqrt>
+                                 <mn>9</mn>
+                             </msqrt>
+                         </mrow>
+                     </math>
+                     <p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer01" class="textarea"></textarea></p>
+                     <p style="text-align: center;"> <button onclick="document.getElementById('Question01Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                     <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                         <div style="visibility: hidden" id="Question01Answer">
+                             <p>First, convert each value to its decimal equivalent or to a whole number where appropriate. You may want to use a calculator for this step.</p>
+                             <p style="margin-left: 30px;">4.7, 3.7, 2, 3</p>
+                             <p>Next, use a number line and/or an inequality statement to compare the numbers. Make sure to use the numbers' original forms when placing them on a number line or writing an inequality.</p> <img src="tb.edhs.alg1.ma.x.1.2/01.png" style="height: 120px; width: auto; background-color: #fff; padding: 4px; margin-left: 30px;" alt="number line with 2 square root of 9 start frac 33 over 9 end frac square root of 22 plotted from left to right" />
+                             <p> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mrow>
+                                         <mtext>2&#x003C;</mtext>
+                                         <msqrt>
+                                             <mn>9</mn>
+                                         </msqrt>
+                                         <mtext>&#x003C;</mtext>
+                                         <mfrac>
+                                             <mrow>
+                                                 <mn>33</mn>
+                                             </mrow>
+                                             <mn>9</mn>
+                                         </mfrac>
+                                         <mo>&#x003C;</mo>
+                                         <msqrt>
+                                             <mrow>
+                                                 <mn>22</mn>
+                                             </mrow>
+                                         </msqrt>
+                                     </mrow>
+                                 </math> </p>
+                             <p>Finally, use your inequality statement to order the numbers from least to greatest.</p>
+                             <p> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mrow>
+                                         <mtext>20,&#x00A0;</mtext>
+                                         <msqrt>
+                                             <mn>9</mn>
+                                         </msqrt>
+                                         <mtext>,&#x00A0;</mtext>
+                                         <mfrac>
+                                             <mrow>
+                                                 <mn>33</mn>
+                                             </mrow>
+                                             <mn>9</mn>
+                                         </mfrac>
+                                         <mo>,</mo>
+                                         <mtext>&#x00A0;</mtext>
+                                         <msqrt>
+                                             <mrow>
+                                                 <mn>22</mn>
+                                             </mrow>
+                                         </msqrt>
+                                     </mrow>
+                                 </math> </p>
+                         </div>
+                     </div>
+                 </div>
+             </div> <button onclick="togglePanel('panel2', 'toggleButton2')" id="toggleButton2" class="collapsed"> <span class="toggle-text">
+                     <table class="objectiveButtonBar">
+                         <tr>
+                             <td class="objectiveNumber"> Objective 2 </td>
+                             <td rowspan="2" class="symbolToggle"> <span class="toggle-sign expanded">&minus;</span> <span class="toggle-sign collapsed">&plus;</span> </td>
+                         </tr>
+                         <tr>
+                             <td class="objectiveText"> Decide whether a statement of comparison involving expressions and any real numbers is true. </td>
+                         </tr>
+                     </table> <br>
+                 </span> </button>
+             <div class="objectivePanelDiv" id="panel2">
+                 <div class="toggleSquare"></div>
+                 <div class="objectivePanelContent">
+                     <p>Comparisons between expressions can be made when given a real number or range of real numbers that represent the variable in the expressions. If you are given a single real number value, substitute it into each expression being compared and use the result to decide whether the statement of comparison involving the expressions is true. If you are given a range of real number values, you will need to select any real number within the range to substitute into the expressions.</p>
+                     <p>First, practice deciding whether a statement of comparison involving expressions and a single real number is true.</p>
+                     <p>
+                         <table border="0" cellspacing="0" style="width: 650px; max-width: 100%; margin: auto;">
+                             <tbody>
+                                 <tr>
+                                     <th colspan="2" style="padding: 5px 20px; background-color: #00abeb; vertical-align: middle; border-radius: 5px 5px 0px 0px; text-align: left; font-size:16pt; color: #ffffff; text-shadow: 1px 1px 1px #333;" scope="col"> Statement of Comparison &mdash; Single Value </th>
+                                 </tr>
+                                 <tr>
+                                     <td colspan="2" style="width: 80%; padding: 10px; background-color: #f7f7f7; font-size: 12pt;">
+                                         <p>Four expressions are given.</p> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                             <mrow>
+                                                 <mfrac>
+                                                     <mi>x</mi>
+                                                     <mn>3</mn>
+                                                 </mfrac>
+                                             </mrow>
+                                         </math> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                             <msqrt>
+                                                 <mi>x</mi>
+                                             </msqrt>
+                                         </math> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                             <msup>
+                                                 <mi>x</mi>
+                                                 <mn>2</mn>
+                                             </msup>
+                                         </math> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                             <mfrac>
+                                                 <mn>1</mn>
+                                                 <mi>x</mi>
+                                             </mfrac>
+                                         </math>
+                                         <p>Which inequality comparing two of the expressions is true when <i>x</i> &equals; 5?</p>
+                                     </td>
+                                 </tr>
+                                 <tr>
+                                     <td style="width: 80%; padding: 10px; background-color: #f7f7f7; font-size: 12pt;">
+                                         <table border="0" cellspacing="0" cellpadding="5">
+                                             <tr>
+                                                 <td style="vertical-align: top; padding: 10px 0px; font-size: 12pt; vertical-align: middle;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Choice. A. </span> <input type="checkbox" style="height: 20px; width: 20px;" id="02A" /> </td>
+                                                 <td style="vertical-align: top; padding: 10px 5px; font-size: 12pt; vertical-align: top;">
+                                                     <ol type="A" style="margin: 0; padding: 5px 20px;">
+                                                         <li> <math class="mathtypeEquations">
+                                                                 <mn>2</mn>
+                                                                 <msqrt>
+                                                                     <mi>x</mi>
+                                                                 </msqrt>
+                                                                 <mo>&#x003E;</mo>
+                                                                 <mfrac>
+                                                                     <mi>x</mi>
+                                                                     <mn>3</mn>
+                                                                 </mfrac>
+                                                             </math>
+                                                         </li>
+                                                     </ol>
+                                                 </td>
+                                             </tr>
+                                             <tr>
+                                                 <td style="vertical-align: top; padding: 5px 0px; font-size: 12pt; vertical-align: middle;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Choice. B. </span> <input type="checkbox" style="height: 20px; width: 20px;" id="02B" /> </td>
+                                                 <td style="vertical-align: top; padding: 5px 0px; font-size: 12pt; vertical-align: top;">
+                                                     <ol type="A" start="2" style="margin: 0;padding: 5px 25px;">
+                                                         <li> <math class="mathtypeEquations">
+                                                                 <mrow>
+                                                                     <mfrac>
+                                                                         <mn>1</mn>
+                                                                         <mi>x</mi>
+                                                                     </mfrac>
+                                                                     <mo>&#x003E;</mo>
+                                                                     <msup>
+                                                                         <mi>x</mi>
+                                                                         <mn>2</mn>
+                                                                     </msup>
+                                                                 </mrow>
+                                                             </math> </li>
+                                                     </ol>
+                                                 </td>
+                                             </tr>
+                                             <tr>
+                                                 <td style="vertical-align: top; padding: 10px 0px; font-size: 12pt; vertical-align: middle;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Choice. C. </span> <input type="checkbox" style="height: 20px; width: 20px;" id="02C" /> </td>
+                                                 <td style="vertical-align: top; padding: 10px 0px; font-size: 12pt; vertical-align: top;">
+                                                     <ol type="A" start="3" style="margin: 0;padding: 5px 25px;">
+                                                         <li> <math class="mathtypeEquations">
+                                                                 <mrow>
+                                                                     <msup>
+                                                                         <mi>x</mi>
+                                                                         <mn>2</mn>
+                                                                     </msup>
+                                                                     <mo>&#x003C;</mo>
+                                                                     <mn>2</mn>
+                                                                     <msqrt>
+                                                                         <mi>x</mi>
+                                                                     </msqrt>
+                                                                 </mrow>
+                                                             </math> </li>
+                                                 </td>
+                                             </tr>
+                                         </table>
+                                     </td>
+                                     <td style="background-color: #f7f7f7; padding: 10px 20px; text-align: center; width: 100%; font-size: 12pt;">
+                                         <p> <button onclick="document.getElementById('Question02Answer').style.visibility='visible'; return false;" style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                                         <div style="vertical-align: middle; background-color: #eee; border-radius: 5px; padding: 20px;">
+                                             <div style="visibility: hidden; border-radius: 5px; padding: 10px; text-align: left;" id="Question02Answer">
+                                                 <p style="white-space: nowrap; text-align: center;"> <span style="font-size: 25px;">&#9745; </span> A. </p>
+                                             </div>
+                                         </div>
+                                     </td>
+                                 </tr>
+                             </tbody>
+                         </table>
+                     </p>
+                     <p>Reveal the solution to learn more about this problem.</p>
+                     <p style="text-align: center;"> <button onclick="document.getElementById('Question03Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                     <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                         <div style="visibility: hidden" id="Question03Answer">
+                             <p>Substitute 5 for <i>x</i> in each inequality and determine if the result is a true statement. Use the results to decide if each statement of comparison is true.</p>
+                             <p> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mn>2</mn>
+                                     <msqrt>
+                                         <mn>5</mn>
+                                     </msqrt>
+                                     <mo>&#x003C;</mo>
+                                     <mfrac>
+                                         <mn>5</mn>
+                                         <mn>3</mn>
+                                     </mfrac>
+                                 </math></p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mn>4.5</mn>
+                                     <mo>&#x003C;</mo>
+                                     <mn>1.7</mn>
+                                 </math></p>
+                             <p>This statement is true.</p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mfrac>
+                                         <mn>1</mn>
+                                         <mn>5</mn>
+                                     </mfrac>
+                                     <mo>&#x003E;</mo>
+                                     <msup>
+                                         <mn>5</mn>
+                                         <mn>2</mn>
+                                     </msup>
+                                 </math></p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mn>0.2</mn>
+                                     <mo>&#x003E;</mo>
+                                     <mn>25</mn>
+                                 </math></p>
+                             <p>This statement is false.</p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <msup>
+                                         <mn>5</mn>
+                                         <mn>2</mn>
+                                     </msup>
+                                     <mo>&#x003C;</mo>
+                                     <mn>2</mn>
+                                     <msqrt>
+                                         <mn>5</mn>
+                                     </msqrt>
+                                 </math></p> <math class="mathtypeEquations" style="margin-left: 30px;">
+                                 <mn>25</mn>
+                                 <mo>&#x003C;</mo>
+                                 <mn>4.5</mn>
+                             </math>
+                             <p>This statement is false.</p>
+                             <p> The inequality <math class="mathtypeEquations">
+                                     <mrow>
+                                         <mn>2</mn>
+                                         <msqrt>
+                                             <mi>x</mi>
+                                         </msqrt>
+                                         <mo>&#x003E;</mo>
+                                         <mfrac>
+                                             <mi>x</mi>
+                                             <mn>3</mn>
+                                         </mfrac>
+                                     </mrow>
+                                 </math> is true when <math class="mathtypeEquations">
+                                     <mi>x</mi>
+                                     <mo>&equals;</mo>
+                                     <mn>5</mn>
+                                 </math> </p>
+                         </div>
+                     </div> <!-- end click to reveal -->
+                     <p>Next, practice deciding whether a statement of comparison involving expressions and a range of real numbers is true.</p>
+                     <p>
+                         <table border="0" cellspacing="0" style="width: 650px; max-width: 100%; margin: auto;">
+                             <tbody>
+                                 <tr>
+                                     <th colspan="2" style="padding: 5px 20px; background-color: #00abeb; vertical-align: middle; border-radius: 5px 5px 0px 0px; text-align: left; font-size:16pt; color: #ffffff; text-shadow: 1px 1px 1px #333;" scope="col"> Statement of Comparison – Range of Values </th>
+                                 </tr>
+                                 <tr>
+                                     <td colspan="2" style="width: 80%; padding: 10px; background-color: #f7f7f7; font-size: 12pt;">
+                                         <p>Three expressions are given.</p> <math class="mathtypeEquations" style="margin-left: 20px; margin-right: 20px;">
+                                             <mrow>
+                                                 <mfrac>
+                                                     <mn>4</mn>
+                                                     <mi>x</mi>
+                                                 </mfrac>
+                                             </mrow>
+                                         </math> <math class="mathtypeEquations" style="margin-left: 20px; margin-right: 20px;">
+                                             <mi>x</mi>
+                                         </math> <math class="mathtypeEquations" style="margin-left: 20px;">
+                                             <msup>
+                                                 <mi>x</mi>
+                                                 <mn>2</mn>
+                                             </msup>
+                                         </math>
+                                         <p>Which inequality comparing two of the expressions is true when</p> <math class="mathtypeEquations" style="margin-left: 20px;">
+                                             <mn>-5</mn>
+                                             <mo>&lt;</mo>
+                                             <mi>x</mi>
+                                             <mo>&lt;</mo>
+                                             <mn>-3</mn>
+                                         </math>
+                                     </td>
+                                 </tr>
+                                 <tr>
+                                     <td style="width: 80%; padding: 10px; background-color: #f7f7f7; font-size: 12pt;">
+                                         <table border="0" cellspacing="0" cellpadding="5">
+                                             <tr>
+                                                 <td style="vertical-align: top; padding: 10px 0px; font-size: 12pt; vertical-align: middle;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Choice. A. </span> <input type="checkbox" style="height: 20px; width: 20px;" id="04A" /> </td>
+                                                 <td style="vertical-align: top; padding: 10px 5px; font-size: 12pt;">
+                                                     <ol type="A" style="margin: 0; padding: 5px 20px;">
+                                                         <li> <math class="mathtypeEquations">
+                                                                 <mrow>
+                                                                     <msup>
+                                                                         <mi>x</mi>
+                                                                         <mn>2</mn>
+                                                                     </msup>
+                                                                     <mo>&#x003C;</mo>
+                                                                     <mfrac>
+                                                                         <mn>4</mn>
+                                                                         <mi>x</mi>
+                                                                     </mfrac>
+                                                                 </mrow>
+                                                             </math> </li>
+                                                     </ol>
+                                                 </td>
+                                             </tr>
+                                             <tr>
+                                                 <td style="vertical-align: top; padding: 5px 0px; font-size: 12pt; vertical-align: middle;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Choice. B. </span> <input type="checkbox" style="height: 20px; width: 20px;" id="04B" /> </td>
+                                                 <td style="vertical-align: top; padding: 5px 0px; font-size: 12pt;">
+                                                     <ol type="A" start="2" style="margin: 0;padding: 5px 25px;">
+                                                         <li> <math class="mathtypeEquations">
+                                                                 <mrow>
+                                                                     <mfrac>
+                                                                         <mn>4</mn>
+                                                                         <mi>x</mi>
+                                                                     </mfrac>
+                                                                     <mo>&#x003C;</mo>
+                                                                     <mtext>&#x03C0;</mtext>
+                                                                     <mi>x</mi>
+                                                                 </mrow>
+                                                             </math> </li>
+                                                     </ol>
+                                                 </td>
+                                             </tr>
+                                             <tr>
+                                                 <td style="vertical-align: top; padding: 10px 0px; font-size: 12pt; vertical-align: middle;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Choice. C. </span> <input type="checkbox" style="height: 20px; width: 20px;" id="04C" /> </td>
+                                                 <td style="vertical-align: top; padding: 10px 0px; font-size: 12pt;">
+                                                     <ol type="A" start="3" style="margin: 0;padding: 5px 25px;">
+                                                         <li> <math class="mathtypeEquations">
+                                                                 <mrow>
+                                                                     <msup>
+                                                                         <mi>x</mi>
+                                                                         <mn>2</mn>
+                                                                     </msup>
+                                                                     <mo>&#x003E;</mo>
+                                                                     <mfrac>
+                                                                         <mn>4</mn>
+                                                                         <mi>x</mi>
+                                                                     </mfrac>
+                                                                 </mrow>
+                                                             </math> </li>
+                                                 </td>
+                                             </tr>
+                                         </table>
+                                     </td>
+                                     <td style="background-color: #f7f7f7; padding: 10px 20px; text-align: center; width: 100%; font-size: 12pt;">
+                                         <p> <button onclick="document.getElementById('Question04Answer').style.visibility='visible'; return false;" style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                                         <div style="vertical-align: middle; background-color: #eee; border-radius: 5px; padding: 20px;">
+                                             <div style="visibility: hidden; border-radius: 5px; padding: 10px; text-align: left;" id="Question04Answer">
+                                                 <p style="white-space: nowrap; text-align: center;"> <span style="font-size: 25px;">&#9745; </span> C. </p>
+                                             </div>
+                                         </div>
+                                     </td>
+                                 </tr>
+                             </tbody>
+                         </table>
+                     </p>
+                     <p>Reveal the solution to learn more about this problem.</p>
+                     <p style="text-align: center;"> <button onclick="document.getElementById('Question05Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                     <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                         <div style="visibility: hidden" id="Question05Answer">
+                             <p> First, select a value that is between <img width="3" height="3" src="tb.edhs.alg1.ma.x.1.2/null.png" alt="negative" />-5 and <img width="3" height="3" src="tb.edhs.alg1.ma.x.1.2/null.png" alt="negative" />-3, preferably an integer such as <img width="3" height="3" src="tb.edhs.alg1.ma.x.1.2/null.png" alt="negative" />-4, and substitute it for <i>x</i> in each inequality. Then determine if the result is a true statement and use this information to decide if each statement of comparison is true. </p>
+                             <p>This statement is false.</p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <msup>
+                                         <mfenced>
+                                             <mrow>
+                                                 <mtext>-</mtext>
+                                                 <mn>4</mn>
+                                             </mrow>
+                                         </mfenced>
+                                         <mn>2</mn>
+                                     </msup>
+                                     <mo>&#x003C;</mo>
+                                     <mfrac>
+                                         <mn>4</mn>
+                                         <mrow>
+                                             <mfenced>
+                                                 <mrow>
+                                                     <mtext>-</mtext>
+                                                     <mn>4</mn>
+                                                 </mrow>
+                                             </mfenced>
+                                         </mrow>
+                                     </mfrac>
+                                 </math></p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mn>16</mn>
+                                     <mo>&#x003C;</mo>
+                                     <mo>&#x2212;</mo>
+                                     <mn>1</mn>
+                                 </math></p>
+                             <p>This statement is false.</p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mfrac>
+                                         <mn>4</mn>
+                                         <mrow>
+                                             <mfenced>
+                                                 <mrow>
+                                                     <mtext>-</mtext>
+                                                     <mn>4</mn>
+                                                 </mrow>
+                                             </mfenced>
+                                         </mrow>
+                                     </mfrac>
+                                     <mo>&#x003C;</mo>
+                                     <mtext>&#x03C0;</mtext>
+                                     <mfenced>
+                                         <mrow>
+                                             <mtext>-</mtext>
+                                             <mn>4</mn>
+                                         </mrow>
+                                     </mfenced>
+                                 </math></p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mtext>-1</mtext>
+                                     <mo>&#x003C;</mo>
+                                     <mtext>-1</mtext>
+                                     <mn>2.6</mn>
+                                 </math></p>
+                             <p>This statement is true.</p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <msup>
+                                         <mfenced>
+                                             <mrow>
+                                                 <mtext>-</mtext>
+                                                 <mn>4</mn>
+                                             </mrow>
+                                         </mfenced>
+                                         <mn>2</mn>
+                                     </msup>
+                                     <mo>&#x003E;</mo>
+                                     <mfrac>
+                                         <mn>4</mn>
+                                         <mrow>
+                                             <mfenced>
+                                                 <mrow>
+                                                     <mtext>-</mtext>
+                                                     <mn>4</mn>
+                                                 </mrow>
+                                             </mfenced>
+                                         </mrow>
+                                     </mfrac>
+                                 </math></p>
+                             <p><math class="mathtypeEquations" style="margin-left: 30px;">
+                                     <mn>16</mn>
+                                     <mo>&#x003E;</mo>
+                                     <mtext>-</mtext>
+                                     <mn>1</mn>
+                                 </math></p>
+                             <p>The inequality <math class="mathtypeEquations">
+                                     <mrow>
+                                         <msup>
+                                             <mi>x</mi>
+                                             <mn>2</mn>
+                                         </msup>
+                                         <mo>&#x003E;</mo>
+                                         <mfrac>
+                                             <mn>4</mn>
+                                             <mi>x</mi>
+                                         </mfrac>
+                                     </mrow>
+                                 </math> is true when <math class="mathtypeEquations">
+                                     <mn>-5</mn>
+                                     <mo>&lt;</mo>
+                                     <mi>x</mi>
+                                     <mo>&lt;</mo>
+                                     <mn>-3</mn>
+                                 </math>. </p>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+         <footer id="copyright2024"></footer>
+         <link href="/HS/textBook/style.css" rel="stylesheet" />
+         <script src="/HS/textBook/script.js"></script>
+ </body>
+
+ </html>

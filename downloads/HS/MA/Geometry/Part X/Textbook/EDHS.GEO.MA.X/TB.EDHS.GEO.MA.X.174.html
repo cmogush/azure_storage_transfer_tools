@@ -1,0 +1,521 @@
+ <!doctype html>
+ <html lang="en">
+ 
+ 
+
+ <head>
+     <meta charset="utf-8">
+     <title>Mutually Exclusive Events Practice</title>
+     <script src="https://use.typekit.net/eaw4uex.js"></script>
+     <script>
+         try {
+             Typekit.load({
+                 async: true
+             });
+         } catch (e) {}
+     </script>
+     <link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+ </head>
+
+ <body>
+     <div id="wrapper">
+         <header> <img id="courseImage" height="128" width="128" src="https://mediacdn.harrisdigitallearning.com/MS/CourseSyllabi/imgs/ContentIcons/OpenBook.png" style="padding: 4px; background-color: #ffffff;" />
+             <div id="courseName">
+                 <p id="title" class="boxTitle">Mutually Exclusive Events Practice</p>
+             </div>
+         </header>
+         <article id="content">
+             <p>This lesson consists of the following objectives:</p>
+             <div class="objectivesBoxGreenBorderWhiteFill">
+                 <div class="objectivesTextBlack">
+                     <ol>
+                         <li>
+                             <p> Identify when two events are mutually exclusive or not mutually exclusive.</p>
+                         </li>
+                         <li>
+                             <p> Find probabilities of mutually exclusive and non-mutually exclusive events.</p>
+                         </li>
+                     </ol>
+                 </div>
+             </div>
+             <p>The following review activities provide additional practice for each objective. Select the objective you need to practice, or work through all of the activities for a comprehensive review.</p>
+             <p>Workspace is provided with each exercise to record your work. However, you may want to work through each exercise in your notebook, correcting any steps as necessary based on the solutions shown. This will allow you to reference these items as you study for future assessments.</p>
+             <!--Objective 1 Button-->
+             <button class="accordion">Objective 1 &ndash; Identify when two events are mutually exclusive or not mutually exclusive.</button>
+             <!--Object 1 Panel div-->
+             <div class="panel">
+                 <p>Mutually exclusive events are two events that cannot happen at the same time, such as having a coin land on both heads and tails on the same flip. The intersection of mutually exclusive events is the null, or empty, set. The probability of mutually exclusive events occurring at the same time is zero.</p>
+                 <p>Examples of two events are listed in the following table. Identify the mutually exclusive events.</p>
+                 <p>
+                     <table style="border: none; border-spacing: 0px; width: 600px; max-width: 100%; margin: auto;">
+                         <tbody>
+                             <tr>
+                                 <th style="width: 7%; border-bottom: 5px solid; padding: 5px; font-size: 25px; white-space: nowrap; "> &#9745; </th>
+                                 <th style="max-width: 900px; text-align: left; border-bottom: 5px solid; padding: 5px; font-size: 25px; "> Events </th>
+                             </tr>
+                             <tr>
+                                 <td style="width: 7%; text-align: center; padding: 5px; font-size: 20px; white-space: nowrap; background-color: #ddf1ff; ">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Checkbox choice. </span>
+                                     <input style="width: 20px; height: 20px;" type="checkbox" id="Task_1" name="Task1" value="Task_1" />
+                                 </td>
+                                 <td style="max-width: 900px; padding: 20px 20px 20px 10px; background-color: #ddf1ff; font-size: 12pt;">
+                                     Flipping a coin and getting heads or tails.
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td style="width: 7%; text-align: center; padding: 5px; font-size: 20px; white-space: nowrap; background-color: #f5f9fc; ">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Checkbox choice. </span>
+                                     <input style="width: 20px; height: 20px;" type="checkbox" id="Task_2" name="Task2" value="Task_2" />
+                                 </td>
+                                 <td style="max-width: 900px; padding: 20px 20px 20px 10px; background-color: #f5f9fc; font-size: 12pt;">
+                                     Picking a card from a deck and it is both a diamond and a 7.
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td style="width: 7%; text-align: center; padding: 5px; font-size: 20px; white-space: nowrap; background-color: #ddf1ff; ">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Checkbox choice. </span>
+                                     <input style="width: 20px; height: 20px;" type="checkbox" id="Task_3" name="Task3" value="Task_3" />
+                                 </td>
+                                 <td style="max-width: 900px; padding: 20px 20px 20px 10px; background-color: #ddf1ff; font-size: 12pt;">
+                                     Rolling two six-sided die and landing on 3 and 5.
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td style="width: 7%; text-align: center; padding: 5px; font-size: 20px; white-space: nowrap; background-color: #f5f9fc; ">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Checkbox choice. </span>
+                                     <input style="width: 20px; height: 20px;" type="checkbox" id="Task_4" name="Task4" value="Task_4" />
+                                 </td>
+                                 <td style="max-width: 900px; padding: 20px 20px 20px 10px; background-color: #f5f9fc; font-size: 12pt;">
+                                     Turning left or right.
+                                 </td>
+                             </tr>
+                         </tbody>
+                     </table>
+                 </p>
+                 <p style="text-align: center;"> <button onclick="document.getElementById('Question01Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                 <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                     <div style="visibility: hidden" id="Question01Answer">
+                         <p>
+                             <table style="border: none; border-spacing: 0px; width: 600px; max-width: 100%; margin: auto;">
+                                 <tbody>
+                                     <tr>
+                                         <th style="width: 7%; text-align: center; border-bottom: 5px solid; padding: 5px; font-size: 25px;"> &#9745; </th>
+                                         <th style="text-align: left; border-bottom: 5px solid; padding: 5px; font-size: 25px; "> Events </th>
+                                     </tr>
+                                     <tr>
+                                         <td style="text-align: center; background-color: #ccc; padding: 5px; font-size: 25px;">&#9745; </td>
+                                         <td style="padding: 15px 5px; background-color: #ccc; font-size: 12pt;">
+                                             Flipping a coin and getting heads or tails.
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td style="text-align: center; background-color: #ffffff; padding: 5px; font-size: 25px;"> &#9744; </td>
+                                         <td style="padding: 15px 5px; background-color: #ffffff; font-size: 12pt;">
+                                             Picking a card from a deck and it is both a diamond and a 7.
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td style="text-align: center; background-color: #ccc; padding: 5px; font-size: 25px;">&#9744; </td>
+                                         <td style="padding: 15px 5px; background-color: #ccc; font-size: 12pt;">
+                                             Rolling two six-sided die and landing on 3 and 5.
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td style="text-align: center; background-color: #ffffff; padding: 5px; font-size: 25px;"> &#9745; </td>
+                                         <td style="padding: 15px 5px; background-color: #ffffff; font-size: 12pt;">
+                                             Turning left or right.
+                                         </td>
+                                     </tr>
+                                 </tbody>
+                             </table>
+                         </p>
+                         <p>Mutually exclusive events cannot occur at the same time. You cannot flip a coin and get heads and tails at the same time, nor can you turn left and right at the same time. The other two examples are not mutually exclusive. You can roll an even prime number, like 2, at the same time and you can draw the 7 of diamonds from a deck of cards.</p>
+                     </div>
+                 </div>
+                 <!-- end of panel lineBreak --> <br />
+             </div>
+             <!-- end of objective 1 panel -->
+             <!--Objective 2 Button-->
+             <button class="accordion">Objective 2 &ndash; Find probabilities of mutually exclusive and non-mutually exclusive events.</button>
+             <!--Objective 2 Panel div-->
+             <div class="panel">
+                 <p>Before you calculate the probabilities of two or more events, determine if the events are non-mutually exclusive. If they are, you need to account for outcomes that meet both criteria for the problem. Sets can be used to solve these problems or you can use the addition formulas for probability. The addition rules are used when "or" is used to describe desired outcomes and are shown here.</p>
+                 <p>Addition rule for mutually exclusive events:</p>
+                 <span class="mathtypeEquations" style="margin-left: 30px;">
+                     <math>
+                         <mi>P</mi>
+                         <mo>(</mo>
+                         <mi>A</mi>
+                         <mo>&cup;</mo>
+                         <mi>B</mi>
+                         <mo>)</mo>
+                         <mo>&equals;</mo>
+                         <mi>P</mi>
+                         <mo>(</mo>
+                         <mi>A</mi>
+                         <mo>)</mo>
+                         <mo>&plus;</mo>
+                         <mi>P</mi>
+                         <mo>(</mo>
+                         <mi>B</mi>
+                         <mo>)</mo>
+                     </math>
+                 </span>
+                 <p>Addition rule for non-mutually exclusive events:</p>
+                 <span class="mathtypeEquations" style="margin-left: 30px;">
+                     <math>
+                         <mi>P</mi>
+                         <mo>(</mo>
+                         <mi>A</mi>
+                         <mo>&cup;</mo>
+                         <mi>B</mi>
+                         <mo>)</mo>
+                         <mo>&equals;</mo>
+                         <mi>P</mi>
+                         <mo>(</mo>
+                         <mi>A</mi>
+                         <mo>)</mo>
+                         <mo>&plus;</mo>
+                         <mi>P</mi>
+                         <mo>(</mo>
+                         <mi>B</mi>
+                         <mo>)</mo>
+                         <mo>&minus;</mo>
+                         <mi>P</mi>
+                         <mo>(</mo>
+                         <mi>A</mi>
+                         <mo>&cap;</mo>
+                         <mi>B</mi>
+                         <mo>)</mo>
+                     </math>
+                 </span>
+                 <p>Solve the following probability problem using sets by answering the questions in the table. </p>
+                 <blockquote>
+                     Calculate the probability of rolling an 8-sided die and rolling an odd number or a multiple of 3.
+                 </blockquote>
+                 <p>
+                     <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                         <tbody>
+                             <tr>
+                                 <th style="width: 35%; padding: 10px 20px 0px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff; text-shadow: 1px 1px 1px #333;" scope="col"> Question </th>
+                                 <th style="width: 65%; padding: 10px 20px 5px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: left; font-size: 16pt;" scope="col"> Answer </th>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                     <p>
+                                         Are these events mutually exclusive?
+                                     </p>
+                                 </td>
+                                 <td style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; font-size: 12pt;">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+                                     <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question###Atextarea"></textarea>
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td colspan="2" style="padding:0;">&nbsp;</td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                     <p>
+                                         What is the sample space for rolling an 8-sided die (<i>S</i>)?
+                                     </p>
+                                 </td>
+                                 <td style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+                                     <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question###Btextarea"></textarea>
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td colspan="2" style="padding:0;">&nbsp;</td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                     <p>
+                                         What is the set of outcomes for rolling an odd number (<i>O</i>)?
+                                     </p>
+                                 </td>
+                                 <td style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+                                     <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question###Ctextarea"></textarea>
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 0px;" colspan="3">&nbsp;</td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                     <p>
+                                         What is the set of outcomes for rolling a multiple of 3 (<i>M</i>)?
+                                     </p>
+                                 </td>
+                                 <td style="padding: 20px; background-color: #f7f7f7; text-align: center; margin: 0; font-size: 12pt;">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+                                     <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question###Dtextarea"></textarea>
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 0px;" colspan="3">&nbsp;</td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                     <p>
+                                         What is the set of outcomes for rolling an odd number that is also a multiple of 3 (<i>O</i> &cap; <i>M</i>)?
+                                     </p>
+                                 </td>
+                                 <td style="padding: 20px; background-color: #f7f7f7; text-align: center; margin: 0; font-size: 12pt;">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+                                     <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question###Etextarea"></textarea>
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 0px;" colspan="3">&nbsp;</td>
+                             </tr>
+                             <tr>
+                                 <td style="padding: 20px; text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                     <p>
+                                         What is the probability of rolling an odd number or a multiple of 3?
+                                     </p>
+                                 </td>
+                                 <td style="padding: 20px; background-color: #f7f7f7; text-align: center; margin: 0; font-size: 12pt;">
+                                     <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span>
+                                     <textarea style="width: 100%; height: 9em;" maxlength="3000" id="Question###Ftextarea"></textarea>
+                                 </td>
+                             </tr>
+                         </tbody>
+                     </table>
+                 </p>
+                 <p style="text-align: center;"> <button onclick="document.getElementById('Question###Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                 <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                     <div style="visibility: hidden" id="Question###Answer">
+                         <p>
+                             <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                                 <tbody>
+                                     <tr>
+                                         <th style="width: 35%; padding: 10px 20px 3px 20px; border-radius: 5px 5px 0px 0px; background-color: #444; border-bottom: 10px solid #444; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;" scope="col"> Question </th>
+                                         <th style="width: 65%; padding: 10px 20px 3px 20px; border-bottom: 10px solid #444; vertical-align: middle; text-align: left; font-size: 16pt;" scope="col"> Answer </th>
+                                     </tr>
+                                     <tr>
+                                         <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 Are these events mutually exclusive?
+                                             </p>
+                                         </td>
+                                         <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 These events are not mutually exclusive because you can roll an odd number that is also a multiple of 3.
+                                             </p>
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td colspan="2" style="padding: 0;">&nbsp;</td>
+                                     </tr>
+                                     <tr>
+                                         <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 What is the sample space for rolling an 8-sided die (<i>S</i>)?
+                                             </p>
+                                         </td>
+                                         <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 <i>S</i> = {1, 2, 3, 4, 5, 6, 7, 8}
+                                             </p>
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td colspan="2" style="padding: 0;">&nbsp;</td>
+                                     </tr>
+                                     <tr>
+                                         <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 What is the set of outcomes for rolling an odd number (<i>O</i>)?
+                                             </p>
+                                         </td>
+                                         <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 <i>O</i> = {1, 3, 5, 7}
+                                             </p>
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td colspan="2" style="padding: 0;">&nbsp;</td>
+                                     </tr>
+                                     <tr>
+                                         <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 What is the set of outcomes for rolling a multiple of 3 (<i>M</i>)?
+                                             </p>
+                                         </td>
+                                         <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 <i>M</i> = {3, 6}
+                                             </p>
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td colspan="2" style="padding: 0;">&nbsp;</td>
+                                     </tr>
+                                     <tr>
+                                         <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 What is the set of outcomes for rolling an odd number that is also a multiple of 3 (<i>O</i> &cap; <i>M</i>)?
+                                             </p>
+                                         </td>
+                                         <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 <i>O</i> &cap; <i>M</i> = {3}
+                                             </p>
+                                         </td>
+                                     </tr>
+                                     <tr>
+                                         <td colspan="2" style="padding: 0;">&nbsp;</td>
+                                     </tr>
+                                     <tr>
+                                         <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 What is the probability of rolling an odd number or a multiple of 3?
+                                             </p>
+                                         </td>
+                                         <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; vertical-align: top;">
+                                             <p>
+                                                 <span class="mathtypeEquations" style="margin-left: 30px;">
+                                                     <math>
+                                                         <mi>P</mi>
+                                                         <mo>(</mo>
+                                                         <mi>O</mi>
+                                                         <mo>&cup;</mo>
+                                                         <mi>M</mi>
+                                                         <mo>)</mo>
+                                                         <mo>&equals;</mo>
+                                                         <mfrac>
+                                                             <mn>4</mn>
+                                                             <mn>8</mn>
+                                                         </mfrac>
+                                                         <mo>&plus;</mo>
+                                                         <mfrac>
+                                                             <mn>2</mn>
+                                                             <mn>8</mn>
+                                                         </mfrac>
+                                                         <mo>&minus;</mo>
+                                                         <mfrac>
+                                                             <mn>1</mn>
+                                                             <mn>8</mn>
+                                                         </mfrac>
+                                                         <mo>&equals;</mo>
+                                                         <mfrac>
+                                                             <mn>5</mn>
+                                                             <mn>8</mn>
+                                                         </mfrac>
+                                                     </math>
+                                                 </span>
+                                             </p>
+                                             <p>
+                                                 <span class="mathtypeEquations" style="margin-left: 30px;">
+                                                     <math>
+                                                         <mi>P</mi>
+                                                         <mo>(</mo>
+                                                         <mi>O</mi>
+                                                         <mo>&cup;</mo>
+                                                         <mi>M</mi>
+                                                         <mo>)</mo>
+                                                         <mo>&equals;</mo>
+                                                         <mn>0.625</mn>
+                                                         <mo>&equals;</mo>
+                                                         <mn>62.5&percnt;</mn>
+                                                     </math>
+                                                 </span>
+                                             </p>
+                                         </td>
+                                     </tr>
+                                 </tbody>
+                             </table>
+                         </p>
+                     </div>
+                 </div>
+                 <p>A bag contains 24 colored marbles. There are 8 red marbles, 6 green marbles, 3 orange marbles, and 7 white marbles. Calculate the probability of randomly choosing a white or an orange marble.</p>
+                 <p><textarea maxlength="3000" id="studentAnswer03" class="textarea"></textarea></p>
+                 <p style="text-align: center;"> <button onclick="document.getElementById('Question03Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                 <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                     <div style="visibility: hidden" id="Question03Answer">
+                         <p>These events are mutually exclusive because they cannot happen at the same time. Use the addition rule for mutually exclusive events to calculate the probability.</p>
+                         <p>Find the probability of choosing an orange marble.</p>
+                         <span class="mathtypeEquations" style="margin-left: 30px;">
+                             <math>
+                                 <mi>P</mi>
+                                 <mo>(</mo>
+                                 <mi>O</mi>
+                                 <mo>)</mo>
+                                 <mo>&equals;</mo>
+                                 <mfrac>
+                                     <mn>3</mn>
+                                     <mn>24</mn>
+                                 </mfrac>
+                             </math>
+                         </span>
+                         <p>Find the probability of choosing a white marble.</p>
+                         <span class="mathtypeEquations" style="margin-left: 30px;">
+                             <math>
+                                 <mi>P</mi>
+                                 <mo>(</mo>
+                                 <mi>W</mi>
+                                 <mo>)</mo>
+                                 <mo>&equals;</mo>
+                                 <mfrac>
+                                     <mn>7</mn>
+                                     <mn>24</mn>
+                                 </mfrac>
+                             </math>
+                         </span>
+                         <p>Substitute these probabilities into the addition rule.</p>
+                         <p>
+                             <span class="mathtypeEquations" style="margin-left: 30px;">
+                                 <math>
+                                     <mi>P</mi>
+                                     <mo>(</mo>
+                                     <mi>O</mi>
+                                     <mo>&cup;</mo>
+                                     <mi>W</mi>
+                                     <mo>)</mo>
+                                     <mo>&equals;</mo>
+                                     <mfrac>
+                                         <mn>3</mn>
+                                         <mn>24</mn>
+                                     </mfrac>
+                                     <mo>&plus;</mo>
+                                     <mfrac>
+                                         <mn>7</mn>
+                                         <mn>24</mn>
+                                     </mfrac>
+                                     <mo>&equals;</mo>
+                                     <mfrac>
+                                         <mn>5</mn>
+                                         <mn>12</mn>
+                                     </mfrac>
+                                 </math>
+                             </span>
+                         </p>
+                         <p>
+                             <span class="mathtypeEquations" style="margin-left: 30px;">
+                                 <math>
+                                     <mi>P</mi>
+                                     <mo>(</mo>
+                                     <mi>O</mi>
+                                     <mo>&cup;</mo>
+                                     <mi>W</mi>
+                                     <mo>)</mo>
+                                     <mo>&equals;</mo>
+                                     <mn>0.416</mn>
+                                     <mo>&equals;</mo>
+                                     <mn>41.6&percnt;</mn>
+                                 </math>
+                             </span>
+                         </p>
+                     </div>
+                 </div>
+                 <!-- end of panel lineBreak --> <br />
+             </div>
+             <!-- end of objective 2 panel -->
+         </article>
+         <script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+ </body>
+
+ </html>

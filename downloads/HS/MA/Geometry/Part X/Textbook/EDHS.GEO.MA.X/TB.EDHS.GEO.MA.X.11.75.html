@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Midpoint and Partitioning Segments Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+    <!-- live  -->
+
+    <link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+    <!-- production -->
+
+    <!--<link href="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css"
+        rel="stylesheet" />-->
+    <!--[if lt IE 9]> <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script> <![endif]-->
+
+</head>
+
+<body>
+    <div id="wrapper">
+        <header> <img id="courseImage" height="128" width="128"
+                src="https://mediacdn.harrisdigitallearning.com/MS/CourseSyllabi/imgs/ContentIcons/OpenBook.png"
+                style="padding: 4px; background-color: #ffffff;" />
+            <div id="courseName">
+                <p id="title" class="boxTitle">Midpoint and Partitioning Segments Practice</p>
+            </div>
+        </header>
+        <article id="content">
+            <p>This lesson consists of four objectives:</p>
+            <div class="objectivesBoxGreenBorderWhiteFill">
+                <div class="objectivesTextBlack">
+                    <ol>
+                        <li> State the definitions of partitioned line segment and directed line segment. </li>
+                        <li> Show how a ratio is used to partition a directed line segment. </li>
+                        <li> State and use the midpoint formula to solve problems. </li>
+                        <li> Find the point on a directed line segment that partitions the segment into a given ratio.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+            <p> The following review activities provide additional practice for each objective. Select the objective you
+                need to practice, or work through all of the activities for a comprehensive review. </p>
+            <p> Workspace is provided with each exercise to record your work. However, you may want to work through each
+                exercise in your notebook, correcting any steps as necessary based on the solutions shown. This will
+                allow you to reference these items as you study for future assessments. </p>
+            <!--Objective 1 Button-->
+            <button class="accordion">Objective 1 &ndash; State the definitions of partitioned line segment and directed
+                line segment.</button>
+            <!--Object 1 Panel div-->
+            <div class="panel">
+                <p> A line has no beginning or end and extends infinitely in two directions. A ray has one endpoint and
+                    extends indefinitely in one direction. A line segment has two endpoints and a measurable length. Two
+                    types of line segments, portioned and directed, have their own unique definitions. </p>
+                <p><u><b>Practice 1</b></u></p>
+                <table style="width: 100%; border: none; border-spacing: 0px; margin-top: 30px;">
+                    <tbody>
+                        <tr>
+                            <th style=" width: 50%; padding: 10px 20px 5px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; color: #ffffff; "
+                                scope="col">Question</th>
+                            <th style=" width: 50%; padding: 10px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; "
+                                scope="col">Answer</th>
+                        </tr>
+                        <tr>
+                            <td
+                                style=" max-width: 150px; padding: 20px; vertical-align: top; text-align: left; background-color: #f7f7f7;">
+                                <p> What is a partitioned line segment? What is a directed line segment?</p>
+                            </td>
+                            <td
+                                style=" width: auto; padding: 20px; background-color: #f7f7f7; vertical-align: top; text-align: center; ">
+                                <textarea style="width: 100%; height: 12em;" maxlength="3000"
+                                    id="Question001textarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th colspan="2"
+                                style=" width: auto; padding: 0px 20px; border-top: 2px solid #00abeb; border-bottom: 2px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; "
+                                scope="col">Check Your Work</th>
+                        </tr>
+                        <tr>
+                            <td colspan="2"
+                                style=" width: auto; background-color: #f7f7f7; padding: 10px 20px; text-align: center; ">
+                                <button
+                                    onclick="document.getElementById('Question001Answer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;">
+                                    Solution </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"
+                                style=" width: auto; padding: 20px; text-align: left; background-color: #f7f7f7; "
+                                class="no-border">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px"
+                                    class="sampleAnswer">
+                                    <div style="visibility: hidden" id="Question001Answer">
+                                        <p> A partitioned line segment is a line segment that has been divided into
+                                            segments using ratios.</p>
+                                        <p>A directed line segment is a line segment that has an initial point, an
+                                            ending point, and a direction.</p>
+                                    </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">&nbsp;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!--Objective 2 Button-->
+            <button class="accordion">Objective 2 &ndash; Show how a ratio is used to partition a directed line
+                segment.</button>
+            <!--Object 2 Panel div-->
+            <div class="panel">
+                <p> A ratio is a comparison of two quantities, such as the number of freshmen to the number of seniors
+                    in your high school. Ratios can be used to divide directed line segments into partitioned line
+                    segments. The first step to partition a directed line segment is to understand how ratios are used
+                    to create the partitions. </p>
+                <p><u><b>Practice 2</b></u></p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;"
+                            src="TB.EDHS.GEO.MA.X.11.75/Image1.TB.EDHS.GEO.MA.X.11.75.png"
+                            alt="line segment A B with endpoints at negative 2 comma 1 and 5 comma 1. Point C is at negative 1 comma 1, point D is at 0 comma 1, point E is at 2 comma 1 and F is at 4 comma 1" /><br />
+                        Image created with <a href="https://www.geogebra.org/" target="_blank">GeoGebra</a></p>
+                </div>
+                <p>Which point divides <math>
+                        <mrow>
+                            <mover accent='true'>
+                                <mrow>
+                                    <mi>A</mi>
+                                    <mi>B</mi>
+                                </mrow>
+                                <mo stretchy='true'>&#x00AF;</mo>
+                            </mover>
+                        </mrow>
+                    </math> into a ratio of 2 to 5?
+                </p>
+                <p><textarea maxlength="3000" id="practice_1_text1"
+                        style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question002Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question002Answer">
+                        <p> Point <i>D</i> divides the segment into a ratio of 2 to 5. </p>
+                        <div class="caption" style="width: 500px;">
+                            <p><img style="width: 500px; height: auto;"
+                                    src="TB.EDHS.GEO.MA.X.11.75/Image2.TB.EDHS.GEO.MA.X.11.75.png"
+                                    alt="Segment A B is seven units long; A D is 2 units and D B is 5 units" /><br />
+                                Image created with <a href="https://www.geogebra.org/" target="_blank">GeoGebra</a></p>
+                        </div>
+                    </div>
+                </div>
+                </br>
+            </div>
+            <!--Objective 3 Button-->
+            <button class="accordion">Objective 3 &ndash; State and use the midpoint formula to solve problems.</button>
+            <!--Object 3 Panel div-->
+            <div class="panel">
+                <p> If <i>M</i> is a point on a line segment that divides the segment into two congruent segments, then
+                    <i>M</i> is a midpoint. The midpoint formula is used to find the point that bisects a segment on the
+                    coordinate plane, including segments that are neither horizontal nor vertical. The formula for the
+                    coordinates of a midpoint follows.
+                </p>
+                <p><math >
+                        <mrow>
+                            <mfenced>
+                                <mrow>
+                                    <msub>
+                                        <mi>x</mi>
+                                        <mi>m</mi>
+                                    </msub>
+                                    <mo>,</mo>
+                                    <msub>
+                                        <mi>y</mi>
+                                        <mi>m</mi>
+                                    </msub>
+                                </mrow>
+                            </mfenced>
+                            <mo>=</mo>
+                            <mfenced>
+                                <mrow>
+                                    <mfrac>
+                                        <mrow>
+                                            <msub>
+                                                <mi>x</mi>
+                                                <mn>1</mn>
+                                            </msub>
+                                            <mo>+</mo>
+                                            <msub>
+                                                <mi>x</mi>
+                                                <mn>2</mn>
+                                            </msub>
+                                        </mrow>
+                                        <mn>2</mn>
+                                    </mfrac>
+                                    <mo>,</mo>
+                                    <mfrac>
+                                        <mrow>
+                                            <msub>
+                                                <mi>y</mi>
+                                                <mn>1</mn>
+                                            </msub>
+                                            <mo>+</mo>
+                                            <msub>
+                                                <mi>y</mi>
+                                                <mn>2</mn>
+                                            </msub>
+                                        </mrow>
+                                        <mn>2</mn>
+                                    </mfrac>
+                                </mrow>
+                            </mfenced>
+                        </mrow>
+                    </math>
+                </p>
+                <table style="width: 100%; border: none; border-spacing: 0px; margin-top: 30px;">
+                    <tbody>
+                        <tr>
+                            <th style=" width: 50%; padding: 10px 20px 5px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; color: #ffffff; "
+                                scope="col">Question</th>
+                            <th style=" width: 50%; padding: 10px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; "
+                                scope="col">Answer</th>
+                        </tr>
+                        <tr>
+                            <td
+                                style=" max-width: 150px; padding: 20px; vertical-align: top; text-align: left; background-color: #f7f7f7;">
+                                <p> A line segment on the coordinate plane has endpoints at (<img width="3" height="3"
+                                        src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png"
+                                        alt="negative" />-3, 12) and (5, 8). What is the segment's midpoint?</p>
+                            </td>
+                            <td
+                                style=" width: auto; padding: 20px; background-color: #f7f7f7; vertical-align: top; text-align: center; ">
+                                <textarea style="width: 100%; height: 12em;" maxlength="3000"
+                                    id="Question003textarea"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th colspan="2"
+                                style=" width: auto; padding: 0px 20px; border-top: 2px solid #00abeb; border-bottom: 2px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; "
+                                scope="col">Check Your Work</th>
+                        </tr>
+                        <tr>
+                            <td colspan="2"
+                                style=" width: auto; background-color: #f7f7f7; padding: 10px 20px; text-align: center; ">
+                                <button
+                                    onclick="document.getElementById('Question003Answer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;">
+                                    Solution </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"
+                                style=" width: auto; padding: 20px; text-align: left; background-color: #f7f7f7; "
+                                class="no-border">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px"
+                                    class="sampleAnswer">
+                                    <div style="visibility: hidden" id="Question003Answer">
+                                        <p> <math>
+                                                <mtable columnalign='left'>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <msub>
+                                                                        <mi>x</mi>
+                                                                        <mi>m</mi>
+                                                                    </msub>
+                                                                    <mo>,</mo>
+                                                                    <msub>
+                                                                        <mi>y</mi>
+                                                                        <mi>m</mi>
+                                                                    </msub>
+                                                                </mrow>
+                                                            </mfenced>
+                                                            <mo>=</mo>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mfrac>
+                                                                        <mrow>
+                                                                            <msub>
+                                                                                <mi>x</mi>
+                                                                                <mn>1</mn>
+                                                                            </msub>
+                                                                            <mo>+</mo>
+                                                                            <msub>
+                                                                                <mi>x</mi>
+                                                                                <mn>2</mn>
+                                                                            </msub>
+                                                                        </mrow>
+                                                                        <mn>2</mn>
+                                                                    </mfrac>
+                                                                    <mo>,</mo>
+                                                                    <mfrac>
+                                                                        <mrow>
+                                                                            <msub>
+                                                                                <mi>y</mi>
+                                                                                <mn>1</mn>
+                                                                            </msub>
+                                                                            <mo>+</mo>
+                                                                            <msub>
+                                                                                <mi>y</mi>
+                                                                                <mn>2</mn>
+                                                                            </msub>
+                                                                        </mrow>
+                                                                        <mn>2</mn>
+                                                                    </mfrac>
+                                                                </mrow>
+                                                            </mfenced>
+                                                        </mtd>
+                                                    </mtr>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mo>=</mo>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mfrac>
+                                                                        <mrow>
+                                                                            <mo>&#x2212;</mo>
+                                                                            <mn>3</mn>
+                                                                            <mo>+</mo>
+                                                                            <mn>5</mn>
+                                                                        </mrow>
+                                                                        <mn>2</mn>
+                                                                    </mfrac>
+                                                                    <mo>,</mo>
+                                                                    <mfrac>
+                                                                        <mrow>
+                                                                            <mn>12</mn>
+                                                                            <mo>+</mo>
+                                                                            <mn>8</mn>
+                                                                        </mrow>
+                                                                        <mn>2</mn>
+                                                                    </mfrac>
+                                                                </mrow>
+                                                            </mfenced>
+                                                        </mtd>
+                                                    </mtr>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mo>=</mo>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mfrac>
+                                                                        <mn>2</mn>
+                                                                        <mn>2</mn>
+                                                                    </mfrac>
+                                                                    <mo>,</mo>
+                                                                    <mfrac>
+                                                                        <mrow>
+                                                                            <mn>20</mn>
+                                                                        </mrow>
+                                                                        <mn>2</mn>
+                                                                    </mfrac>
+                                                                </mrow>
+                                                            </mfenced>
+                                                        </mtd>
+                                                    </mtr>
+                                                    <mtr>
+                                                        <mtd>
+                                                            <mo>=</mo>
+                                                            <mfenced>
+                                                                <mrow>
+                                                                    <mn>1</mn>
+                                                                    <mo>,</mo>
+                                                                    <mn>10</mn>
+                                                                </mrow>
+                                                            </mfenced>
+                                                        </mtd>
+                                                    </mtr>
+                                                </mtable>
+
+                                            </math>
+                                        </p>
+                                    </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">&nbsp;</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><u><b>Practice 4</b></u></p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;"
+                            src="TB.EDHS.GEO.MA.X.11.75/Image3.TB.EDHS.GEO.MA.X.11.75.png" alt="altText" /><br />
+                        Image created with <a href="https://www.geogebra.org/" target="_blank">GeoGebra</a></p>
+                </div>
+                <p>Find the midpoint of line segment <i>AB</i>.</p>
+                <p><textarea maxlength="3000" id="practice_1_text1"
+                        style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question004Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question004Answer">
+                        <p> <math>
+                                <mtable columnalign='left'>
+                                    <mtr>
+                                        <mtd>
+                                            <mfenced>
+                                                <mrow>
+                                                    <msub>
+                                                        <mi>x</mi>
+                                                        <mi>m</mi>
+                                                    </msub>
+                                                    <mo>,</mo>
+                                                    <msub>
+                                                        <mi>y</mi>
+                                                        <mi>m</mi>
+                                                    </msub>
+                                                </mrow>
+                                            </mfenced>
+                                            <mo>=</mo>
+                                            <mfenced>
+                                                <mrow>
+                                                    <mfrac>
+                                                        <mrow>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>3</mn>
+                                                            <mo>+</mo>
+                                                            <mn>4</mn>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </mfrac>
+                                                    <mo>,</mo>
+                                                    <mfrac>
+                                                        <mrow>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>1</mn>
+                                                            <mo>+</mo>
+                                                            <mn>4</mn>
+                                                        </mrow>
+                                                        <mn>2</mn>
+                                                    </mfrac>
+                                                </mrow>
+                                            </mfenced>
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd>
+                                            <mo>=</mo>
+                                            <mfenced>
+                                                <mrow>
+                                                    <mfrac>
+                                                        <mn>1</mn>
+                                                        <mn>2</mn>
+                                                    </mfrac>
+                                                    <mo>,</mo>
+                                                    <mfrac>
+                                                        <mn>3</mn>
+                                                        <mn>2</mn>
+                                                    </mfrac>
+                                                </mrow>
+                                            </mfenced>
+                                        </mtd>
+                                    </mtr>
+                                </mtable>
+
+                            </math>
+                        </p>
+                    </div>
+                </div>
+                </br>
+            </div>
+            <!--Objective 4 Button-->
+            <button class="accordion">Objective 4 &ndash; Find the point on a directed line segment that partitions the
+                segment into a given ratio.</button>
+            <!--Object 4 Panel div-->
+            <div class="panel">
+                <p> The midpoint of a segment divides it into two congruent segments with a 1:1 ratio. The midpoint
+                    formula can be modified to accommodate ratios other than 1:1. Use the following formula to find a
+                    point on a line segment that divides it into a given ratio. In this formula, <i>a</i> is the first
+                    value and <i>b</i> is the second value in the ratio. </p>
+                <p><math >
+                        <mrow>
+                            <mfenced>
+                                <mrow>
+                                    <msub>
+                                        <mi>x</mi>
+                                        <mi>p</mi>
+                                    </msub>
+                                    <mo>,</mo>
+                                    <msub>
+                                        <mi>y</mi>
+                                        <mi>p</mi>
+                                    </msub>
+                                </mrow>
+                            </mfenced>
+                            <mo>=</mo>
+                            <mfenced>
+                                <mrow>
+                                    <mfrac>
+                                        <mi>a</mi>
+                                        <mrow>
+                                            <mi>a</mi>
+                                            <mo>+</mo>
+                                            <mi>b</mi>
+                                        </mrow>
+                                    </mfrac>
+                                    <mfenced>
+                                        <mrow>
+                                            <msub>
+                                                <mi>x</mi>
+                                                <mn>2</mn>
+                                            </msub>
+                                            <mo>&#x2212;</mo>
+                                            <msub>
+                                                <mi>x</mi>
+                                                <mn>1</mn>
+                                            </msub>
+                                        </mrow>
+                                    </mfenced>
+                                    <mo>+</mo>
+                                    <msub>
+                                        <mi>x</mi>
+                                        <mn>1</mn>
+                                    </msub>
+                                    <mo>,</mo>
+                                    <mfrac>
+                                        <mi>a</mi>
+                                        <mrow>
+                                            <mi>a</mi>
+                                            <mo>+</mo>
+                                            <mi>b</mi>
+                                        </mrow>
+                                    </mfrac>
+                                    <mfenced>
+                                        <mrow>
+                                            <msub>
+                                                <mi>y</mi>
+                                                <mn>2</mn>
+                                            </msub>
+                                            <mo>&#x2212;</mo>
+                                            <msub>
+                                                <mi>y</mi>
+                                                <mn>1</mn>
+                                            </msub>
+                                        </mrow>
+                                    </mfenced>
+                                    <mo>+</mo>
+                                    <msub>
+                                        <mi>y</mi>
+                                        <mn>1</mn>
+                                    </msub>
+                                </mrow>
+                            </mfenced>
+                        </mrow>
+                    </math>
+                </p>
+                <p><u><b>Practice 5</b></u></p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;"
+                            src="TB.EDHS.GEO.MA.X.11.75/Image4.TB.EDHS.GEO.MA.X.11.75.png"
+                            alt="Line segment A B with point A at negative 4 comma 3 and B at 6 comma negative 2" /><br />
+                        Image created with <a href="https://www.geogebra.org/" target="_blank">GeoGebra</a></p>
+                </div>
+                <p>Find the coordinates of the point that partitions segment <i>AB</i> into a 4:7 ratio.</p>
+                <p><textarea maxlength="3000" id="practice_1_text1"
+                        style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;">
+                    <button
+                        onclick="document.getElementById('Question005Answer').style.visibility='visible'; return false;"
+                        style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question005Answer">
+                        <p> Identify the given information. </p>
+                        <p><span style="font-size: 150%;"><i>a</i> = 4</span></p>
+                        <p><span style="font-size: 150%;"><i>b</i> = 7</span></p>
+                        <p><span style="font-size: 150%;">(x<sub>1</sub>, y<sub>1</sub>) = (<img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative" />-4, 3)</span></p>
+                        <p><span style="font-size: 150%;">(x<i>2</i>, y<i>2</i>) = (6, <img width="3" height="3" src="https://pub.harrisdigitallearning.com/o/suite/repository/workspace/eSchoolware_files/null.png" alt="negative" />-2)</span></p>
+                        <p>Substitute the given information into the formula and evaluate.</p>
+                        <p><math >
+                            <mtable columnalign='left'>
+                             <mtr>
+                              <mtd>
+                               <mfenced>
+                                <mrow>
+                                 <msub>
+                                  <mi>x</mi>
+                                  <mi>p</mi>
+                                 </msub>
+                                 <mo>,</mo><msub>
+                                  <mi>y</mi>
+                                  <mi>p</mi>
+                                 </msub>
+                                 </mrow>
+                               </mfenced><mo>=</mo><mfenced>
+                                <mrow>
+                                 <mfrac>
+                                  <mi>a</mi>
+                                  <mrow>
+                                   <mi>a</mi><mo>+</mo><mi>b</mi></mrow>
+                                 </mfrac>
+                                 <mfenced>
+                                  <mrow>
+                                   <msub>
+                                    <mi>x</mi>
+                                    <mn>2</mn>
+                                   </msub>
+                                   <mo>&#x2212;</mo><msub>
+                                    <mi>x</mi>
+                                    <mn>1</mn>
+                                   </msub>
+                                   </mrow>
+                                 </mfenced><mo>+</mo><msub>
+                                  <mi>x</mi>
+                                  <mn>1</mn>
+                                 </msub>
+                                 <mo>,</mo><mfrac>
+                                  <mi>a</mi>
+                                  <mrow>
+                                   <mi>a</mi><mo>+</mo><mi>b</mi></mrow>
+                                 </mfrac>
+                                 <mfenced>
+                                  <mrow>
+                                   <msub>
+                                    <mi>y</mi>
+                                    <mn>2</mn>
+                                   </msub>
+                                   <mo>&#x2212;</mo><msub>
+                                    <mi>y</mi>
+                                    <mn>1</mn>
+                                   </msub>
+                                   </mrow>
+                                 </mfenced><mo>+</mo><msub>
+                                  <mi>y</mi>
+                                  <mn>1</mn>
+                                 </msub>
+                                 </mrow>
+                               </mfenced>
+                              </mtd>
+                             </mtr>
+                             <mtr>
+                              <mtd>
+                               <mo>=</mo><mfenced>
+                                <mrow>
+                                 <mfrac>
+                                  <mn>4</mn>
+                                  <mrow>
+                                   <mn>4</mn><mo>+</mo><mn>7</mn></mrow>
+                                 </mfrac>
+                                 <mfenced>
+                                  <mrow>
+                                   <mn>6</mn><mo>+</mo><mn>4</mn></mrow>
+                                 </mfenced><mo>&#x2212;</mo><mn>4</mn><mo>,</mo><mfrac>
+                                  <mn>4</mn>
+                                  <mrow>
+                                   <mn>4</mn><mo>+</mo><mn>7</mn></mrow>
+                                 </mfrac>
+                                 <mfenced>
+                                  <mrow>
+                                   <mo>&#x2212;</mo><mn>2</mn><mo>&#x2212;</mo><mn>3</mn></mrow>
+                                 </mfenced><mo>+</mo><mn>3</mn></mrow>
+                               </mfenced>
+                              </mtd>
+                             </mtr>
+                             <mtr>
+                              <mtd>
+                               <mo>=</mo><mfenced>
+                                <mrow>
+                                 <mfrac>
+                                  <mn>4</mn>
+                                  <mrow>
+                                   <mn>11</mn></mrow>
+                                 </mfrac>
+                                 <mfenced>
+                                  <mrow>
+                                   <mn>10</mn></mrow>
+                                 </mfenced><mo>&#x2212;</mo><mn>4</mn><mo>,</mo><mfrac>
+                                  <mn>4</mn>
+                                  <mrow>
+                                   <mn>11</mn></mrow>
+                                 </mfrac>
+                                 <mfenced>
+                                  <mrow>
+                                   <mo>&#x2212;</mo><mn>5</mn></mrow>
+                                 </mfenced><mo>+</mo><mn>3</mn></mrow>
+                               </mfenced>
+                              </mtd>
+                             </mtr>
+                             <mtr>
+                              <mtd>
+                               <mo>=</mo><mfenced>
+                                <mrow>
+                                 <mfrac>
+                                  <mrow>
+                                   <mn>40</mn></mrow>
+                                  <mrow>
+                                   <mn>11</mn></mrow>
+                                 </mfrac>
+                                 <mo>&#x2212;</mo><mn>4</mn><mo>,</mo><mfrac>
+                                  <mrow>
+                                   <mo>&#x2212;</mo><mn>20</mn></mrow>
+                                  <mrow>
+                                   <mn>11</mn></mrow>
+                                 </mfrac>
+                                 <mo>+</mo><mn>3</mn></mrow>
+                               </mfenced>
+                              </mtd>
+                             </mtr>
+                             <mtr>
+                              <mtd>
+                               <mo>=</mo><mfenced>
+                                <mrow>
+                                 <mfrac>
+                                  <mrow>
+                                   <mo>&#x2212;</mo><mn>4</mn></mrow>
+                                  <mrow>
+                                   <mn>11</mn></mrow>
+                                 </mfrac>
+                                 <mo>,</mo><mfrac>
+                                  <mrow>
+                                   <mn>13</mn></mrow>
+                                  <mrow>
+                                   <mn>11</mn></mrow>
+                                 </mfrac>
+                                 </mrow>
+                               </mfenced>
+                              </mtd>
+                             </mtr>
+                            </mtable>
+
+                           </math>
+                           </p>
+                    </div>
+                </div>
+            </br>
+            </div>
+        </article>
+        <!-- live -->
+
+        <script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+        <!-- production -->
+
+        <!--<script src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/JS/Textbook.js"></script>-->
+</body>
+
+</html>

@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Horizontally Stretching and Compressing Functions Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>
+        try {
+            Typekit.load({
+                async: true
+            });
+        } catch (e) { }
+    </script>
+    <link rel="stylesheet" href="https://mediacdn.harrisdigitallearning.com/HS/textBook/style.css">
+    <!--<link href="/HS/textBook/style.css" rel="stylesheet" />-->
+</head>
+
+<body>
+    <div class="mainOuter">
+        <div class="mainInner">
+            <div class="titleDiv">
+                <table class="titleAndIcon">
+                    <tr>
+                        <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                        <td class="lessonTitleText"> Horizontally Stretching and Compressing Functions Practice </td>
+                    </tr>
+                </table>
+                <p id="lessonIntro">
+                    The following review activities provide additional practice for each objective. Choose the objective
+                    you need to practice, or work through all of the activities for a complete review.
+                </p>
+            </div>
+            <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed">
+                <span class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 1
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Identify the type of horizontal stretch or compression performed on a function.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span>
+            </button>
+            <div class="objectivePanelDiv" id="panel1">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p style="margin-bottom: 0;">
+                        In this lesson, you learned how functions can be transformed by horizontally stretching or
+                        compressing them. The following rules describe how a function's ordered pairs change when
+                        horizontally stretched or compressed.
+                    </p>
+                    <ul style="margin-top: 3px;">
+                        <li style="padding: 4px;">horizontal stretch by a factor of <i>b</i> when <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">0
+                                &lt; |<i>b</i>| &lt; 1</span>: <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">(<i>x</i>,
+                                <i>y</i>) &rarr; (<i>x</i> &div; <i>b</i>, <i>y</i>)</span></li>
+                        <li style="padding: 4px;">horizontal compression by a factor of <i>b</i> when <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">|<i>b</i>|
+                                &gt; 1</span>: <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">(<i>x</i>,
+                                <i>y</i>) &rarr; (<i>x</i> &div; <i>b</i>, <i>y</i>)</span></li>
+                    </ul>
+                    <p>
+                        The following table represents the function <em>f</em><img width="0" height="3"
+                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                            alt="of" />(<em>x</em>).
+                    </p>
+                    <p>
+                    <table rules="all" cellspacing="0" cellpadding="12" style="text-align: center; min-width: 200px;">
+                        <tr>
+                            <th style="width: 50%; text-align: center;"><i>x</i></th>
+                            <th style="width: 50%; text-align: center;"><em>f</em><img width="0" height="3"
+                                    src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                    alt="of" />(<em>x</em>)</th>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                    src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                    alt="negative" />-2
+                            </td>
+                            <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                    src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                    alt="negative" />-3
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                    src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                    alt="negative" />-1
+                            </td>
+                            <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                    src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                    alt="negative" />-1
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; vertical-align: top;">0</td>
+                            <td style="font-size: 12pt; vertical-align: top;">1</td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; vertical-align: top;">1</td>
+                            <td style="font-size: 12pt; vertical-align: top;">3</td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 12pt; vertical-align: top;">2</td>
+                            <td style="font-size: 12pt; vertical-align: top;">5</td>
+                        </tr>
+                    </table>
+                    </p>
+                    <p>Let <em>g</em><img width="0" height="3"
+                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                            alt="of" />(<em>x</em>) represent the function horizontally stretched by a factor of 0.25.
+                        Complete the following table of values representing <em>g</em><img width="0" height="3"
+                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                            alt="of" />(<em>x</em>). </p>
+                    <p>
+                    <table rules="all" cellspacing="0" cellpadding="12" style="text-align: center; min-width: 200px;">
+                        <tr>
+                            <th style="width: 50%; padding-bottom: 3px;">
+                                <!-- <span style="font-family: 'Times New Roman'; font-size: 20pt;"> -->
+                                <i>x</i>
+                                <!-- </span> -->
+                            </th>
+                            <th style="width: 50%; padding-bottom: 3px;">
+                                <!-- <span style="font-family: 'Times New Roman'; font-size: 20pt;"> -->
+                                <em>g</em><img width="0" height="3"
+                                    src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                    alt="of" />(<em>x</em>)
+                                <!-- </span> -->
+                            </th>
+                        </tr>
+                        <tr name="row1">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001AL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001AR" />
+                            </td>
+                        </tr>
+                        <tr name="row2">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001BL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001BR" />
+                            </td>
+                        </tr>
+                        <tr name="row3">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001CL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001CR" />
+                            </td>
+                        </tr>
+                        <tr name="row4">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001DL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001DR" />
+                            </td>
+                        </tr>
+                        <!-- tChartInputsRow# -->
+                        <tr name="row5">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001EL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput001ER" />
+                            </td>
+                    </table>
+                    </p>
+                    <p style="text-align: center;"> <button
+                            onclick="document.getElementById('Question001Answer').style.visibility='visible'; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                        <div style="visibility: hidden" id="Question001Answer">
+                            <p>
+                            <table rules="all" cellspacing="0" cellpadding="12"
+                                style="text-align: center; min-width: 200px;">
+                                <tr>
+                                    <th style="width: 50%; text-align: center;"><i>x</i></th>
+                                    <th style="width: 50%; text-align: center;"><em>g</em><img width="0" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="of" />(<em>x</em>)</th>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-8</td>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-4</td>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;">0</td>
+                                    <td style="font-size: 12pt; vertical-align: top;">1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;">4</td>
+                                    <td style="font-size: 12pt; vertical-align: top;">3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;">8</td>
+                                    <td style="font-size: 12pt; vertical-align: top;">5</td>
+                                </tr>
+                            </table>
+                            </p>
+                        </div>
+                    </div>
+                    <p>Let <em>h</em><img width="0" height="3"
+                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                            alt="of" />(<em>x</em>) represent the function horizontally compressed by a factor of 4.
+                        Complete the following table of values representing <em>h</em><img width="0" height="3"
+                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                            alt="of" />(<em>x</em>).</p>
+                    <p>
+                    <table rules="all" cellspacing="0" cellpadding="12" style="text-align: center; min-width: 200px;">
+                        <tr>
+                            <th style="width: 50%; padding-bottom: 3px;">
+                                <!-- <span style="font-family: 'Times New Roman'; font-size: 20pt;"> -->
+                                <i>x</i>
+                                <!-- </span> -->
+                            </th>
+                            <th style="width: 50%; padding-bottom: 3px;">
+                                <!-- <span style="font-family: 'Times New Roman'; font-size: 20pt;"> -->
+                                <em>h</em><img width="0" height="3"
+                                    src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                    alt="of" />(<em>x</em>)
+                                <!-- </span> -->
+                            </th>
+                        </tr>
+                        <tr name="row1">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002AL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002AR" />
+                            </td>
+                        </tr>
+                        <tr name="row2">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002BL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002BR" />
+                            </td>
+                        </tr>
+                        <tr name="row3">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002CL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002CR" />
+                            </td>
+                        </tr>
+                        <tr name="row4">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002DL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002DR" />
+                            </td>
+                        </tr>
+                        <!-- tChartInputsRow# -->
+                        <tr name="row5">
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002EL" />
+                            </td>
+                            <td style="font-size: 12pt;">
+                                <span
+                                    style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                    Text input. </span>
+                                <input style="height: 1.9em; width: 98%; margin: auto; text-align: center;"
+                                    maxlength="3000" id="tChartinput002ER" />
+                            </td>
+                        </tr>
+                    </table>
+                    </p>
+                    <p style="text-align: center;"> <button
+                            onclick="document.getElementById('Question002Answer').style.visibility='visible'; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                        <div style="visibility: hidden" id="Question002Answer">
+                            <p>
+                            <table rules="all" cellspacing="0" cellpadding="12"
+                                style="text-align: center; min-width: 200px;">
+                                <tr>
+                                    <th style="width: 50%; text-align: center;"><i>x</i></th>
+                                    <th style="width: 50%; text-align: center;"><em>h</em><img width="0" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="of" />(<em>x</em>)</th>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-0.5</td>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-0.25</td>
+                                    <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3"
+                                            src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png"
+                                            alt="negative" />-1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;">0</td>
+                                    <td style="font-size: 12pt; vertical-align: top;">1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;">0.25</td>
+                                    <td style="font-size: 12pt; vertical-align: top;">3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 12pt; vertical-align: top;">0.5</td>
+                                    <td style="font-size: 12pt; vertical-align: top;">5</td>
+                                </tr>
+                            </table>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div> <button onclick="togglePanel('panel2', 'toggleButton2')" id="toggleButton2" class="collapsed"> <span
+                    class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 2
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Graph horizontal stretches and compressions of functions.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span> </button>
+            <div class="objectivePanelDiv" id="panel2">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p style="margin-bottom: 0;">
+                        Graph horizontal stretches and compressions using the appropriate rule for the given type of
+                        stretch/compression, plotting the points on the transformation, and connecting them with a line
+                        or curve.
+                    </p>
+                    <ul style="margin-top: 3px;">
+                        <li style="padding: 4px;">horizontal stretch by a factor of <i>b</i> when <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">0
+                                &lt; |<i>b</i>| &lt; 1</span>: <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">(<i>x</i>,
+                                <i>y</i>) &rarr; (<i>x</i> &div; <i>b</i>, <i>y</i>)</span></li>
+                        <li style="padding: 4px;">horizontal compression by a factor of <i>b</i> when <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">|<i>b</i>|
+                                &gt; 1</span>: <span
+                                style="font-family: 'Times New Roman'; font-size: 20pt; line-height: 30pt; white-space: nowrap; display: inline-block; vertical-align: middle;">(<i>x</i>,
+                                <i>y</i>) &rarr; (<i>x</i> &div; <i>b</i>, <i>y</i>)</span></li>
+                    </ul>
+                    <p>
+                        A table of values and two graphs are shown here.
+                    </p>
+                    <table cellspacing="0" style="width: 100%; ">
+                        <tr>
+                            <th>Table</th>
+                        </tr>
+                        <tr>
+                            <td colspan="1" style="width: 33%; text-align: center; padding: 10px; vertical-align: top;">
+                                <div style="width: 100%; font-size:80%; margin-top: 5px; text-align:center;">
+                                    <p>
+                                    <table rules="all" cellspacing="0" cellpadding="12"
+                                        style="text-align: center; min-width: 200px; margin: auto;">
+                                        <tr>
+                                            <th style="width: 50%; text-align: center;"><i>x</i></th>
+                                            <th style="width: 50%; text-align: center;"><em>f</em><img width="0" height="3" src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png" alt="of" />(<em>x</em>)</th>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3" src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-2</td>
+                                            <td style="font-size: 12pt; vertical-align: top;">3</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 12pt; vertical-align: top;"><img width="3" height="3" src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-1</td>
+                                            <td style="font-size: 12pt; vertical-align: top;">2</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 12pt; vertical-align: top;">0</td>
+                                            <td style="font-size: 12pt; vertical-align: top;">3</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 12pt; vertical-align: top;">1</td>
+                                            <td style="font-size: 12pt; vertical-align: top;">4</td>
+                                        </tr>
+                                    </table>
+                                    </p>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                    <table cellspacing="0" style="width: 100%; ">
+                        <tr><th>Graph A</th></tr>
+                        <tr>
+                        <td colspan="1" style="width: 33%; text-align: center; padding: 10px; vertical-align: top;">
+                                <div style="width: 100%; font-size:80%; margin-top: 5px; text-align:center;">
+                                    <p><img src="TB.EDHS.ALG1.MA.X.14.173/01.png" style="height: auto;" alt="Graph a V shape passing through negative 4 comma 3, negative 2 comma 2, and 0 comma 3." /> Image created with <a href="https://www.desmos.com/" target="_blank">Desmos</a>.</p>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                    <table cellspacing="0" style="width: 100%; ">
+                        <tr><th>Graph B</th></tr>
+                        <tr>
+                            <td colspan="1" style="width: 33%; text-align: center; padding: 10px; vertical-align: top;">
+                                <div style="width: 100%; font-size:80%; margin-top: 5px; text-align:center;">
+                                    <p><img src="TB.EDHS.ALG1.MA.X.14.173/02.png" style="height: auto;" alt="Graph a V shape passing through negative 2 comma 5, 0 comma 3, and 1 comma 5." /> Image created with <a href="https://www.desmos.com/" target="_blank">Desmos</a>.</p>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Which graph shows the function in the table <i>after</i> a horizontal stretch by a factor of 0.5? Explain your reasoning. </p>
+                    <p style="text-align: center;"><textarea maxlength="3000" id="studentAnswer003" class="textarea"></textarea></p>
+                    <p style="text-align: center;"> <button onclick="document.getElementById('Question003Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                    <div style="visibility: hidden" id="Question003Answer">
+                    <p>Graph A shows the horizontal stretch of the function in the table. This is because the inputs are divided by 0.5, and the outputs remain the same. For example, the point (<img width="3" height="3" src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-2, 3) on the function changes to (<img width="3" height="3" src="https://mediacdn.harrisdigitallearning.com/HS/CriticalConcepts/Null%20Codes/null.png" alt="negative" />-4, 3) on the transformed function.</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer id="copyright2024"></footer>
+    <link rel="stylesheet" href="https://mediacdn.harrisdigitallearning.com/HS/textBook/style.css">
+    <!--<link href="/HS/textBook/style.css" rel="stylesheet" />-->
+    <script src="https://mediacdn.harrisdigitallearning.com/HS/textBook/script.js"></script>
+    <!--<script src="/HS/textBook/script.js"></script>-->
+</body>
+
+</html>

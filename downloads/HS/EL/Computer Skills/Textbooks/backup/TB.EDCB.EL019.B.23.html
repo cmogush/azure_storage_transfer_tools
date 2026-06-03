@@ -1,0 +1,282 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Creating Functions and Checking Formulas</title>
+        <link href="../../../CSS/Textbooks/Textbook.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="wrapper"><!-- Put all page elements inside the wrapper div!-->
+        <header>
+            <h1 id="title">Creating Functions and Checking Formulas</h1>
+                <div class="objectiveTitle">Objectives:</div>
+                <div class="objective">
+                    <ul>
+					<li>Demonstrate how to use functions in a spreadsheet.</li>
+					<li>Demonstrate using Fill to copy formulas.</li>
+					<li>Insert dynamic and static dates and time into a spreadsheet.</li>
+					<li>Describe the process of spreadsheet auditing.</li>
+					</ul>				
+                </div>	
+        </header>
+        <nav><!-- Put major navigational links here!-->
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Using Subtotals</a></li>
+                        <li><a href="#heading1">Introduction</a></li>
+						<li><a href="#heading2">Entering Functions</a></li>
+						<li><a href="#heading3">Using Fill with Functions</a></li>
+						<li><a href="#heading4">Adding Dates and Times to Spreadsheets</a></li>
+						<li><a href="#heading5">Checking Formulas for Errors</a></li>
+						<li><a href="#summary">Summary</a></li>
+                        <li><a href="#Concept Reinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+            <article><!-- Put the full text of the work inside the article element!-->
+				
+                <h2 id="heading1">Introduction</h2>
+
+				<p>Functions are built-in or prewritten formulas that are part of the Calc application. Calc includes over 350 functions to help you analyze and summarize the data in your spreadsheets. Most functions are used with numbers, but some functions can also be used with dates and times, or with text. The name of a function is often an abbreviated description of what the function does. For instance, the FV function gives the future value of an investment. Functions are usually entered in uppercase letters, although Calc will read them correctly if they are entered in lowercase. Functions can often save you time because they do much of the work of entering a complex formula for you.</p>
+				
+				
+				<p>All functions have a similar structure. If you use the right tool for entering a function, you may not have to type the entire function, but it is still worth understanding this structure for troubleshooting and error checking. As an example, review the <b>Average</b> functions shown in the following spreadsheet.</p>
+			
+				<p><a href="TB.EDCB.EL019.B.23/exampleAverageFunction.png" target="_blank"><img src="TB.EDCB.EL019.B.23/exampleAverageFunction.png"
+					width="417" height="321" alt="Example average function"></a></p>
+				<ul>
+				<li>The function begins with an equal sign (=) because it is a formula.</li>
+				<li>The name of the function follows the equal sign. If you don't know the specific name of a function, there are several ways to look up functions, which will be covered later in this lesson.</li>
+				<li>Inside the parentheses are the <b>arguments</b>. The arguments are the cells or information that you want Calc to perform the function on. The arguments can be a single cell, a range of cells, numbers, text, or even another function.</li>
+				</ul>
+				<h2 id="heading2">Entering Functions</h2>
+				<p>There are several ways to enter functions in your spreadsheet. You can use the Functions tool from the Sidebar, you can use the Function Wizard, or you can type the function using the keyboard.</p>
+				<h3>Using the Function Wizard</h3>
+				<p>Using the Function Wizard to enter a function lets you see the elements that are needed to complete the function, as well as the expected result of the function. This helps you to know if you are entering the function correctly.</p>
+				<p>To use the Function Wizard, follow these steps:</p>
+				<p>1. Click in the cell where you want the result of the function. In the following example, cell B8 is selected so that a total function can be created for the Year 1 figures</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardStep1.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardStep1.png"
+					width="312" height="294" alt="Selecting the cell for the function"></a></p>
+				<p>2. Select Insert in the menu and then click Function.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardStep2.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardStep2.png"
+					width="223" height="226" alt="Selecting Insert, Function in the menu"></a></p>
+				<p>The Function Wizard dialog box will open.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardStep2DialogBox.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardStep2DialogBox.png"
+					width="632" height="591" alt="the function wizard dialog box"></a></p>
+				<p>3. Select a Category of functions to shorten the list of available functions by clicking the drop-down. </p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardCategory.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardCategory.png"
+					width="185" height="356" alt="the category list in the function wizard dialog box"></a></p>
+				<p>You can also use the Search box to search for a function by name. In the following example, SUM has been entered into the Search box.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardSearchBox.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardSearchBox.png"
+					width="189" height="366" alt="using the search box in the function wizard dialog box"></a></p>
+				<p>4. Once you have located the desired function in the Function list, click on it to select it. In the following example, the SUM function has been selected.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardStep4.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardStep4.png"
+					width="635" height="591" alt="selecting the function in the list in the function wizard dialog box"></a></p>
+				<p>5. Click the <b>Next</b> button to advance to the next step of the Wizard.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardStep5.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardStep5.png"
+					width="297" height="174" alt="the next button in the function wizard dialog box"></a></p>
+				<p>6. The Wizard now displays an area to the right where you can enter data manually in text boxes or click the <b>Shrink</b> button to shrink the Wizard so you can select cells from the spreadsheet.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardStep6.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardStep6.png"
+					width="361" height="205" alt="adding the cells to the function wizard dialog box"></a></p>
+				
+				<p>To select cells after clicking the Shrink button, either click directly on the cell in the spreadsheet or hold down the left mouse button and drag to select the required range of cells. </p>
+				<p>When the area has been selected, click the Shrink button again to return to the Wizard. 
+				</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardShrink.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardShrink.png"
+					width="653" height="329" alt="using the shrink button of the function wizard "></a></p>
+				
+				<p>If multiple arguments are needed, select the next text box below the first and repeat the selection process for the next cell or range of cells. Repeat this process as often as required for your data.</p>
+				<p>At the bottom of the Function Wizard dialog box, you will be able to see the result of the function as you enter the cells from your spreadsheet. You'll also see the results in the Function Result text box at the top of the Wizard. 
+				</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardResultsBottom.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardResultsBottom.png"
+					width="415" height="144" alt="results at the bottom of the function wizard "></a></p>
+				<p><a href="TB.EDCB.EL019.B.23/functionWizardResultsAtTheTop.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionWizardResultsAtTheTop.png"
+					width="628" height="120" alt="results at the top of the function wizard "></a></p>
+				<p>7. When you have finished entering all the arguments for the function, click OK to accept the function and enter it to the cell. You will see the result of the function displayed in the cell on your spreadsheet.</p>
+				<p><a href="TB.EDCB.EL019.B.23/completedFunctionTx.png" target="_blank"><img src="TB.EDCB.EL019.B.23/completedFunctionTx.png"
+					width="328" height="290" alt="completed function"></a></p>
+				<p><b>Note</b> – You can also access the Function Wizard by clicking the Function Wizard tool in the Formula bar.</p>
+				<p><a href="TB.EDCB.EL019.B.23/txOnlyTheFunctionWizard.png" target="_blank"><img src="TB.EDCB.EL019.B.23/txOnlyTheFunctionWizard.png"
+					width="321" height="165" alt="accessing the Function Wizard with the tool on Formula bar "></a></p>
+				<h3>Using the Function List in the Sidebar</h3>
+				
+				<p>You can also use the Function List to create functions in Calc. You access the Function List by clicking the Functions tool in the Sidebar. In the Function List, when you highlight a function and look at the bottom of the pane, you can to see the description of that function. Once you become familiar with it, entering functions using the Function List is almost as fast as typing the function and has the advantage of not requiring you to memorize all the function names. To use this method, follow these steps:</p>
+				<p>1. Select the cell where you want the result of the function to appear. In the following example, cell B9 has been selected in order to create the average of the Year 1 figures.
+				</p>
+				<p><a href="TB.EDCB.EL019.B.23/txOnlyFunctionList.png" target="_blank"><img src="TB.EDCB.EL019.B.23/txOnlyFunctionList.png"
+					width="318" height="298" alt="selecting a cell to use the Function list"></a></p>
+				<p>2. Click on the Functions tool found in the Sidebar on the right side of the Calc window.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionListStep2.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionListStep2.png"
+					width="195" height="444" alt="The Functions tool"></a></p>
+				<p>3. The Functions pane will open, allowing you to select your desired function.</p>
+				<p><a href="TB.EDCB.EL019.B.23/theFunctionsPane.png" target="_blank"><img src="TB.EDCB.EL019.B.23/theFunctionsPane.png"
+					width="274" height="477" alt="the functions pane"></a></p>
+				<p>4. Use the drop-down at the top of the Functions pane to see the categories of functions, or even look at all of the functions. Calc has over 350 functions available for use. </p>
+				<p><a href="TB.EDCB.EL019.B.23/functionsPaneDropDown.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionsPaneDropDown.png"
+					width="235" height="254" alt="the functions pane drop down"></a></p>	
+				<p>5. Select the desired function from the list. A brief description of the function will appear at the bottom of the Function List. If necessary, drag the division between the list and the description with your mouse to increase the space for the description.</p>
+				<p><a href="TB.EDCB.EL019.B.23/selectingToday.png" target="_blank"><img src="TB.EDCB.EL019.B.23/selectingToday.png"
+					width="227" height="469" alt="making the function description area bigger"></a></p>
+				<p>6. Insert the selected function into the cell by double-clicking it or by clicking the Insert Function into calculation sheet button in the Functions list.</p>
+				<p><a href="TB.EDCB.EL019.B.23/insertedFunctionDescription.png" target="_blank"><img src="TB.EDCB.EL019.B.23/insertedFunctionDescription.png"
+					width="246" height="243" alt="making the function description area bigger"></a></p>
+				<p>The function will be inserted into your spreadsheet cell. In the following example, the Average function has been inserted into the cell.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionListInsertedFunction.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionListInsertedFunction.png"
+					width="417" height="328" alt="the inserted average function"></a></p>
+				<p>7. Enter the arguments for the function. You can type the cell references, or you can use your mouse to select them. In the following example, the cells B4:B7 are selected as the range of cells for the average function.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionLiseSelecting.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionLiseSelecting.png"
+					width="235" height="231" alt="selecting the arguments for the average function"></a></p>
+				<p>8. When you have entered the correct arguments, or range of cells for the function, click the Accept button on the Formula Bar, or press Enter to complete the formula. You should immediately see the result of your formula on your spreadsheet.</p>
+				<p><a href="TB.EDCB.EL019.B.23/functionListCompletedFunction.png" target="_blank"><img src="TB.EDCB.EL019.B.23/functionListCompletedFunction.png"
+					width="330" height="328" alt="the completed function"></a></p>
+				<h2 id="heading3">Using Fill with Functions</h2>
+				<p>When you are creating spreadsheets that contain rows or columns of similar formulas, you could enter each function using one of the methods above. However, there is a quicker way. You can use Copy and Paste to duplicate formulas and functions on your spreadsheets. You can also use the Fill feature to copy information from one cell to connected cells. Whenever you copy a formula, whether it is a function or a simple formula, Calc will automatically adjust the cell references in the formula to match the new row or column where it has been copied. To use Fill to copy a formula, follow these steps:</p>
+				<p>1. Select the cell that has the text or formula that you want to copy. You will notice a black dot at the bottom of the selected cell. This is the Fill Handle.</p>
+				<p><a href="TB.EDCB.EL019.B.23/usingfillHandle.png" target="_blank"><img src="TB.EDCB.EL019.B.23/usingfillHandle.png"
+					width="279" height="101" alt="the fill handle"></a></p>
+				<p>2. Place the mouse pointer on the fill handle. It should change to a thin cross shape. Press and drag the mouse pointer over the cells where you want the formula copied. </p>
+				<p><a href="TB.EDCB.EL019.B.23/draggingFillHandle.png" target="_blank"><img src="TB.EDCB.EL019.B.23/draggingFillHandle.png"
+					width="392" height="112" alt="Dragging the fill handle to copy the information"></a></p>
+				<p>3. Let go of the mouse pointer, and the information will be copied into the cells.</p>
+				<p><a href="TB.EDCB.EL019.B.23/usingFillCopied.png" target="_blank"><img src="TB.EDCB.EL019.B.23/usingFillCopied.png"
+					width="439" height="235" alt="the copied formula"></a></p>
+				<p>You should notice that Calc will adjust the formula relative to its new location in the spreadsheet. This is one of the benefits of creating formulas and functions using Cell References, rather than typing the actual figures into the formula.</p>
+				
+				<h2 id="heading4">Adding Dates and Times to Spreadsheets</h2>
+				<p>Calc provides you with two options when adding the date and time to a spreadsheet. By default, <b>Dynamic</b> dates and times are updated every time Calc is refreshed. This is useful if you want the current date and/or time to be displayed every time the spreadsheet is viewed or printed. <b>Static</b> dates and times will not be updated like dynamic dates and times. Once the date/or time is entered into the spreadsheet, it will not change unless you manually change it. This is useful when you are collecting data over a period of time and the date and/or time in which the data was collected is important. This section covers both of these options in the following steps.</p>
+				
+				<h3>Adding a Dynamic Date and Time</h3>
+				<p>Two Calc functions, =NOW and =TODAY can be used to add dynamic dates and times to a spreadsheet. You can enter these functions using the techniques above, either the Function Wizard of the Functions tool on the sidebar, or you can type them directly into the cell, as described below. </p>
+				<p>1. Select a cell in which the date will appear.</p>
+				<p>2. In the cell, type <b>"=TODAY()."</b> There are no arguments for this function, so do not type anything between the parentheses.</p>
+				<p><a href="TB.EDCB.EL019.B.23/theTodayFunction.png" target="_blank"><img src="TB.EDCB.EL019.B.23/theTodayFunction.png"
+					width="338" height="52" alt="entering the today function"></a></p>
+				<p>3. Press <b>Enter</b>. The current date will appear in the selected cell. This is a dynamic date and will therefore be updated to the current date every time the Calc spreadsheet refreshes, which includes each time you open or print the file.</p>
+				<p><a href="TB.EDCB.EL019.B.23/completeToday.png" target="_blank"><img src="TB.EDCB.EL019.B.23/completeToday.png"
+					width="357" height="43" alt="the completed today function"></a></p>
+				<p>4. To insert the current date and time in a spreadsheet, select the cell and type "=NOW()" into the cell. As with =TODAY, there are no arguments to type between the parentheses.</p>
+				<p><a href="TB.EDCB.EL019.B.23/theNowFunction.png" target="_blank"><img src="TB.EDCB.EL019.B.23/theNowFunction.png"
+					width="349" height="44" alt="the NOW function"></a></p>
+				<p>5. Press <b>Enter.</b> The current date and time will appear in the cell. Again, this is a dynamic date and time and will update each time the spreadsheet is accessed.</p>
+				<p><a href="TB.EDCB.EL019.B.23/nowFunctionCompleted.png" target="_blank"><img src="TB.EDCB.EL019.B.23/nowFunctionCompleted.png"
+					width="383" height="47" alt="the NOW function entered"></a></p>
+				<p><b>Note –</b> the =NOW function inserts the current date and time into the cell. The cell can then be formatted to display the time only by choosing Format, Cells from the Menu bar and selecting a time format from the Format Cells dialog box, as shown below.</p>
+				<p><a href="TB.EDCB.EL019.B.23/formattingTheTime.png" target="_blank"><img src="TB.EDCB.EL019.B.23/formattingTheTime.png"
+					width="624" height="495" alt="formatting the now result as time only"></a></p>
+				<p>In the following example, the result of the =NOW function has been formatted to display only the time.</p>
+				<p><a href="TB.EDCB.EL019.B.23/theReformattedTime.png" target="_blank"><img src="TB.EDCB.EL019.B.23/theReformattedTime.png"
+					width="373" height="42" alt="the reformatted time"></a></p>
+				<h3>Adding a Static Date and Time</h3>
+				<p>When you enter a <b>Static</b> date and/or time to your spreadsheet, it will not be updated. This is useful when you are collecting data over a period of time and the date and/or time in which the data was collected is important. You can also use keyboard shortcuts to enter either a static date or a static time:</p>
+				<p>To enter a static date into a cell, press <b>CTRL</b> + ; and press <b>Enter</b> to place the date in the cell.</p>
+				<p>To enter a static time into a cell, press <b>CTRL</b> + <b>Shift</b> + ; and press <b>Enter</b> to place the time in the cell.
+				</p>
+				<h2 id="heading5">Checking Formulas for Errors</h2>
+				<p>When you enter formulas in Calc, you may find that the result is not the calculation you expected. Instead, you may receive an error message. Calc makes it easy to find the source of errors in your formulas by identifying the cells that include the error and giving a description of the errors that have occurred. The process of examining a spreadsheet for errors in formulas is referred to as <b>auditing.</b></p>
+				<p>Sometimes the error is the result of typing the formula wrong, and sometimes it is because data changed on your spreadsheet, giving you unexpected results. The following table lists the most common error codes and what they mean.
+				</p>
+				<table>
+				<tr>
+				<th>ERROR</th>
+				<th>Description</th>
+				</tr>
+				<tr>
+				<td>
+					#####
+				</td>
+				<td>
+					Your column is not wide enough to display the value.
+				</td>
+				</tr>
+				<tr>
+				<td>
+					#VALUE!
+				</td>
+				<td>
+					The formula has the wrong type of argument, for example, it has numbers where a TRUE or FALSE is required.
+				</td>
+				</tr>
+				<tr>
+				<td>
+					#NAME?
+				</td>
+				<td>
+					The formula contains text that Calc does not recognize; such as an incorrect named range or an incorrectly typed function name.
+				</td>
+				</tr>
+				<tr>
+				<td>
+					#REF!
+				</td>
+				<td>
+					The formula refers to a cell name that does not exist.
+				</td>
+				</tr>
+				<tr>
+				<td>
+					#DIV/0!
+				</td>
+				<td>
+					This error occurs when your formula attempts to divide by zero.
+				</td>
+				</tr>
+				</table>
+				<p>An example of the error #DIV/0! is shown below.</p>
+				<p><a href="TB.EDCB.EL019.B.23/auditingFormula.png" target="_blank"><img src="TB.EDCB.EL019.B.23/auditingFormula.png"
+					width="373" height="170" alt="Formula with an error message"></a></p>
+				<p>When you see an error like this, check the Status bar at the bottom of the Calc spreadsheet window for a short description of the error.</p>
+				<p><a href="TB.EDCB.EL019.B.23/formulaError.png" target="_blank"><img src="TB.EDCB.EL019.B.23/formulaError.png"
+					width="757" height="44" alt="Status bar listing formula error"></a></p>
+				
+				
+				<h2 id="summary">Summary</h2>
+                <p>
+               Calc has over 350 functions that you can use when creating formulas in your spreadsheets. Functions are pre-written formulas and can save you time when creating formulas. You can enter function using the Function Wizard, by typing them in, or by using the Function List found in the sidebar. Once entered, functions can be copied to additional columns and rows instead of entering each similar formula. The process of checking your spreadsheet for correct formulas is auditing. Calc will indicate an incorrect formula by showing an error message to help you locate them in your spreadsheets and correct them.
+                </p>
+				
+				
+                <hr/>
+                <div class="conceptReinforcement" id="Concept Reinforcement">Concept Reinforcement</div>
+
+                <ol>
+                    <li class="crQuestion">
+                        <strong>What function is used to display the current time in a cell?</strong>
+                        <textarea id="response1" maxlength="3000"></textarea>
+                        <button class="revealButton" onclick="reveal(sampleAnsw1)">Reveal Answer</button>
+                        <div class="sampleAnswer"><div id="sampleAnsw1" style="visibility: hidden;">
+                           You can use the =NOW() function to display the time. Initially, the result will be both the date and the time, but you can then format the cell to display the time only. The result is a dynamic time.
+                        </div></div>
+                    </li>
+					<li class="crQuestion">
+                        <strong>What function is used to display the current date in a cell?</strong>
+                        <textarea id="response2" maxlength="3000"></textarea>
+                        <button class="revealButton" onclick="reveal(sampleAnsw2)">Reveal Answer</button>
+                        <div class="sampleAnswer"><div id="sampleAnsw2" style="visibility: hidden;">
+                      You can use the =TODAY() function to display the current date in a cell. The result will be a dynamic date.
+                        </div></div>
+                    </li>
+					<li class="crQuestion">
+                        <strong>What is the meaning of the error message "#NAME"?</strong>
+                        <textarea id="response3" maxlength="3000"></textarea>
+                        <button class="revealButton" onclick="reveal(sampleAnsw3)">Reveal Answer</button>
+                        <div class="sampleAnswer"><div id="sampleAnsw3" style="visibility: hidden;">
+                       This error message means that the formula contains some element or text that Calc does not recognize; such as an incorrect named range or an incorrectly typed function name.
+                        </div></div>
+                    </li>
+					<li class="crQuestion">
+                        <strong>Describe two methods you can use to enter a function into a cell.</strong>
+                        <textarea id="response4" maxlength="3000"></textarea>
+                        <button class="revealButton" onclick="reveal(sampleAnsw4)">Reveal Answer</button>
+                        <div class="sampleAnswer"><div id="sampleAnsw4" style="visibility: hidden;">
+                       Any two of the following are correct: You can enter functions by using the Function Wizard, by typing them in, or by using the Function List in the sidebar.
+                        </div></div>
+                    </li>
+                </ol>
+                <div class="answerKey" id="Answer Key"><a href="AK.EDCB.EL019.B.23.html" target="_blank">Answer Key</a></div>
+            </article>
+        </div>
+        <script src="../../../JS/Textbooks/Textbook.js"></script>
+    </body>
+</html>

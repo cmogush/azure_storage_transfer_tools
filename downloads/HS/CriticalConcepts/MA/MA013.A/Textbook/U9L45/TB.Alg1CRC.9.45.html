@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Two-Way Frequency Tables Practice</title>
+
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+
+    <link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+    <!--[if lt IE 9]>
+  <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+
+
+</head>
+
+<body>
+    <div id="wrapper">
+
+        <header>
+            <img id="courseImage" height="128" width="128" src="/HS/CriticalConcepts/Icons%20Emojis/writing_in_a_book.png" alt="pencil writing in a book" />
+            <div id="courseName">
+                <p id="title" class="boxTitle">Two-Way Frequency Tables Practice</p>
+            </div>
+        </header>
+
+
+
+        <article id="content">
+            <p>This lesson consists of three objectives, or goals, for you to reach.</p>
+            <div class="objectivesBoxGreenBorderWhiteFill">
+                <div class="objectivesTextBlack">
+                    <ol>
+                        <li>
+                            Summarize categorical, bivariate data using two-way frequency tables.
+                        </li>
+                        <li>
+                            Calculate and interpret relative frequencies in the context of the provided data.
+                        </li>
+                        <li>
+                            Recognize possible associations and trends from data displayed in a two-way frequency table.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <p>
+                The following exercises provide additional practice for each objective. Select which practice exercise
+                you need based on the objectives, or work through all of them for a comprehensive review.
+            </p>
+
+            <p>
+                Workspace is provided with each exercise to record your work. However, you may want to work through each
+                exercise in your notebook, correcting any steps as necessary based upon the solutions shown. This will
+                allow you to reference these items as you study for future assessments.
+            </p>
+
+            <!--Objective 1 button-->
+            <button class="accordion" id="heading1">Objective 1 &ndash; Summarize categorical, bivariate data using
+                two-way frequency tables.</button>
+            <!--Objective 1 panel div-->
+            <div class="panel">
+                <p>Two-way frequency tables compare two categorical variables. The categories are listed across the top
+                    of the table and down the left side.
+                    <strong>Joint frequencies</strong> are the entries in the body of the table, not including the row
+                    and column headers or the totals.
+                    <strong>Marginal frequencies</strong> are entries that contain sums, the total row and columns.
+                </p>
+
+                <div id="practiceTitle">Practice 1</div>
+                <div id="practiceProblem">
+                    <p>A veterinarian kept records of the patients they saw over the course of a week and what the
+                        primary cause of their visits were. The data they collected follows.</p>
+                    <ul>
+                        <li>
+                            <p>There where 115 visits total.</p>
+                        </li>
+                        <li>
+                            <p>40 of the appointments were for cats.</p>
+                        </li>
+                        <li>
+                            <p>One-third of the dogs' appointments were for grooming.</p>
+                        </li>
+                        <li>
+                            <p>No dogs were seen for injuries.</p>
+                        </li>
+                        <li>
+                            <p>No cats were seen for grooming.</p>
+                        </li>
+                        <li>
+                            <p>Half the cats were seen for injuries.</p>
+                        </li>
+                    </ul>
+
+                    <p>
+                        Complete the two-way frequency table based on the given information.
+                    </p>
+
+                    <table style="width: 100%; border: none; border-spacing: 0px;">
+                        <tr>
+                            <th style="width: 16%;" class="practiceBlueBoxWhiteTitle"></th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Dog</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Cat</th>
+                            <th style="width: 28%; border-right: solid 1px #ffffff; border-top: solid 1px #ffffff;" class="practiceBlueBoxWhiteTitle">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Grooming</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q1" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q2" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q3" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Injury</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q4" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q5" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q6" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Exam</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q7" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q8" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q9" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Total</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q10" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q11" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice1_Q12" class="textarea" /></td>
+                        </tr>
+                    </table>
+
+                    <p><button onclick="document.getElementById('Question1Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777; color: white;">Solution</button></p>
+
+                    <div class="sampleAnswerBox">
+                        <div style=" visibility:hidden; white-space: nowrap;" id="Question1Answer" class="sampleAnswerText">
+                            <table style="width: 100%; border: none; border-spacing: 0px;">
+                                <tr>
+                                    <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Dog</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Cat</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Total</th>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Grooming</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">25</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">25</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Injury</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">20</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">20</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Exam</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">50</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">20</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Total</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">75</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">40</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">115</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <!--End Practice 1-->
+
+                <br />
+
+                <div id="practiceTitle">Practice 2</div>
+                <div id="practiceProblem">
+                    <p>A study compared vacation destinations for families with and without children. The results are
+                        shown in a two-way frequency table.</p>
+                    <table style="width: 100%; border: none; border-spacing: 0px;">
+                        <tr>
+                            <th style="width: 22%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                            <th style="width: 26%;" class="practiceBlueBoxWhiteTitle">With Kids</th>
+                            <th style="width: 26%;" class="practiceBlueBoxWhiteTitle">Without Kids</th>
+                            <th style="width: 26%; border-top: solid 1px #ffffff; border-right: solid 1px #57aadd;" class="practiceBlueBoxWhiteTitle">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Beach</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">32</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">57</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">89</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Theme Park</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">49</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">13</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">62</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Cruise</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">26</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">62</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">88</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Total</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">107</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">132</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">239</td>
+                        </tr>
+                    </table>
+                    <p>Use the two-way frequency table to answer the following questions.</p>
+                    <ol>
+                        <li>
+                            <p>How many families total took the survey?</p>
+                        </li>
+                        <li>
+                            <p>How many families chose beach?</p>
+                        </li>
+                        <li>
+                            <p>How many families without kids chose theme park?</p>
+                        </li>
+                        <li>
+                            <p>Only considering families with kids, which was the most often chosen destination?</p>
+                        </li>
+                    </ol>
+
+                    <p><textarea maxlength="3000" id="Practice2_Q1" class="textarea"></textarea></p>
+
+                    <p><button onclick="document.getElementById('Question2Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white">Solution</button></p>
+
+                    <div class="sampleAnswerBox">
+                        <div style="visibility:hidden; white-space: nowrap;" id="Question2Answer" class="sampleAnswerText">
+                            <ol>
+                                <li>
+                                    <p>239</p>
+                                </li>
+                                <li>
+                                    <p>89</p>
+                                </li>
+                                <li>
+                                    <p>13</p>
+                                </li>
+                                <li>
+                                    <p>Theme park</p>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <!--End practice 2-->
+
+                <br />
+
+            </div>
+            <!--End objective 1-->
+
+            <!--Objective 2 button-->
+            <button class="accordion" id="heading2">
+                Objective 2 &ndash; Calculate and interpret relative frequencies in
+                the context of the provided data.
+            </button>
+            <!--Objective 2 panel div-->
+            <div class="panel">
+                <p>
+                    Two-way frequency tables give the raw data from a survey or study. Raw data is the actual numbers
+                    recorded from the responses. Two-way relative frequency tables give data as percentages, either as a
+                    percent,
+                    ratio, or decimal. Relative frequency tables provide insight relative to a category or total number
+                    of participants.
+                </p>
+
+                <p>
+                    Two-way relative whole table frequency tables compare subgroups of categories to the entire
+                    population that took the survey. Row and column conditional relative frequency tables show percent
+                    relative to one or the other categories being compared.
+                </p>
+
+                <div id="practiceTitle">Practice 3</div>
+                <div id="practiceProblem">
+                    <p>A bird-watching group took a day trip to a local nature preserve. Their observations are shown in
+                        the table.</p>
+
+                    <table style="width: 100%; border: none; border-spacing: 0px;">
+                        <tr>
+                            <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Male</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Female</th>
+                            <th style="width: 28%; border-top: solid 1px #ffffff; border-right: solid 1px #ffffff;" class="practiceBlueBoxWhiteTitle">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Cardinals</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">15</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">26</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">41</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Finches</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">21</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">7</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">28</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Sparrows</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">11</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">17</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">28</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Total</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">47</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">50</td>
+                            <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">97</td>
+                        </tr>
+                    </table>
+
+                    <br />
+
+                    <table>
+                        <tr>
+                            <td style="vertical-align:baseline;">
+                                A.
+                            </td>
+                            <td style="vertical-align:baseline;">
+                                Convert the two-way frequency table into a whole table relative frequency table. Give
+                                relative frequencies as decimals rounded to two places.
+                            </td>
+                        </tr>
+                    </table>
+
+                    <br />
+
+                    <table style="width: 100%; border: none; border-spacing: 0px;">
+                        <tr>
+                            <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Male</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Female</th>
+                            <th class="practiceBlueBoxWhiteTitle" style="width: 28%; border-top: solid 1px #ffffff; border-right: solid 1px #57aadd;">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Cardinals</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q1" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q2" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q3" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Finches</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q4" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q5" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q6" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Sparrows</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q7" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q8" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q9" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Total</td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q10" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q11" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 99%; text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q12" class="textarea" /></td>
+                        </tr>
+                    </table>
+
+                    <br />
+
+                    <p><button onclick="document.getElementById('Question3Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white">Solution</button></p>
+
+                    <div class="sampleAnswerBox">
+                        <div style="visibility:hidden; white-space: nowrap;" id="Question3Answer" class="sampleAnswerText">
+                            <p>Divide all entries by the total number in the lower right corner, 97.</p>
+
+                            <table style="width: 100%; border: none; border-spacing: 0px;">
+                                <tr>
+                                    <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Male</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Female</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Total</th>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Cardinals</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.15</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.27</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">0.42</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Finches</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.22</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.07</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">0.29</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Sparrows</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.11</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.18</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">0.29</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Total</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.48</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.52</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <br />
+
+                    <table>
+                        <tr>
+                            <td style="vertical-align:baseline;">
+                                B.
+                            </td>
+                            <td style="vertical-align:baseline;">
+                                Construct a conditional relative frequency table with respect to columns from the
+                                two-way frequency table.
+                            </td>
+                        </tr>
+                    </table>
+
+                    <br />
+
+                    <table style="width: 100%; border: none; border-spacing: 0px;">
+                        <tr>
+                            <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Male</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Female</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Cardinals</td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q13" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q14" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q15" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Finches</td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q16" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q17" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q18" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Sparrows</td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q19" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q20" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q21" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Total</td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q22" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q23" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="width: 98%; height: 1.3em; text-align: center;" maxlength="3000" id="Practice3_Q24" class="textarea" /></td>
+                        </tr>
+                    </table>
+
+                    <p><button onclick="document.getElementById('Question4Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white">Solution</button></p>
+
+                    <div class="sampleAnswerBox">
+                        <div style="visibility:hidden; white-space: nowrap;" id="Question4Answer" class="sampleAnswerText">
+                            <p>Divide all values in a column by the total for that column.</p>
+
+                            <table style="width: 100%; border: none; border-spacing: 0px;">
+                                <tr>
+                                    <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Male</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Female</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Total</th>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Cardinals</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.32</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.52</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">0.42</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Finches</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.45</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.14</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">0.29</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Sparrows</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.23</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.34</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">0.29</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Total</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">1.00</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">1.00</td>
+                                    <td class="PracticeTableGray" style="border-right: solid 1px #ffffff; text-align: center; color: black;">1.00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <br />
+
+                    <table>
+                        <tr>
+                            <td style="vertical-align:baseline;">
+                                C.
+                            </td>
+                            <td style="vertical-align:baseline;">
+                                Construct a conditional relative frequency table with respect to rows from the two-way
+                                frequency table.
+                            </td>
+                        </tr>
+                    </table>
+
+                    <br />
+
+                    <table style="width: 100%; border: none; border-spacing: 0px;">
+                        <tr>
+                            <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Male</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Female</th>
+                            <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Cardinals</td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q25" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q26" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q27" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Finches</td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q28" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q29" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q30" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Sparrows</td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q31" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q32" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q33" class="textarea" /></td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray">Total</td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q34" class="textarea" /></td>
+                            <td class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q35" class="textarea" /></td>
+                            <td style="border-right: solid 1px #ffffff;" class="PracticeTableGray"><input style="text-align: center; height: 1.3em;" maxlength="3000" id="Practice3_Q36" class="textarea" /></td>
+                        </tr>
+                    </table>
+
+                    <p><button onclick="document.getElementById('Question5Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white">Solution</button></p>
+
+                    <div class="sampleAnswerBox">
+                        <div style="visibility:hidden; white-space: nowrap;" id="Question5Answer" class="sampleAnswerText">
+                            <p>Divide each entry in a row by the total in the far right column for that row.</p>
+
+                            <table style="width: 100%; border: none; border-spacing: 0px;">
+                                <tr>
+                                    <th style="width: 16%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Male</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Female</th>
+                                    <th style="width: 28%;" class="practiceBlueBoxWhiteTitle">Total</th>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Cardinals</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.37</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.63</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Finches</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.74</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.25</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Sparrows</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.39</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.61</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                                </tr>
+                                <tr>
+                                    <td class="PracticeTableGray" style="color: black;">Total</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.48</td>
+                                    <td class="PracticeTableGray" style="text-align: center; color: black;">0.52</td>
+                                    <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <!--End practice 3-->
+
+                <br />
+            </div>
+            <!--End objective 2-->
+
+            <!--Objective 3 button-->
+            <button class="accordion" id="heading3">Objective 3 &ndash; Recognize possible associations and trends from
+                data displayed in a two-way frequency table.</button>
+            <!--Objective 3 panel div-->
+            <div class="panel">
+                <p>A two-way frequency table can reveal possible associations and trends between two groups of
+                    categorical data, or reveal that there is not an association between the variables.</p>
+
+                <div id="practiceTitle">Practice 4</div>
+                <div id="practiceProblem">
+                    <p>Students were given the opportunity to take a college entrance exam prep class in math. The
+                        school sponsoring the course wants to see if there is any association between taking the course
+                        and scoring in the top 25% of the math exam.
+                        The row conditional relative frequency table shows the results of the study.
+                    </p>
+
+                    <table style="width: 100%; border: none; border-spacing: 0px;">
+                        <tr>
+                            <th style="width: 30%;" class="practiceBlueBoxWhiteTitle">&nbsp;</th>
+                            <th style="width: 17%;" class="practiceBlueBoxWhiteTitle">Lower 25%</th>
+                            <th style="width: 17%;" class="practiceBlueBoxWhiteTitle">Middle 50%</th>
+                            <th style="width: 17%;" class="practiceBlueBoxWhiteTitle">Upper 25%</th>
+                            <th style="width: 17%;" class="practiceBlueBoxWhiteTitle">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Took course</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.10</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.57</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.33</td>
+                            <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="white-space: nowrap; color: black;">Did not take course</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.35</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.51</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.14</td>
+                            <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                        </tr>
+                        <tr>
+                            <td class="PracticeTableGray" style="color: black;">Total</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.23</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.54</td>
+                            <td class="PracticeTableGray" style="text-align: center; color: black;">0.23</td>
+                            <td class="PracticeTableGray" style="text-align: center; border-right: solid 1px #ffffff; color: black;">1.00</td>
+                        </tr>
+                    </table>
+
+                    <p>Answer the questions using the information from the table.</p>
+                    <ul>
+                        <li>
+                            <p>What percent of students who took the course did not score in the upper 25%?</p>
+                        </li>
+                        <li>
+                            <p>Does there seem to be correlation with not taking the course and grade on the exam?</p>
+                        </li>
+                        <li>
+                            <p>What is the probability that a student chosen at random would be in the middle 50% of
+                                scores?</p>
+                        </li>
+                    </ul>
+
+                    <textarea maxlength="3000" id="Practice4_Q1" class="textarea"></textarea>
+
+                    <p><button onclick="document.getElementById('Question6Answer').style.visibility='visible'; return false;" class="revealButton" style="border-radius:5px; background-color: #777777; color: white">Solution</button></p>
+
+                    <div class="sampleAnswerBox">
+                        <div style="visibility:hidden; width: auto;" id="Question6Answer" class="sampleAnswerText">
+                            <ul>
+                                <li>
+                                    <p>67% of the students who took the course did not score in the upper 25%
+                                    </p>
+                                </li>
+                                <li>
+                                    <p>Yes, it seems that higher percentage of students who did not take the course
+                                        scored in the lower 25% when compared to students who did take the course.
+                                    </p>
+                                </li>
+                                <li>
+                                    <p>There is a 54% chance that a student chosen at random scored in the middle 50% of the scores.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--End practice 4-->
+                <br />
+            </div>
+            <!--end objective 3-->
+        </article>
+        <!--end of content div-->
+
+        <div id="copyright">
+            <p>&copy; 2021 EdisonLearning, Inc. All Rights Reserved. </p>
+        </div>
+
+    </div>
+    <!--end of wrapper div-->
+
+    <script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+
+</body>
+
+</html>

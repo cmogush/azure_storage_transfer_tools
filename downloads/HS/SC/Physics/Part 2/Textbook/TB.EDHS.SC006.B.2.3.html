@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <script id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <meta charset="utf-8" />
+    <!-- Insert Lesson Title for html window-->
+    <title>Archimedes' Principle </title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Insert all page elements inside the wrapper div!-->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Archimedes' Principle </h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Bernoulli's Equation</a></li>
+						<li><a href="#heading1">Buoyancy</a></li>
+						<li><a href="#heading2">The Equation of Continuity</a></li>
+						<li><a href="#Summary">Summary</a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+		
+		
+		<h2 id="heading1">Buoyancy</h2>
+<p>Archimedes found that the forces acting on a submerged object are different at the top and the bottom of the object. This was later confirmed by Pascal's Principle which states</p>
+<p><em>"A change in the pressure of an enclosed incompressible fluid is conveyed undiminished to every part of the fluid and to the surfaces of its container."</em></p>
+<p>Pascal gave the Static Fluid Pressure as: <em>P</em> = <em>pgh </em>= r where pressure (<em>P</em>) is given in N/m<sup>2</sup>, the density (<em>&rho;</em>) in kg/m<sup>3</sup> and the height or depth (<em>h</em>) in meters.</p>
+<p>Therefore because the pressure on a unit area is proportional to the depth and <em>F</em> = <em>PA</em> = <em>pghA</em>, if the size of the area is fixed the force is also proportional to depth.</p>
+<p>Therefore if we place an object into the fluid it has downward force due to gravitational acceleration. We call this its weight. If the object sinks into the fluid only to a depth of h we can find the pressure on the object, find the area of the object and then find the upward force on the object.</p>
+<p>That volume of the fluid that is displaced has a weight defined by its density and the depth of the travel of the object. <em>F</em> = <em>PA </em>= <em>pghA</em> = <em>pg</em>(<em>hA</em>) = <em>pgV</em> where volume (<em>V</em>) = <em><u>hA</u></em>. This weight is a force; it is the force of buoyancy.</p>
+<p><strong>Example 1: Buoyancy </strong></p>
+<p>Suppose there are two balls, each with 100 cm<sup>3</sup> (cubic centimeters) of volume. One is cork and the other is glass. Each are submerged in water. They both displace 100 cm<sup>3</sup>.</p>
+<p>Density of Cork (<em>&rho;</em>) = 0.34 g/cm<sup>3</sup></p>
+<p>Density of glass (<em>&rho;</em>) = 2.58 g/cm<sup>3</sup></p>
+<p>Density of water (<em>&rho;</em>) = 1.00 g/cm<sup>3</sup></p>
+<p>The force of buoyancy acting on each object is the same because they displace the same amount of water, 100 cm<sup>3</sup>. Since the density of water is 1 g/cm<sup>3</sup>, 1 cm<sup>3</sup> of water = 1 gram of water each object have displaced 100 g of water. .</p>
+<p>The force of buoyancy: <em>F</em> = &rho;<em>gV</em> = (100 g/cm<sup>3</sup>) (9.8 m/s<sup>2</sup>) (100 cm<sup>3</sup>)</p>
+<p>Normally we would need to change all parameters to fundamental units of kilograms and meters. Here the cm factors cancel.</p>
+<p><em>F</em> = &rho;<em>gV</em> =(1 g/cm<sup>3</sup>)(9.8 m/s<sup>2</sup>)(100 cm<sup>3</sup>) = (100 g)(9.8 m/s<sup>2</sup>) = (0.1 kg)(9.8 m/s<sup>2</sup>)</p>
+<p><em>F</em> = 0.98 N</p>
+<p>Why does the cork not sink?</p>
+<p><em>F</em> = &rho;<em>gV</em> = (0.34 g/cm<sup>3</sup>)(9.8 m/s<sup>2</sup>)(100 cm<sup>3</sup>) = (34 g)(9.8 m/s<sup>2</sup>) = (0.034 kg)(9.8 m/s<sup>2</sup>)</p>
+<p><em>F</em> = 0.33 N</p>
+<p>The force due to gravitational acceleration on the cork = weight and its weight is less than the forces of buoyancy. Hence it is accelerated up, not down through a force of 0.98 N - 0.33 N = 0.65 N.</p>
+<p>Why does the glass sink?</p>
+<p><em>F</em> = &rho;<em>gV</em> =(2.58 g/cm<sup>3</sup>)(9.8 m/s<sup>2</sup>)(100 cm<sup>3</sup>) = (258 g)(9.8 m/s<sup>2</sup>) = (0.258 kg)(9.8 m/s<sup>2</sup>)</p>
+<p><em>F</em> = 2.53 N</p>
+<p>The force due to gravitational acceleration on the glass = weight and its weight is more than the forces of buoyancy. Hence it is accelerated down, not up with a force of 1.55 N.</p>
+<p>You may have noticed that we could have just used the difference in density between the cork and the water to establish the difference in force.</p>
+<p><math>
+ <mrow>
+  <mfrac>
+   <mrow>
+    <msub>
+     <mi>F</mi>
+     <mi>O</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>F</mi>
+     <mi>W</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>O</mi>
+    </msub>
+    <mi>g</mi><mi>V</mi></mrow>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>W</mi>
+    </msub>
+    <mi>g</mi><mi>V</mi></mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>O</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>W</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p>This is Archimedes' Principle:</p>
+<p><strong>Archimedes' Principle</strong>: <em>The weight of the displaced fluid is directly proportional to the volume of the displaced fluid. Therefore, of objects with equal masses, the one with the greater volume will experience a greater force of buoyancy. Hence, the object with a lower mass to volume ration (also known as density) will experience greater force of buoyancy. </em></p>
+<p><em>NOTE: This assumes that the fluid that is being displaced has uniform density. </em></p>
+<p>This is stated in several ways:</p>
+<p><math>
+ <mrow>
+  <mfrac>
+   <mrow>
+    <mtext>Weight&#x00A0;of&#x00A0;object</mtext></mrow>
+   <mrow>
+    <mtext>Weight&#x00A0;of&#x00A0;water</mtext></mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>Mass&#x00A0;of&#x00A0;object</mtext></mrow>
+   <mrow>
+    <mtext>Mass&#x00A0;of&#x00A0;water</mtext></mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>Density&#x00A0;of&#x00A0;object</mtext></mrow>
+   <mrow>
+    <mtext>Density&#x00A0;of&#x00A0;water</mtext></mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<h3>Applying Archimedes' Principle</h3>
+<p>The relationship among the forces can be defined as: The actual weight of the object &ndash; the force of buoyancy = the apparent weight of the object in the fluid. The apparent weight is what we perceive is the strength of the force due to gravity when the object is in the fluid. It seems to weigh less.</p>
+<p><em>W<sub>O</sub></em> &ndash; <em>F<sub>B</sub></em> = <em>W<sub>A</sub></em>, which can be rearranged to <em>W<sub>O </sub></em>&ndash; <em>W<sub>A</sub></em> =<em>F<sub>B</sub></em></p>
+<p>Where;</p>
+<p><em>W<sub>O</sub></em> = the object weight in newtons (N)</p>
+<p><em>W<sub>A</sub> </em>= the apparent weight of the object in newtons (N)</p>
+<p><em>F<sub>B</sub></em> = the force of buoyance in newtons (N)</p>
+<p>This states that the weight of the object minus the apparent weight = the force of buoyancy.</p>
+<p>Using <em>F</em> = <em>pg</em>(<em>hA</em>) = pgV, the formula <em>W<sub>O</sub></em> - <em>W<sub>A</sub></em> = <em>F<sub>B</sub> </em>can be expanded as:</p>
+<p><em>p</em><em><sub>O</sub></em><em>gV</em> - <em>p</em><em><sub>A</sub></em><em>gV</em> = <em>p</em><em><sub>W</sub></em><em>gV </em></p>
+<p>Where</p>
+<p><em>p<sub>O</sub></em> = the object density in kilograms per cubic meter (kg/m<sup>3</sup>)</p>
+<p><em>p<sub>A</sub></em> = the apparent density of the object in kilograms per cubic meter (kg/m<sup>3</sup>)</p>
+<p><em>p<sub>W</sub></em> = the density of water in kilograms per cubic meter (kg/m<sup>3</sup>)</p>
+<p><em>V</em> = the volume in cubic meters (m<sup>3</sup>)</p>
+<p><em>g</em> = the gravitational acceleration in meters per second squared of 9.8 m/s<sup>2</sup></p>
+<p>Removing the gravitational acceleration from all terms:</p>
+<p><em>p</em><em><sub>O</sub></em><em>V</em> - <em>p</em><em><sub>A</sub></em><em>V</em> = <em>p</em><em><sub>W</sub></em><em>V</em></p>
+<p>Also, because <em>r</em><em>V</em> =<em> m</em>, this can rewritten as: <em>m<sub>O</sub></em> &ndash; <em>m<sub>A</sub></em> = <em>p<sub>W</sub>V</em> and because the volume of water displaced is equal to the volume of the object, it becomes:</p>
+<p><em>m<sub>O</sub></em> &ndash; <em>m<sub>A</sub></em> = <em>p<sub>W</sub>V<sub>O</sub></em></p>
+<p>from which the volume of an object can be determined knowing only the true mass (or force), the apparent mass (or force) and the volume of the displaced water and the density of water 1g/cm<sup>3</sup> (1,000kg/m<sup>3</sup>).</p>
+<p><strong>Example 2: Determining Volume of Object </strong></p>
+<p>Suppose we have two balls, one is cork and the other is glass. We submerge each in water. All we are given are the forces and we are to calculate the volume of the object.</p>
+<p>&nbsp;The force of buoyancy: <em>F<sub>b</sub></em> = 980 N</p>
+<p>The weight of the cork: <em>F<sub>c</sub></em> = 333 N</p>
+<p>The apparent weight of the cork: <em>F<sub>cA</sub></em> = -647 N</p>
+<p>The weight of the glass: <em>F<sub>G</sub></em> = 2,528 N</p>
+<p>The apparent weight of the glass: <em>F<sub>GA</sub></em> =1,548N</p>
+<p>For the cork, <em>m<sub>O</sub></em> &ndash; <em>m<sub>A</sub></em> = <em>p<sub>W</sub>V<sub>O</sub></em> and solving for the mass using Newton's Second Law (<em>F </em>= <em>ma</em>):</p>
+<p><math>
+ <mrow>
+  <mi>m</mi><mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mi>F</mi>
+   <mi>a</mi>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p>With F<sub>c</sub> = 333 N, solving for the mass:</p>
+<p><math>
+ <mrow>
+  <msub>
+   <mi>m</mi>
+   <mi>c</mi>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>F</mi>
+     <mi>c</mi>
+    </msub>
+    </mrow>
+   <mi>g</mi>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mn>333</mn><mtext>&#x00A0;N</mtext></mrow>
+   <mrow>
+    <mn>9.8</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>333&#x00A0;kg</mtext><mo>&#x22C5;</mo><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+   <mrow>
+    <mtext>9</mtext><mtext>.8&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;34&#x00A0;kg</mtext></mrow>
+</math>
+</p>
+<p>With F<sub>cA</sub> = -647 N, solving for the mass:</p>
+<p><math>
+ <mrow>
+  <msub>
+   <mi>m</mi>
+   <mrow>
+    <mi>c</mi><mi>A</mi></mrow>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>F</mi>
+     <mrow>
+      <mi>c</mi><mi>A</mi></mrow>
+    </msub>
+    </mrow>
+   <mi>g</mi>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mo>&#x2212;</mo><mn>647</mn><mtext>&#x00A0;N</mtext></mrow>
+   <mrow>
+    <mn>9.8</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>-647&#x00A0;kg</mtext><mo>&#x22C5;</mo><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+   <mrow>
+    <mtext>9</mtext><mtext>.8&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;-66&#x00A0;kg</mtext></mrow>
+</math>
+</p>
+<p>From the equation: <em>m<sub>O</sub></em> &ndash; <em>m<sub>A</sub></em> = &rho;<em><sub>W</sub>V<sub>O</sub></em></p>
+<p>solving for <em>V<sub>o</sub></em> gives: <math>
+ <mrow>
+  <msub>
+   <mi>V</mi>
+   <mrow>
+    <mi>o</mi><mtext>&#x00A0;</mtext></mrow>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>m</mi>
+     <mi>o</mi>
+    </msub>
+    <mtext>&#x00A0;-&#x00A0;</mtext><msub>
+     <mi>m</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>W</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p><math>
+ <mrow>
+  <msub>
+   <mi>V</mi>
+   <mrow>
+    <mi>o</mi><mtext>&#x00A0;</mtext></mrow>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>m</mi>
+     <mi>o</mi>
+    </msub>
+    <mtext>&#x00A0;-&#x00A0;</mtext><msub>
+     <mi>m</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>W</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>34&#x00A0;kg&#x00A0;-&#x00A0;(-66&#x00A0;kg)</mtext></mrow>
+   <mrow>
+    <mtext>1,000&#x00A0;</mtext><mfrac bevelled='true'>
+     <mrow>
+      <mtext>kg</mtext></mrow>
+     <mrow>
+      <msup>
+       <mtext>m</mtext>
+       <mtext>3</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mn>100</mn><mtext>&#x00A0;kg</mtext></mrow>
+   <mrow>
+    <mtext>1,000&#x00A0;</mtext><mfrac bevelled='true'>
+     <mrow>
+      <mtext>kg</mtext></mrow>
+     <mrow>
+      <msup>
+       <mtext>m</mtext>
+       <mtext>3</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;0</mtext><msup>
+   <mrow>
+    <mtext>.1&#x00A0;m</mtext></mrow>
+   <mn>3</mn>
+  </msup>
+  </mrow>
+</math>
+</p>
+<p>For the glass: F<sub>G</sub> = 2,528 N</p>
+<p>Solving for the mass: <math>
+ <mrow>
+  <msub>
+   <mi>m</mi>
+   <mi>G</mi>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>F</mi>
+     <mi>G</mi>
+    </msub>
+    </mrow>
+   <mi>g</mi>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mn>2528</mn><mtext>&#x00A0;N</mtext></mrow>
+   <mrow>
+    <mn>9.8</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>2528&#x00A0;kg</mtext><mo>&#x22C5;</mo><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+   <mrow>
+    <mtext>9</mtext><mtext>.8&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;258&#x00A0;kg</mtext></mrow>
+</math>
+</p>
+<p>F<sub>GA</sub> = 1,548 N</p>
+<p>Solving for the mass: <math>
+ <mrow>
+  <msub>
+   <mi>m</mi>
+   <mrow>
+    <mi>G</mi><mi>A</mi></mrow>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>F</mi>
+     <mrow>
+      <mi>G</mi><mi>A</mi></mrow>
+    </msub>
+    </mrow>
+   <mi>g</mi>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mn>1548</mn><mtext>&#x00A0;N</mtext></mrow>
+   <mrow>
+    <mn>9.8</mn><mtext>&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>1548&#x00A0;kg</mtext><mo>&#x22C5;</mo><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+   <mrow>
+    <mtext>9</mtext><mtext>.8&#x00A0;</mtext><mfrac bevelled='true'>
+     <mtext>m</mtext>
+     <mrow>
+      <msup>
+       <mtext>s</mtext>
+       <mtext>2</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;158&#x00A0;kg</mtext></mrow>
+</math>
+</p>
+<p>From the equation <em>m<sub>O</sub></em> &ndash; <em>m<sub>A</sub></em> = <em>p<sub>W</sub>V<sub>O</sub></em></p>
+<p>solving for <em>V<sub>o</sub></em> gives: <math>
+ <mrow>
+  <msub>
+   <mi>V</mi>
+   <mrow>
+    <mi>o</mi><mtext>&#x00A0;</mtext></mrow>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>m</mi>
+     <mi>o</mi>
+    </msub>
+    <mtext>&#x00A0;-&#x00A0;</mtext><msub>
+     <mi>m</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>W</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  </mrow>
+</math>
+</p>
+<p><math>
+ <mrow>
+  <msub>
+   <mi>V</mi>
+   <mrow>
+    <mi>o</mi><mtext>&#x00A0;</mtext></mrow>
+  </msub>
+  <mo>=</mo><mtext>&#x00A0;</mtext><mfrac>
+   <mrow>
+    <msub>
+     <mi>m</mi>
+     <mi>o</mi>
+    </msub>
+    <mtext>&#x00A0;-&#x00A0;</mtext><msub>
+     <mi>m</mi>
+     <mi>A</mi>
+    </msub>
+    </mrow>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mi>W</mi>
+    </msub>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mtext>258&#x00A0;kg&#x00A0;-&#x00A0;(158&#x00A0;kg)</mtext></mrow>
+   <mrow>
+    <mtext>1,000&#x00A0;</mtext><mfrac bevelled='true'>
+     <mrow>
+      <mtext>kg</mtext></mrow>
+     <mrow>
+      <msup>
+       <mtext>m</mtext>
+       <mtext>3</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mrow>
+    <mn>100</mn><mtext>&#x00A0;kg</mtext></mrow>
+   <mrow>
+    <mtext>1,000&#x00A0;</mtext><mfrac bevelled='true'>
+     <mrow>
+      <mtext>kg</mtext></mrow>
+     <mrow>
+      <msup>
+       <mtext>m</mtext>
+       <mtext>3</mtext>
+      </msup>
+      </mrow>
+    </mfrac>
+    </mrow>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;0</mtext><msup>
+   <mrow>
+    <mtext>.1&#x00A0;m</mtext></mrow>
+   <mn>3</mn>
+  </msup>
+  </mrow>
+</math>
+</p>
+<h2 id="heading2">The Equation of Continuity</h2>
+<p>When a fluid is in motion, it must move in such a way that mass is conserved. Consider a steady flow through a tube that has an input end with a larger area than the output end. Because there is a steady flow there is no accumulation of mass between the entrance and the exit; i.e. the mass that enters the larger area must flow through the smaller exit area.</p>
+<p><img src="TB.EDHS.SC006.B.2.3/tube.png" alt="The image shows liquid flowing through a tube."/></p>
+<p class="caption">With a steady flow through a tube there is no accumulation of mass between the two ends.</p>
+<p><strong>At the Input </strong></p>
+<p>Volume of fluid flow at the input: <em>V </em>= <em>A<sub>i</sub>v<sub>i</sub></em>D<em>t</em></p>
+<p>Mass of fluid flow at the input: <math>
+ <mrow>
+  <mi>m</mi><mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mi>m</mi>
+   <mi>t</mi>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mi>&#x03C1;</mi><msub>
+   <mi>A</mi>
+   <mi>i</mi>
+  </msub>
+  <msub>
+   <mi>v</mi>
+   <mi>i</mi>
+  </msub>
+  <mi>&#x0394;</mi><mi>t</mi></mrow>
+</math>
+</p>
+<p><strong>At the Output </strong></p>
+<p>Volume of fluid flow at the output: <em>V </em>= <em>A<sub>o</sub>v<sub>o</sub></em>D<em>t</em></p>
+<p>Mass of fluid flow at the output: <math>
+ <mrow>
+  <mi>m</mi><mtext>&#x00A0;=&#x00A0;</mtext><mfrac>
+   <mi>m</mi>
+   <mi>t</mi>
+  </mfrac>
+  <mtext>&#x00A0;=&#x00A0;</mtext><mi>&#x03C1;</mi><msub>
+   <mi>A</mi>
+   <mi>o</mi>
+  </msub>
+  <msub>
+   <mi>v</mi>
+   <mi>o</mi>
+  </msub>
+  <mi>&#x0394;</mi><mi>t</mi></mrow>
+</math>
+</p>
+<p>Where;</p>
+<p><em>V</em> = the volume in cubic meters (m<sup>3</sup>)</p>
+<p><em>m </em>(<em>m-dot</em>) also (<em>m/t</em>) = the mass flow in kilograms per second (kg/s)</p>
+<p><em>p</em>= the fluid density in kilograms/meter<sup>3 </sup>(kg/m<sup>3</sup>)</p>
+<p><em>A<sub>i</sub></em> = the area of the opening at the input in square meters (m<sup>2</sup>)</p>
+<p><em>v<sub>i</sub></em> = the velocity of the fluid at the input in meters per second (m/s)</p>
+<p><em>A<sub>o</sub></em> = the area of the opening at the output in square meters (m<sup>2</sup>)</p>
+<p><em>v<sub>o</sub></em> = the velocity of the fluid at the output in meters per second (m/s)</p>
+<p><em>∆t </em>= the time interval in seconds (s)</p>
+<p>From the Law of Conservation of Mass, because the mass flow at the input must equal the mass flow at the output, this brings us to the continuity equation for steady one - dimensional flow.</p>
+<p>Continuity Equation (steady state flow): <em>&rho;A<sub>i</sub>v<sub>i</sub></em>D<em>t </em>= <em>A<sub>o</sub>v<sub>o</sub></em>D<em>t</em></p>
+<p>The continuity equation states that the amount of mass of the fluid that passes through the input during a time interval is equal to the amount of mass of the fluid that passes through the output during that same time interval. From this we also have the mass flow rate in kilograms per second.</p>
+<p>Mass flow (kg/s): <em>&rho;A<sub>i</sub>v<sub>i</sub></em>= <em>&rho;A<sub>o</sub>v<sub>o</sub></em></p>
+<p>This states that the speed of mass flow of the fluid through the input is equal to the speed of mass flow of the fluid through the output at a point in time.</p>
+<p>For the general situation with many inputs and many outputs the mass flow rate in kilograms per second (kg/s) is given by the general equation:</p>
+<p><em>m </em>= <em>&rho;<sub>i</sub></em><sub>1</sub><em>A<sub>i</sub></em><sub>1</sub><em>v<sub>i</sub></em><sub>1</sub> + <em>&rho;<sub>i</sub></em><sub>2</sub><em>A<sub>i</sub></em><sub>2</sub><em>v<sub>i2</sub> + &hellip;+ &rho;<sub>in</sub>A<sub>in</sub>v<sub>in</sub></em> = <em>&rho;<sub>o</sub></em><sub>1</sub><em>A<sub>o</sub></em><sub>1</sub><em>v<sub>o</sub></em><sub>1</sub> + <em>&rho;<sub>o</sub></em><sub>2</sub><em>A<sub>o</sub></em><sub>2</sub><em>v<sub>o</sub></em><sub>2</sub> +&hellip; + <em>&rho;<sub>on</sub>A<sub>on</sub>V<sub>on</sub></em></p>
+<p>This can be simplified to: <math>
+ <mrow>
+  <mi>m</mi><mtext>&#x00A0;=&#x00A0;</mtext><mstyle displaystyle='true'>
+   <munderover>
+    <mo>&#x2211;</mo>
+    <mrow>
+     <mi>n</mi><mtext>&#x00A0;=&#x00A0;1</mtext></mrow>
+    <mi>k</mi>
+   </munderover>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mrow>
+      <mi>i</mi><mi>n</mi></mrow>
+    </msub>
+    <msub>
+     <mi>A</mi>
+     <mrow>
+      <mi>i</mi><mi>n</mi></mrow>
+    </msub>
+    <msub>
+     <mi>v</mi>
+     <mrow>
+      <mi>i</mi><mi>n</mi></mrow>
+    </msub>
+    <mtext>&#x00A0;=&#x00A0;</mtext></mrow>
+  </mstyle><mstyle displaystyle='true'>
+   <munderover>
+    <mo>&#x2211;</mo>
+    <mrow>
+     <mtext>n&#x00A0;=&#x00A0;1</mtext></mrow>
+    <mi>k</mi>
+   </munderover>
+   <mrow>
+    <msub>
+     <mi>&#x03C1;</mi>
+     <mrow>
+      <mi>o</mi><mi>n</mi></mrow>
+    </msub>
+    <msub>
+     <mi>A</mi>
+     <mrow>
+      <mi>o</mi><mi>n</mi></mrow>
+    </msub>
+    <msub>
+     <mi>v</mi>
+     <mrow>
+      <mi>o</mi><mi>n</mi></mrow>
+    </msub>
+    </mrow>
+  </mstyle></mrow>
+</math>
+</p>
+<p>where:</p>
+<p><em>m </em>or (<em>m-dot</em>) mass flow rate in kilograms per second(kg/s)</p>
+<p><em>&rho;<sub>in</sub></em>(<em>&rho;<sub>on</sub>)</em> = density in kilograms per cubic meter (kg/m<sup>3</sup>) at the input(output) number "n"</p>
+<p><em>A<sub>in</sub></em>(<em>A<sub>on</sub></em>) = the area in square meters (m<sup>2</sup>) at the input (output) number "<em>n</em>"</p>
+<p><em>v<sub>in</sub></em>(<em>v<sub>on</sub></em>) = the velocity in meters per second (m/s) of flow at input (output) number "<em>n</em>"</p>
+<p>For flow where the density is uniform, the continuity equation can be rewritten to remove the density which results in a volumetric flow rate measured in cubic meters per second.</p>
+<p>Volumetric flow rate (m<sup>3</sup>/s) <em>q </em>= <em>A<sub>i</sub></em><sub>1</sub><em>v<sub>i</sub></em><sub>1</sub> + <em>A<sub>i</sub></em><sub>2</sub><em>v<sub>i2</sub> + &hellip;+ A<sub>in</sub>v<sub>in</sub></em> = <em>A<sub>o</sub></em><sub>1</sub><em>v<sub>o</sub></em><sub>1</sub> + <em>A<sub>o</sub></em><sub>2</sub><em>v<sub>o</sub></em><sub>2</sub> +&hellip; + <em>A<sub>on</sub>V<sub>on</sub></em></p>
+<p>This can be simplified to: <math>
+ <mrow>
+  <mi>q</mi><mtext>&#x00A0;=&#x00A0;</mtext><mstyle displaystyle='true'>
+   <munderover>
+    <mo>&#x2211;</mo>
+    <mrow>
+     <mi>n</mi><mtext>&#x00A0;=&#x00A0;1</mtext></mrow>
+    <mi>k</mi>
+   </munderover>
+   <mrow>
+    <msub>
+     <mi>A</mi>
+     <mrow>
+      <mi>i</mi><mi>n</mi></mrow>
+    </msub>
+    <msub>
+     <mi>v</mi>
+     <mrow>
+      <mi>i</mi><mi>n</mi></mrow>
+    </msub>
+    <mtext>&#x00A0;=&#x00A0;</mtext></mrow>
+  </mstyle><mstyle displaystyle='true'>
+   <munderover>
+    <mo>&#x2211;</mo>
+    <mrow>
+     <mtext>n&#x00A0;=&#x00A0;1</mtext></mrow>
+    <mi>k</mi>
+   </munderover>
+   <mrow>
+    <msub>
+     <mi>A</mi>
+     <mrow>
+      <mi>o</mi><mi>n</mi></mrow>
+    </msub>
+    <msub>
+     <mi>v</mi>
+     <mrow>
+      <mi>o</mi><mi>n</mi></mrow>
+    </msub>
+    </mrow>
+  </mstyle></mrow>
+</math>
+</p>
+<p>Where;</p>
+<p><em>q</em> = volume flow rate in cubic meters per second (m<sup>3</sup>/s)</p>
+<p><em>A<sub>in</sub></em>(<em>A<sub>on</sub></em>) = area in square meters (m<sup>2</sup>) at the input (output) number "n"</p>
+<p><em>v<sub>in</sub></em> (<em>v<sub>on</sub></em>) = velocity in meters per second (m/s) of flow at the input (output) number "<em>n</em>"</p>
+
+
+            <h2 id="ConceptReinforcement"><em>Concept Reinforcement</em></h2>
+            <ol>
+                <li>
+                    <p>State Archimedes' Principle
+</p>
+                    <p><textarea id="response1" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Explain how to apply Archimedes' Principle to buoyancy. 
+</p>
+                    <p><textarea id="response2" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Explain how to apply Archimedes' Principle to determining volumes. 
+
+
+</p>
+                    <p><textarea id="response3" maxlength="3000"></textarea></p>
+                </li>
+		
+            </ol>
+
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

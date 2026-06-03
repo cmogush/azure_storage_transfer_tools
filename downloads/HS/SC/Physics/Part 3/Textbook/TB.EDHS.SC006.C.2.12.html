@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <script id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <meta charset="utf-8" />
+    <!-- Insert Lesson Title for html window-->
+    <title>Electric Power</title>
+    <link href="/HS/CSS/Textbooks/Textbook.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Insert all page elements inside the wrapper div!-->
+    <div id="wrapper">
+        <header>
+            <h1 id="title">Electric Power</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Jump To...</a>
+                    <ul>
+                        <li><a href="#title">Electric Power</a></li>
+                        <li><a href="#heading1">Factors</a></li>
+                        <li><a href="#heading2">Resistivity and Resistance</a></li>
+                        <li><a href="#ConceptReinforcement">Concept Reinforcement</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+
+            <h2 id="heading1"><em>Factors</em></h2>
+            <p><strong>Voltage</strong> is the difference in electrical potential energy. Voltage has units of volts where 1 volt = 1 joule/coulomb (1 V = 1 J/C).</p>
+            <p><strong>Current</strong> is flow rate of charge and has units of amperes, where 1 ampere = 1 coulomb/second (1 A = 1 C/s).</p>
+            <p><strong>Resistance</strong> is a measure of the resistivity of the material and has units of ohms (&ohm;), where 1 ohm = 1 volt/ampere (1 &ohm; = 1 V/A).</p>
+            <p><strong>Power</strong> is a measure of the rate at which work is done, or the rate at which energy is used, and has the unit of watts, which equals 1 joule/second (1 W = 1 J/s).</p>
+            <div style="width: 800px; font-size:80%; text-align:center;">
+                <img width="800px;" height="380" src="TB.EDHS.SC006.C.2.12/TBimage1.png"
+                    alt="Image shows a circle divided into four quadrants for all four electrical quantities. These quadrants are divided into three sections for equations that relate two of the three other quantities." />
+                    <p class="caption">Each quantity can be found by an equation that relates two of the other three quantities.</p>
+            </div>
+            <p>Power = voltage &times; current (<em>P</em> = <em>IV</em>); and because voltage = current &times; resistance (<em>V</em> = <em>IR</em>), it can be restated to:</p>
+            <p>Power = current<sup>2</sup> &times; resistance; <em>P</em> = <em>I</em><sup>2</sup><em>R</em>; and because current = voltage/resistance (<math> <mrow> <mi>I</mi><mo>=</mo><mfrac> <mi>V</mi> <mi>R</mi> </mfrac> </mrow> </math>) the power formula can be restated to: </p>
+            <p>Power = voltage<sup>2</sup>/resistance; <math> <mrow> <mi>P</mi><mo>=</mo><mfrac> <mrow> <msup> <mi>V</mi> <mn>2</mn> </msup> </mrow> <mi>R</mi> </mfrac> </mrow> </math></p>
+
+            <p><strong>Example 1</strong></p>
+            <p>The lamp is a 120 Watt. If the voltage is 120 V, what is the current?</p>
+            <p>From <em>P</em> = <em>VI</em> and solving for current:</p>
+            <p><math> <mrow> <mi>I</mi><mo>=</mo><mfrac> <mi>P</mi> <mi>V</mi> </mfrac> <mo>=</mo><mfrac> <mrow> <mn>120</mn><mtext>&#x00A0;W</mtext></mrow> <mrow> <mn>120</mn><mtext>&#x00A0;V</mtext></mrow> </mfrac> <mo>=</mo><mn>1</mn><mtext>&#x00A0;A</mtext></mrow> </math> </p>
+            <p>If there are two of these lamps in parallel, what total current must be supplied by the battery?</p>
+            <p>Each lamp requires 1 Ampere of current. In a parallel setup, the currents are additive. Therefore <em>I<sub>1</sub></em> + <em>I<sub>2</sub></em> = 1 A + 1 A = 2 A.</p>
+            
+            <p><strong>Example 2</strong></p>
+            <p>The voltage supplied is 120 V and the resistance of the instruments is 144 &ohm;. How many watts of power are produced?</p>
+            <p><math> <mrow> <mi>P</mi><mo>=</mo><mfrac> <mrow> <msup> <mi>V</mi> <mn>2</mn> </msup> </mrow> <mi>R</mi> </mfrac> <mo>=</mo><mfrac> <mrow> <msup> <mrow> <mo stretchy='false'>(</mo><mn>120</mn><mtext>&#x00A0;V</mtext><mo stretchy='false'>)</mo></mrow> <mn>2</mn> </msup> </mrow> <mrow> <mo stretchy='false'>(</mo><mn>144</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi><mtext>)(0</mtext><mtext>.5)</mtext></mrow> </mfrac> <mo>=</mo><mfrac> <mrow> <mn>14</mn><mo>,</mo><mn>400</mn><msup> <mrow> <mtext>&#x00A0;V</mtext></mrow> <mn>2</mn> </msup> </mrow> <mrow> <mn>77</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </mfrac> <mo>=</mo><mn>200</mn><mtext>&#x00A0;W</mtext></mrow> </math> </p>
+            <p>If we reduce the resistance so it is &frac12; this value, what is the power produced?</p>
+
+            <p><strong>Example 3</strong></p>
+            <p>You have a circuit with a voltage of 400 V which is producing 4,000 W of power. What is the current?</p>
+            <p>From <em>P</em> = <em>VI</em> and solving for current:</p>
+            <p><math> <mrow> <mi>I</mi><mo>=</mo><mfrac> <mi>P</mi> <mi>V</mi> </mfrac> <mo>=</mo><mfrac> <mrow> <mn>4000</mn><mtext>&#x00A0;W</mtext></mrow> <mrow> <mn>400</mn><mtext>&#x00A0;V</mtext></mrow> </mfrac> <mo>=</mo><mn>10</mn><mtext>&#x00A0;A</mtext></mrow> </math> </p>
+
+            <p><strong>Example 4</strong></p>
+            <p>You have a circuit with a voltage of 400 V, which is producing 4,000 W of power across each of two parallel resistors of the same size. The total wattage is 8,000 W. What is the current?</p>
+            <p>From Kirchhoff's Loop rule, you know that the voltage drop across each resistor in a parallel configuration is the same as the voltage supplied, which equals 400 V. If each resistor is producing 4,000 W, you can find the resistance or the current easily using <em>P</em> = <em>VI</em>.</p>
+            <p>Solving for the current: <math> <mrow> <mi>I</mi><mo>=</mo><mfrac> <mi>P</mi> <mi>V</mi> </mfrac> <mo>=</mo><mfrac> <mrow> <mn>4000</mn><mtext>&#x00A0;W</mtext></mrow> <mrow> <mn>400</mn><mtext>&#x00A0;V</mtext></mrow> </mfrac> <mo>=</mo><mn>10</mn><mtext>&#x00A0;A</mtext></mrow> </math> in each component.</p>
+            <p>To solve for the resistance of the component, you use Ohm's Law of <em>V</em> = <em>IR</em> and solve for the resistance: <math> <mrow> <mi>R</mi><mo>=</mo><mfrac> <mi>V</mi> <mi>I</mi> </mfrac> <mo>=</mo><mfrac> <mrow> <mn>400</mn><mtext>&#x00A0;V</mtext></mrow> <mrow> <mn>10</mn><mtext>&#x00A0;A</mtext></mrow> </mfrac> <mo>=</mo><mn>40</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi></mrow> </math> </p>
+
+            <p><strong>Example 5</strong></p>
+            <p>The component has a resistance of 10 Ω and the power produced is 160 W (watts). What is the voltage that is applied? What is the current?</p>
+            <p>From <em>P</em> = <em>VI</em> and <em>V</em> = <em>IR</em> you solve for power; <math> <mrow> <mi>P</mi><mo>=</mo><mfrac> <mrow> <msup> <mi>V</mi> <mn>2</mn> </msup> </mrow> <mi>R</mi> </mfrac> </mrow> </math> </p>
+            <p>Then solving for the voltage: <em>V</em><sup>2</sup> = <em>PR</em> and <math> <mrow> <mi>V</mi><mo>=</mo><msqrt> <mrow> <mi>P</mi><mi>R</mi></mrow> </msqrt> </mrow> </math> </p>
+            <p><math> <mrow> <mi>V</mi><mo>=</mo><msqrt> <mrow> <mi>P</mi><mi>R</mi></mrow> </msqrt> <mo>=</mo><msqrt> <mrow> <mo stretchy='false'>(</mo><mn>160</mn><mtext>&#x00A0;W</mtext><mo stretchy='false'>)</mo><mo stretchy='false'>(</mo><mn>10</mn><mtext>&#x00A0;</mtext><mi>&#x03A9;</mi><mtext>)</mtext></mrow> </msqrt> <mo>=</mo><msqrt> <mrow> <mn>1600</mn><msup> <mrow> <mtext>&#x00A0;V</mtext></mrow> <mn>2</mn> </msup> </mrow> </msqrt> <mo>=</mo><mn>40</mn><mtext>&#x00A0;V</mtext></mrow> </math> </p>
+            <p><math> <mrow> <mi>I</mi><mo>=</mo><mfrac> <mi>P</mi> <mi>V</mi> </mfrac> <mo>=</mo><mfrac> <mrow> <mn>160</mn><mtext>&#x00A0;W</mtext></mrow> <mrow> <mn>40</mn><mtext>&#x00A0;V</mtext></mrow> </mfrac> <mo>=</mo><mn>4</mn><mtext>&#x00A0;A</mtext></mrow> </math> </p>
+            
+
+            <h2 id="ConceptReinforcement"><em>Concept Reinforcement</em></h2>
+            <ol>
+                <li>
+                    <p>Define power in terms of electricity.</p>
+                    <p><textarea id="response1" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Define the formulas that relate the four quantities in electricity.</p>
+                    <p><textarea id="response2" maxlength="3000"></textarea></p>
+                </li>
+                <li>
+                    <p>Solve for the power:</p>
+                    <ol type="A">
+                        <li>
+                            <p>Voltage = 100 V, Current = 10 A</p>
+                            <p><textarea id="response3" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Voltage = 160 V, <em>R</em> = 10 &ohm;</p>
+                            <p><textarea id="response4" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Current = 20 A and Resistance = 15 &ohm;</p>
+                            <p><textarea id="response5" maxlength="3000"></textarea></p>
+                        </li>
+                    </ol>
+                </li>
+                <li>
+                    <p>Solve for Voltage:</p>
+                    <ol type="A">
+                        <li>
+                            <p>Power = 1000 W, <em>R</em> = 1000 &ohm;</p>
+                            <p><textarea id="response6" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Current = 15 A, Resistance = 150 &ohm;</p>
+                            <p><textarea id="response7" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Current = 10 A, Power = 2000 W</p>
+                            <p><textarea id="response8" maxlength="3000"></textarea></p>
+                        </li>
+                    </ol>
+                </li>
+                <li>
+                    <p>Solve for Resistance:</p>
+                    <ol type="A">
+                        <li>
+                            <p>Power = 100 W, Voltage = 200 V</p>
+                            <p><textarea id="response9" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Power = 1200 W, Current = 6 A</p>
+                            <p><textarea id="response10" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Voltage squared (<em>V</em><sup>2</sup>) = 10,000 V<sup>2</sup>, Power = 100 W</p>
+                            <p><textarea id="response11" maxlength="3000"></textarea></p>
+                        </li>
+                    </ol>
+                </li>
+                <li>
+                    <p>Solve for current:</p>
+                    <ol type="A">
+                        <li>
+                            <p>Power = 100 W, Voltage = 10 V</p>
+                            <p><textarea id="response12" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Power = 250 W, Resistance = 2.5 &ohm;</p>
+                            <p><textarea id="response13" maxlength="3000"></textarea></p>
+                        </li>
+                        <li>
+                            <p>Voltage = 160 V, Resistance = 10 &ohm;</p>
+                            <p><textarea id="response14" maxlength="3000"></textarea></p>
+                        </li>
+                    </ol>
+                </li>
+            </ol>
+
+        </article>
+    </div>
+    <script src="/HS/JS/Textbooks/Textbook.js"></script>
+</body>
+
+</html>

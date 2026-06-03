@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Bar Charts Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>
+        try {
+            Typekit.load({
+                async: true
+            });
+        } catch (e) { }
+    </script>
+    <link rel="stylesheet" href="https://mediacdn.harrisdigitallearning.com/HS/textBook/style.css">
+    <!--<link href="/HS/textBook/style.css" rel="stylesheet" />-->
+</head>
+
+<body>
+    <div class="mainOuter">
+        <div class="mainInner">
+            <div class="titleDiv">
+                <table class="titleAndIcon">
+                    <tr>
+                        <td class="courseImageTD"> <img id="courseImagePNG" alt="" /> </td>
+                        <td class="lessonTitleText"> Bar Charts Practice </td>
+                    </tr>
+                </table>
+                <p id="lessonIntro">
+                    The following review activities provide additional practice for each objective. Choose the objective
+                    you need to practice, or work through all of the activities for a complete review.
+                </p>
+            </div>
+            <button onclick="togglePanel('panel1', 'toggleButton1')" id="toggleButton1" class="collapsed">
+                <span class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 1
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Interpret data represented in a bar chart.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span>
+            </button>
+            <div class="objectivePanelDiv" id="panel1">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p>
+                        A bar chart is a data display that shows either the frequencies or percentages for different
+                        categories in an observation, survey, or study. The bars can run horizontally or vertically; bar
+                        charts are especially useful for categorical data. The heights of the columns in a bar chart
+                        indicate the relative frequency or percentage of the entire sample for each category.
+                    </p>
+                    <p>Read the following problem.</p>
+                    <blockquote>
+                        <p>A random sample of high school students were asked how they traveled to and from school each
+                            day. The results are shown in the following bar chart. </p>
+                        <div class="caption" style="width: 500px; max-width: 100%; margin: auto;">
+                            <p><img style="width: 500px; height: auto;" src="TB.EDHS.ALG1.MA.X.6.64/01.png"
+                                    alt="A bar chart showing the number of students that walk, bike, ride a bus, or drive to school daily. 12 students walk, 26 ride a bike, 67 take the bus, and 45 drive." />
+                            </p>
+                        </div>
+                    </blockquote>
+                    <p>Read each statement in the first column of the table carefully, referring to the bar chart. Then
+                        decide if each statement is true or false. </p>
+                    <p>
+                    <table class="lessonTable" cellpadding="10"
+                        style="width: 900px; max-width: 100%; border: none; border-spacing: 0;">
+                        <tr>
+                            <th
+                                style="width: 57%; font-size: 16pt; border-right: solid 2px #ffffff; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; border-radius: 5px 0px 0px 0px;">
+                                Statement
+                            </th>
+                            <th
+                                style="width: 18%; font-size: 16pt; border-right: solid 2px #ffffff; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; white-space: nowrap;">
+                                True or False?
+                            </th>
+                            <th
+                                style="width: 25%; font-size: 16pt; background-color: #00abeb; color: #ffffff; text-shadow: 1px 1px 1px #333; padding: 10px 5px 3px 5px; text-align: center; border-radius: 0px 5px 0px 0px; white-space: nowrap;">
+                                Check Your Work
+                            </th>
+                        </tr>
+                        <tr name="row1">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    There were 147 responses to this survey.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001A" name="trueFalse001A" value="trueFalse001A" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001A" name="trueFalse001A" value="trueFalse001A" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse001AAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse001AAnswer">
+                                        False
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr name="blankRow">
+                            <td colspan="3" style="padding: 0;"> &nbsp; </td>
+                        </tr>
+                        <tr name="row2">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    The most common way to get to school is the bus.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001B" name="trueFalse001B" value="trueFalse001B" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001B" name="trueFalse001B" value="trueFalse001B" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse001BAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse001BAnswer">
+                                        True
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr name="blankRow">
+                            <td colspan="3" style="padding: 0;"> &nbsp; </td>
+                        </tr>
+                        <tr name="row3">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    More people drive to school than walk or bike combined.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001C" name="trueFalse001C" value="trueFalse001C" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001C" name="trueFalse001C" value="trueFalse001C" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse001CAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse001CAnswer">
+                                        True
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr name="blankRow">
+                            <td colspan="3" style="padding: 0;"> &nbsp; </td>
+                        </tr>
+                        <tr name="row4">
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <p style="text-align: left;">
+                                    The least common mode of transportation to school is a bike.
+                                </p>
+                            </td>
+                            <td rowspan="2"
+                                style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                                <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001D" name="trueFalse001D" value="trueFalse001D" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> True </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span
+                                                style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                                Choice. </span>
+                                            <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                                id="trueFalse001D" name="trueFalse001D" value="trueFalse001D" />
+                                        </td>
+                                        <!-- answerChoice -->
+                                        <td style="font-size: 12pt;"> False </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;"> <button
+                                    onclick="document.getElementById('trueFalse001DAnswer').style.visibility='visible'; return false;"
+                                    style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                    Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse001DAnswer">
+                                        False
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- p1brow# 5-20 -->
+                        <tr name="row5">
+                        <tr>
+                            <td style="padding: 0px;" colspan="3">
+                                &nbsp;
+                            </td>
+                        </tr>
+                        <td rowspan="2"
+                            style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                            <p style="text-align: left;">
+                                Approximately 30% of the students drive to school.
+                            </p>
+                        </td>
+                        <td rowspan="2"
+                            style="background-color: #f7f7f7; border-right: solid 2px #00abeb; font-size: 12pt;">
+                            <table border="0" cellspacing="0" cellpadding="5" style="margin: auto;">
+                                <tr>
+                                    <td>
+                                        <span
+                                            style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                            Choice. </span>
+                                        <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                            id="trueFalse001E" name="trueFalse001E" value="trueFalse001E" />
+                                    </td>
+                                    <!-- answerChoice -->
+                                    <td style="font-size: 12pt;"> True </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span
+                                            style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;">
+                                            Choice. </span>
+                                        <input style="width: 20px; height: 20px; margin-left: -10px;" type="radio"
+                                            id="trueFalse001E" name="trueFalse001E" value="trueFalse001E" />
+                                    </td>
+                                    <!-- answerChoice -->
+                                    <td style="font-size: 12pt;"> False </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td style="background-color: #f7f7f7; text-align: center; font-size: 12pt;">
+                            <button
+                                onclick="document.getElementById('trueFalse001EAnswer').style.visibility='visible' ; return false;"
+                                style="border: none; padding: 5px; border-radius:5px; background-color: #777777; color: #ffffff; font-size: 12pt;">
+                                Solution
+                            </button>
+                        </td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #f7f7f7; font-size: 12pt;">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px">
+                                    <div style="visibility: hidden; border-radius: 5px; padding: 5px; text-align: center;"
+                                        id="trueFalse001EAnswer">
+                                        True
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                    </p>
+                </div>
+            </div> <button onclick="togglePanel('panel2', 'toggleButton2')" id="toggleButton2" class="collapsed"> <span
+                    class="toggle-text">
+                    <table class="objectiveButtonBar">
+                        <tr>
+                            <td class="objectiveNumber">
+                                Objective 2
+                            </td>
+                            <td rowspan="2" class="symbolToggle">
+                                <span class="toggle-sign expanded">&minus;</span>
+                                <span class="toggle-sign collapsed">&plus;</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="objectiveText">
+                                Create a bar chart to represent a given data set.
+                            </td>
+                        </tr>
+                    </table> <br>
+                </span> </button>
+            <div class="objectivePanelDiv" id="panel2">
+                <div class="toggleSquare"></div>
+                <div class="objectivePanelContent">
+                    <p style="margin-bottom: 0;">
+                        You can create a bar chart by hand or by using technology. Consider the following when
+                        constructing a bar chart, regardless of your chosen method.
+                    </p>
+                    <ul style="margin-top: 3px;">
+                        <li style="padding: 4px;">Decide if you want the bars to run horizontally or vertically.</li>
+                        <li style="padding: 4px;">Determine what each axis represents.</li>
+                        <li style="padding: 4px;">Determine appropriate axis scaling and units for the problem. Always
+                            start from zero!</li>
+                        <li style="padding: 4px;">Add columns to the chart for each category. Labeling each bar with
+                            the data (either frequency or percentage) is helpful.</li>
+                        <li style="padding: 4px;">Add a title and axis titles.</li>
+                    </ul>
+                    <p>Read the following problem</p>
+                    <blockquote>
+                        <p>A sample of middle school students were asked their favorite cartoon. The results are shown
+                            in the following table.</p>
+                        <p>
+                        <table class="lessonTable" border="0" cellspacing="0" cellpadding="10"
+                            style="width: 900px; max-width: 100%;">
+                            <tbody>
+                                <tr>
+                                    <th
+                                        style="width: 25%; padding: 10px 10px 5px 10px; color: #ffffff; text-shadow: 1px 1px 1px #333; font-weight: bold; background-color: #00abeb; border-radius: 5px 0px 0px 0px; text-align: center; border-right: solid 2px #ffffff; font-size: 12pt;">
+                                        Cartoon
+                                    </th>
+                                    <th
+                                        style="width: 25%; padding: 10px 10px 5px 10px; color: #ffffff; text-shadow: 1px 1px 1px #333; font-weight: bold; background-color: #00abeb; border-radius: 0px 5px 0px 0px; text-align: center; font-size: 12pt;">
+                                        Frequency
+                                    </th>
+                                </tr>
+                                <tr name="blueRow">
+                                    <td
+                                        style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt; vertical-align: top;">
+                                        SpongeBub
+                                    </td>
+                                    <td
+                                        style="text-align: center; background-color: #ddf1ff; font-size: 12pt; vertical-align: top;">
+                                        22
+                                    </td>
+                                </tr>
+                                <tr name="whiteRow">
+                                    <td
+                                        style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt; vertical-align: top;">
+                                        Family Man
+                                    </td>
+                                    <td
+                                        style="text-align: center; background-color: #ffffff; font-size: 12pt; vertical-align: top;">
+                                        18
+                                    </td>
+                                </tr>
+                                <tr name="blueRow">
+                                    <td
+                                        style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt; vertical-align: top;">
+                                        The Sampsons
+                                    </td>
+                                    <td
+                                        style="text-align: center; background-color: #ddf1ff; font-size: 12pt; vertical-align: top;">
+                                        26
+                                    </td>
+                                </tr>
+                                <tr name="whiteRow">
+                                    <td
+                                        style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt; vertical-align: top;">
+                                        Rob's Burgers
+                                    </td>
+                                    <td
+                                        style="text-align: center; background-color: #ffffff; font-size: 12pt; vertical-align: top;">
+                                        31
+                                    </td>
+                                </tr>
+                                <tr name="blueRow">
+                                    <td
+                                        style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt; vertical-align: top;">
+                                        Mick & Shorty
+                                    </td>
+                                    <td
+                                        style="text-align: center; background-color: #ddf1ff; font-size: 12pt; vertical-align: top;">
+                                        13
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        </p>
+                    </blockquote>
+                    <p>Construct a bar chart that represents the data in the table. Your bars should represent
+                        percentages, not frequencies. You may construct your bar chart by hand or using a technology of
+                        your choice. When you are done, reveal the answer to check your work.</p>
+                    <p style="text-align: center;"> <button
+                            onclick="document.getElementById('Question002Answer').style.visibility='visible'; return false;"
+                            style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button>
+                    </p>
+                    <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 12pt;">
+                        <div style="visibility: hidden" id="Question002Answer">
+                            <p> First, convert the frequencies into percentages. The sum of the frequencies is 110. </p>
+                            <p>
+                            <table class="lessonTable" border="0" cellspacing="0" cellpadding="5"
+                                style="width: 900px; max-width: 100%;">
+                                <tr>
+                                    <th
+                                        style="font-size: 12pt; width: 33%; padding: 10px 10px 5px 10px; color: #fff; font-weight: bold; background-color: #4c4c4c; border-radius: 5px 0px 0px 0px; text-align: center; border-right: solid 2px #fff;">
+                                        Cartoon
+                                    </th>
+                                    <th
+                                        style="font-size: 12pt; width: 33%; padding: 10px 10px 5px 10px; color: #fff; font-weight: bold; background-color: #4c4c4c; border-radius: 0px 0px 0px 0px; text-align: center; border-right: solid 2px #fff;">
+                                        Frequency
+                                    </th>
+                                    <th
+                                        style="font-size: 12pt; width: 33%; padding: 10px 10px 5px 10px; color: #fff; font-weight: bold; background-color: #4c4c4c; border-radius: 0px 5px 0px 0px; text-align: center;">
+                                        Percent
+                                    </th>
+                                </tr>
+                                <tr name="greyRow">
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        SpongeBub
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        22
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; vertical-align: top;">
+                                        (22 ÷ 110) &times; 100 = 20%
+                                    </td>
+                                </tr>
+                                <tr name="whiteRow">
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #fff; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        Family Man
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #fff; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        18
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #fff; vertical-align: top;">
+                                        (18 ÷ 110) &times; 100 = 16%
+                                    </td>
+                                </tr>
+                                <tr name="greyRow">
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        The Sampsons
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        26
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; vertical-align: top;">
+                                        (26 ÷ 110) &times; 100 = 24%
+                                    </td>
+                                </tr>
+                                <tr name="whiteRow">
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #fff; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        Rob's Burgers
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #fff; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        31
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #fff; vertical-align: top;">
+                                        (31 ÷ 110) &times; 100 = 28%
+                                    </td>
+                                </tr>
+                                <tr name="greyRow">
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        Mick & Shorty
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; border-right: solid 2px #4c4c4c; vertical-align: top;">
+                                        13
+                                    </td>
+                                    <td
+                                        style="font-size: 12pt; text-align: center; background-color: #ddd; vertical-align: top;">
+                                        (13 ÷ 110) &times; 100 = 12%
+                                    </td>
+                                </tr>
+                            </table>
+                            </p>
+                            <p>The following is the completed bar chart.</p>
+                            <div class="caption" style="width: 500px; max-width: 100%; margin: auto;">
+                            <p><img style="width: 500px; height: auto;" src="TB.EDHS.ALG1.MA.X.6.64/02.png" alt="A horizontal bar chart that compares middle schoolers' favorite cartoons. 12 percent chose Mick and Shorty, 28 percent chose Rob's Burgers, 24 percent chose The Sampsons, 16 percent chose Family Man, and 20 percent chose SpongeBub." /></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer id="copyright2024"></footer>
+    <link rel="stylesheet" href="https://mediacdn.harrisdigitallearning.com/HS/textBook/style.css">
+    <!--<link href="/HS/textBook/style.css" rel="stylesheet" />-->
+    <script src="https://mediacdn.harrisdigitallearning.com/HS/textBook/script.js"></script>
+    <!--<script src="/HS/textBook/script.js"></script>-->
+</body>
+
+</html>

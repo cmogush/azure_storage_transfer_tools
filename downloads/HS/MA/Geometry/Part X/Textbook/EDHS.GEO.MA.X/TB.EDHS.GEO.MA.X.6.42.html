@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>Interior Angles of Polygons Practice</title>
+    <script src="https://use.typekit.net/eaw4uex.js"></script>
+    <script>try { Typekit.load({ async: true }); } catch (e) { }</script> <!-- live  -->
+    <link href="/HS/CriticalConcepts/CSS/Textbook_CriticalConcepts.css" rel="stylesheet" />
+         <!--[if lt IE 9]> <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script> <![endif]-->
+</head>
+
+<body>
+    <div id="wrapper">
+        <header> <img id="courseImage" height="128" width="128" src="https://mediacdn.harrisdigitallearning.com/MS/CourseSyllabi/imgs/ContentIcons/OpenBook.png" style="padding: 4px; background-color: #ffffff;" />
+            <div id="courseName">
+                <p id="title" class="boxTitle">Interior Angles of Polygons Practice</p>
+            </div>
+        </header>
+        <article id="content">
+            <p>This lesson consists of three objectives:</p>
+            <div class="objectivesBoxGreenBorderWhiteFill">
+                <div class="objectivesTextBlack">
+                    <ol>
+                        <li> Develop a formula for the sum of the interior angle measures of a polygon informally. </li>
+                        <li> Find interior angle measures of a polygon. </li>
+                        <li> Solve problems involving the angles of a polygon. </li>
+                    </ol>
+                </div>
+            </div>
+            <p> The following review activities provide additional practice for each objective. Select the objective you need to practice, or work through all of the activities for a comprehensive review. </p>
+            <p>Workspace is provided with each exercise to record your work. However, you may want to work through each exercise in your notebook, correcting any steps as necessary based on the solutions shown. This will allow you to reference these items as you study for future assessments.</p> <!--Objective 1 Button--> <button class="accordion">Objective 1 &ndash; Develop a formula for the sum of the interior angle measures of a polygon informally.</button> <!--Object 1 Panel div-->
+            <div class="panel">
+                <p> The sum of the interior angle measures of an <i>n</i>-sided polygon can be found with a formula. The derivation of the formula is based on dividing a polygon into triangles formed by the polygon's diagonals. </p>
+                <p><u><b>Practice 1</b></u></p>
+                <p>Complete the following statement.</p>
+                <blockquote> The formula for the sum of the interior angle measures of an <i>n</i>-sided polygon is developed from the ____________ theorem and the ____________ of a polygon. </blockquote>
+                <p><textarea maxlength="3000" id="practice_1_text1" style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;"> <button onclick="document.getElementById('Question001Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question001Answer">
+                        <p> The formula for the sum of the interior angle measures of an <i>n</i>-sided polygon is developed from the triangle sum theorem and the diagonals of a polygon. </p>
+                    </div>
+                </div>
+                <p><u><b>Practice 2</b></u></p>
+                <p>The table shows the number of sides of different polygons and the number of triangles that they can be divided into if all the diagonals are drawn from a common vertex of the polygon. </p> <!-- ADJUST TABLE WIDTH, COLUMN WIDTHS, TEXT-ALIGN, VERTICAL-ALIGN AS NECESSARY TO SUIT CONTENT -->
+                <p>
+                <table border="0" cellspacing="0" cellpadding="10" style="width: 900px; max-width: 100%;">
+                    <tbody>
+                        <tr>
+                            <th style="width: 25%; padding: 10px 10px 5px 10px; color: #ffffff; font-weight: bold; background-color: #00abeb; border-radius: 5px 0px 0px 0px; text-align: center; border-right: solid 2px #ffffff; font-size: 12pt;"> </th>
+                            <th style="width: 25%; padding: 10px 10px 5px 10px; color: #ffffff; font-weight: bold; background-color: #00abeb; border-radius: 0px 0px 0px 0px; text-align: center; border-right: solid 2px #ffffff; font-size: 12pt;"> Number of Sides </th>
+                            <th style="width: 25%; padding: 10px 10px 5px 10px; color: #ffffff; font-weight: bold; background-color: #00abeb; border-radius: 0px 0px 0px 0px; text-align: center; border-right: solid 2px #ffffff; font-size: 12pt;"> Number of Triangles </th>
+                            <th style="width: 25%; padding: 10px 10px 5px 10px; color: #ffffff; font-weight: bold; background-color: #00abeb; border-radius: 0px 5px 0px 0px; text-align: center; font-size: 12pt;"> Sum of Interior Angles </th>
+                        </tr>
+                        <tr>
+                            <th style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt;"> pentagon </th>
+                            <td style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt;"> 5 </td>
+                            <td style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt;"> 3 </td>
+                            <td style="text-align: center; background-color: #ddf1ff; font-size: 12pt;">540&deg; </td>
+                        </tr>
+                        <tr>
+                            <th style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt;"> hexagon </th>
+                            <td style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt;"> 6 </td>
+                            <td style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt;"> 4 </td>
+                            <td style="text-align: center; background-color: #ffffff; font-size: 12pt;">720&deg; </td>
+                        </tr>
+                        <tr>
+                            <th style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt;"> octagon </th>
+                            <td style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt;"> 8 </td>
+                            <td style="text-align: center; background-color: #ddf1ff; border-right: solid 2px #00abeb; font-size: 12pt;"> 6 </td>
+                            <td style="text-align: center; background-color: #ddf1ff; font-size: 12pt;">1,080&deg; </td>
+                        </tr>
+                        <tr>
+                            <th style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt;"> decagon </th>
+                            <td style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt;"> 10 </td>
+                            <td style="text-align: center; background-color: #ffffff; border-right: solid 2px #00abeb; font-size: 12pt;"> 8 </td>
+                            <td style="text-align: center; background-color: #ffffff; font-size: 12pt;">1,440&deg; </td>
+                        </tr>
+                    </tbody>
+                </table>
+                </p>
+                <ol>
+                    <li>What is the pattern between the number of sides and the number of triangles?</li>
+                    <li>The sum of the interior angle measures of a triangle is 180°. How can this information be used to find the sum of the interior angle measures of each polygon?</li>
+                    <li>Use your responses from the first two questions to develop a formula for the sum of the interior angle measures of a polygon.</li>
+                </ol>
+                <p><textarea maxlength="3000" id="practice_1_text1" style="width: 100%; outline: none; border-radius: 5px; height: 12em;"></textarea></p>
+                <p style="text-align: center;"> <button onclick="document.getElementById('Question002Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question002Answer">
+                        <ol>
+                            <li>The number of triangles is two less than the number of sides. If <i>n</i> is the number of sides of the polygon, then the number of triangles is <i>n</i> &minus; 2.</li>
+                            <li>The sum of the interior angle measures of each polygon can be found by multiplying the number of triangles formed by 180°.</li>
+                            <li>The sum of the interior angle measures of an <i>n</i>-sided polygon can be found with the formula 180(<i>n</i> &minus; 2).</li>
+                        </ol>
+                    </div>
+                </div> </br>
+            </div> <!--Objective 2 Button--> <button class="accordion">Objective 2 &ndash; Find interior angle measures of a polygon.</button> <!--Object 2 Panel div-->
+            <div class="panel">
+                <p> To find the sum of the interior angle measures of a polygon, use the polygon's number of sides and the formula for the sum of the interior angle measures. To find the measure of one interior angle of a <i>regular</i> polygon, divide the sum of its interior angle measures by the number of sides. </p>
+                <p><u><b>Practice 3</b></u></p>
+                <table style="width: 100%; border: none; border-spacing: 0px; margin-top: 30px;">
+                    <tbody>
+                        <tr>
+                            <th style=" width: 50%; padding: 10px 20px 5px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; color: #ffffff; " scope="col">Question</th>
+                            <th style=" width: 50%; padding: 10px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Answer</th>
+                        </tr>
+                        <tr>
+                            <td style=" max-width: 150px; padding: 20px; vertical-align: top; text-align: left; background-color: #f7f7f7;">
+                                <p> What is the formula for one interior angle measure of a regular <i>n</i>-sided polygon?</p>
+                            </td>
+                            <td style=" width: auto; padding: 20px; background-color: #f7f7f7; vertical-align: top; text-align: center; "> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question003textarea"></textarea> </td>
+                        </tr>
+                        <tr>
+                            <th colspan="2" style=" width: auto; padding: 0px 20px; border-top: 2px solid #00abeb; border-bottom: 2px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Check Your Work</th>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; background-color: #f7f7f7; padding: 10px 20px; text-align: center; "> <button onclick="document.getElementById('Question003Answer').style.visibility='visible'; return false;" style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; padding: 20px; text-align: left; background-color: #f7f7f7; " class="no-border">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px" class="sampleAnswer">
+                                    <div style="visibility: hidden" id="Question003Answer">
+                                        <p> <math display='block'>
+                                                <mrow>
+                                                    <mfrac>
+                                                        <mrow>
+                                                            <mn>180</mn>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mi>n</mi>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>2</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mi>n</mi>
+                                                    </mfrac>
+                                                </mrow>
+                                            </math> </p>
+                                    </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">&nbsp;</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><u><b>Practice 4</b></u></p>
+                <table style="width: 100%; border: none; border-spacing: 0px; margin-top: 30px;">
+                    <tbody>
+                        <tr>
+                            <th style=" width: 50%; padding: 10px 20px 5px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; color: #ffffff; " scope="col">Question</th>
+                            <th style=" width: 50%; padding: 10px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Answer</th>
+                        </tr>
+                        <tr>
+                            <td style=" max-width: 150px; padding: 20px; vertical-align: top; text-align: left; background-color: #f7f7f7;">
+                                <p> What is the sum of the interior angle measures of a nonagon?</p>
+                            </td>
+                            <td style=" width: auto; padding: 20px; background-color: #f7f7f7; vertical-align: top; text-align: center; "> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question004textarea"></textarea> </td>
+                        </tr>
+                        <tr>
+                            <th colspan="2" style=" width: auto; padding: 0px 20px; border-top: 2px solid #00abeb; border-bottom: 2px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Check Your Work</th>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; background-color: #f7f7f7; padding: 10px 20px; text-align: center; "> <button onclick="document.getElementById('Question004Answer').style.visibility='visible'; return false;" style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; padding: 20px; text-align: left; background-color: #f7f7f7; " class="no-border">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px" class="sampleAnswer">
+                                    <div style="visibility: hidden" id="Question004Answer">
+                                        <p> A nonagon has 9 sides, so <i>n</i> is 9. </p>
+                                        <p><span style="font-size: 150%;">180(<i>n</i> &minus; 2) = 180(9 &minus; 2) = 1,260&deg;</span></p>
+                                    </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">&nbsp;</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><u><b>Practice 5</b></u></p>
+                <table style="width: 100%; border: none; border-spacing: 0px; margin-top: 30px;">
+                    <tbody>
+                        <tr>
+                            <th style=" width: 50%; padding: 10px 20px 5px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; color: #ffffff; " scope="col">Question</th>
+                            <th style=" width: 50%; padding: 10px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Answer</th>
+                        </tr>
+                        <tr>
+                            <td style=" max-width: 150px; padding: 20px; vertical-align: top; text-align: left; background-color: #f7f7f7;">
+                                <p> What is the measure of one interior angle of a regular pentagon?</p>
+                            </td>
+                            <td style=" width: auto; padding: 20px; background-color: #f7f7f7; vertical-align: top; text-align: center; "> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question005textarea"></textarea> </td>
+                        </tr>
+                        <tr>
+                            <th colspan="2" style=" width: auto; padding: 0px 20px; border-top: 2px solid #00abeb; border-bottom: 2px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Check Your Work</th>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; background-color: #f7f7f7; padding: 10px 20px; text-align: center; "> <button onclick="document.getElementById('Question005Answer').style.visibility='visible'; return false;" style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; padding: 20px; text-align: left; background-color: #f7f7f7; " class="no-border">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px" class="sampleAnswer">
+                                    <div style="visibility: hidden" id="Question005Answer">
+                                        <p> A pentagon has 5 sides, so <i>n</i> is 5. </p>
+                                        <p> <math display='block'>
+                                                <mrow>
+                                                    <mfrac>
+                                                        <mrow>
+                                                            <mn>180</mn>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mn>5</mn>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>2</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mn>5</mn>
+                                                    </mfrac>
+                                                    <mo>=</mo>
+                                                    <mfrac>
+                                                        <mrow>
+                                                            <mn>180</mn>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mn>3</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mn>5</mn>
+                                                    </mfrac>
+                                                    <mo>=</mo>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mn>108</mn>
+                                                        </mrow>
+                                                        <mo>&#x2218;</mo>
+                                                    </msup>
+                                                </mrow>
+                                            </math> </p>
+                                    </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">&nbsp;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div> <!--Objective 3 Button--> <button class="accordion">Objective 3 &ndash; Solve problems involving the angles of a polygon.</button> <!--Object 3 Panel div-->
+            <div class="panel">
+                <p> The formulas for the sum of the interior angle measures of a polygon and the measure of one interior angle of a regular polygon, along with the properties of polygons, can be used to solve problems involving the angles of a polygon. </p>
+                <p><u><b>Practice 6</b></u></p>
+                <p>Use the diagram to answer the questions that follow.</p>
+                <div class="caption" style="width: 500px;">
+                    <p><img style="width: 500px; height: auto;" src="TB.EDHS.GEO.MA.X.6.42/Image1.TB.EDHS.GEO.MA.X.6.42.jpg" alt="A diagram shows a six-sided polygon with congruent interior angles that touches one side of an eight-sided polygon with congruent interior angles. Angle 1 forms a complete circle with one of the interior angles of each polygon" /><br /> Image created with <a href="https://www.geogebra.org/calculator">GeoGebra</a></p>
+                </div> <!-- ADJUST TABLE WIDTH, COLUMN WIDTHS, TEXT-ALIGN, VERTICAL-ALIGN AS NECESSARY TO SUIT CONTENT -->
+                <p>
+                <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                    <tbody>
+                        <tr>
+                            <th style="width: 35%; padding: 10px 20px 0px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;" scope="col">Question </th>
+                            <th style="width: 65%; padding: 10px 20px 5px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: left; font-size: 16pt;" scope="col">Answer </th>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> What are the names of the two polygons shown in the diagram? </p>
+                            </td>
+                            <td style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; font-size: 12pt;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question02textarea"></textarea> </td>
+                        </tr>
+                        <tr>
+                            <td>&nbsp; </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> What is the sum of the interior angle measures for each polygon? </p>
+                            </td>
+                            <td style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question02textarea"></textarea> </td>
+                        </tr>
+                        <tr>
+                            <td>&nbsp; </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> What is the measure of one of the interior angles for each polygon? </p>
+                            </td>
+                            <td style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question02textarea"></textarea> </td>
+                        </tr>
+                        <tr>
+                            <td>&nbsp; </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px;  text-align: left; background-color: #f7f7f7; font-size: 12pt;">
+                                <p> What is the measure of ∠1? </p>
+                            </td>
+                            <td style="width: auto; padding: 20px; background-color: #f7f7f7;  text-align: center; margin: 0; font-size: 12pt;"> <span style="position: fixed; overflow: hidden; height: 1px; width: 1px; margin: -1px; padding: 0; border: 0;"> Text area. </span> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question02textarea"></textarea> </td>
+                        </tr>
+                    </tbody>
+                </table>
+                </p>
+                <p style="text-align: center;"> <button onclick="document.getElementById('Question006Answer').style.visibility='visible'; return false;" style="border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </p>
+                <div style="background-color: #eee; border-radius: 5px; padding: 10px; font-size: 16pt;">
+                    <div style="visibility: hidden" id="Question006Answer">
+                        <p>
+                        <table style="width: 900px; max-width: 100%; border: none; border-spacing: 0px;">
+                            <tbody>
+                                <tr>
+                                    <th style="width: 35%; padding: 10px 20px 3px 20px; border-radius: 5px 5px 0px 0px; background-color: #444; border-bottom: 10px solid #444; vertical-align: middle; text-align: center; font-size: 16pt; color: #ffffff;" scope="col">Question</th>
+                                    <th style="width: 65%; padding: 10px 20px 3px 20px; border-bottom: 10px solid #444; vertical-align: middle; text-align: left; font-size: 16pt;" scope="col">Answer</th>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> What are the names of the two polygons shown in the diagram? </p>
+                                    </td>
+                                    <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> The polygon with six sides and all congruent angles is a regular hexagon. The polygon with eight sides and all congruent angles is a regular octagon. </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> What is the sum of the interior angle measures for each polygon? </p>
+                                    </td>
+                                    <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> Hexagon:</p>
+                                        <p><span style="font-size: 150%;">180(6 &minus; 2) = 180(4) = 720&deg;</span> </p>
+                                        <p>Octagon: </p>
+                                        <p><span style="font-size: 150%;">180(8 &minus; 2) = 180(6) = 1,080&deg;</span> </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> What is the measure of one of the interior angles for each polygon? </p>
+                                    </td>
+                                    <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> Since the polygons are both regular, divide the sum of the interior angle measures found in the previous question by the number of sides.</p>
+                                        <p>Hexagon:</p>
+                                        <p><span style="font-size: 150%;">720 &div; 6 = 120&deg;</span></p>
+                                        <p>Octagon:</p>
+                                        <p><span style="font-size: 150%;">1,080 &div; 8 = 135&deg;</span></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;  text-align: left; background-color: #ffffff; color: #000000; font-size: 12pt; ">
+                                        <p> What is the measure of ∠1? </p>
+                                    </td>
+                                    <td style="padding: 20px; background-color: #ffffff; color: #000000;  text-align: left; font-size: 12pt; ">
+                                        <p> Since ∠1 and one of each of the interior angles of the two polygons form a complete circle, the sum of their measures is 360°.</p>
+                                        <p><span style="font-size: 150%;"><i>m</i>&ang;1 = 360 &minus; 120 &minus; 135 = 105&deg;</span></p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        </p>
+                    </div>
+                </div>
+                <p><u><b>Practice 7</b></u></p>
+                <table style="width: 100%; border: none; border-spacing: 0px; margin-top: 30px;">
+                    <tbody>
+                        <tr>
+                            <th style=" width: 70%; padding: 10px 20px 5px 20px; border-radius: 5px 5px 0px 0px; background-color: #00abeb; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; color: #ffffff; " scope="col">Question</th>
+                            <th style=" width: 30%; padding: 10px 20px; border-bottom: 10px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Answer</th>
+                        </tr>
+                        <tr>
+                            <td style=" max-width: 150px; padding: 20px; vertical-align: top; text-align: left; background-color: #f7f7f7;">
+                                <p> Eli is drawing a regular dodecagon by hand. His plan is to draw one side and use a protractor to mark a point where the next consecutive side passes through, then measure the correct length for the side and repeat the process until he closes the figure. He needs to know how big to make the angles between the sides. What value should Eli use to complete the drawing?</p>
+                            </td>
+                            <td style=" width: auto; padding: 20px; background-color: #f7f7f7; vertical-align: top; text-align: center; "> <textarea style="width: 100%; height: 12em;" maxlength="3000" id="Question007textarea"></textarea> </td>
+                        </tr>
+                        <tr>
+                            <th colspan="2" style=" width: auto; padding: 0px 20px; border-top: 2px solid #00abeb; border-bottom: 2px solid #00abeb; vertical-align: middle; text-align: center; font-size: 20px; " scope="col">Check Your Work</th>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; background-color: #f7f7f7; padding: 10px 20px; text-align: center; "> <button onclick="document.getElementById('Question007Answer').style.visibility='visible'; return false;" style="border: none; padding: 5px; border-radius: 5px; background-color: #777777; color: #ffffff;"> Solution </button> </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style=" width: auto; padding: 20px; text-align: left; background-color: #f7f7f7; " class="no-border">
+                                <div style="background-color: #eee; border-radius: 5px; padding: 5px" class="sampleAnswer">
+                                    <div style="visibility: hidden" id="Question007Answer">
+                                        <p> Find the measure of one interior angle of a regular dodecagon. </p>
+                                        <p><math display='block'>
+                                                <mrow>
+                                                    <mfrac>
+                                                        <mrow>
+                                                            <mn>180</mn>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mn>12</mn>
+                                                            <mo>&#x2212;</mo>
+                                                            <mn>2</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mrow>
+                                                            <mn>12</mn>
+                                                        </mrow>
+                                                    </mfrac>
+                                                    <mo>=</mo>
+                                                    <mfrac>
+                                                        <mrow>
+                                                            <mn>180</mn>
+                                                            <mo stretchy='false'>(</mo>
+                                                            <mn>10</mn>
+                                                            <mo stretchy='false'>)</mo>
+                                                        </mrow>
+                                                        <mrow>
+                                                            <mn>12</mn>
+                                                        </mrow>
+                                                    </mfrac>
+                                                    <mo>=</mo>
+                                                    <msup>
+                                                        <mrow>
+                                                            <mn>150</mn>
+                                                        </mrow>
+                                                        <mo>&#x2218;</mo>
+                                                    </msup>
+                                                </mrow>
+                                            </math> </p>
+                                        <p>Eli needs to make the angle between consecutive sides 150°.</p>
+                                    </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">&nbsp;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article> <!-- live -->
+        <script src="/HS/CriticalConcepts/JS/Textbook.js"></script>
+        </body>
+
+</html>
