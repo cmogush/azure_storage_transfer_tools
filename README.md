@@ -57,3 +57,7 @@ python upload_blobs.py
 - Verify test files on the server before doing a full upload
 - Never share credentials.env
 - Use DRY_RUN = True to preview before uploading
+
+## Author
+
+**Christopher Mogush**
